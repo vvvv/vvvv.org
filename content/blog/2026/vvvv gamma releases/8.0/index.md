@@ -82,13 +82,32 @@ Agreed, this one is a bit special interest as it requires rather unique hardware
 See the helppatch: "HowTo Stereoscopic Rendering" that comes with VL.Stride to get started.
 
 ## Quality of patching
-Two little additions to improve your daily patching:
+Three little additions to improve your daily patching:
 
 1) You can now take links at their start or end and move them around. Specifically interesting if you have multiple connections to rewire:
 
-**video**
+<video width=100% controls autoplay>
+    <source src="links.mp4" type="video/mp4">
+    Your browser does not support the video tag.  
+</video>
 
-2) 
+2)
+
+<video width=100% controls autoplay>
+    <source src="pinvalue.mp4" type="video/mp4">
+    Your browser does not support the video tag.  
+</video>
+
+
+
+
+2) Choice Providers: String inputs can now come with a list of options to choose from. If a right press on a string input opens a pulldown like the following it does have a choice provider attached. You can now still type your own string or  
+
+3)
+<video width=100% controls autoplay>
+    <source src="valueinpatch.mp4" type="video/mp4">
+    Your browser does not support the video tag.  
+</video>
 
 Constant values are often hidden in a nodes input pins and can only be inspected when hovering. Placing an IOBox only to see a value often feels too bold. 
 
