@@ -51,7 +51,7 @@ We also took a moment to look at a bunch of long awaited features to reduce clic
 ### Moving Links
 You can now take links at their start or end and move them around. Specifically interesting if you have multiple connections to rewire. If an output has multiple links and you only want to move some, select them before grabbing. For more details, see the documentation on [Links](https://thegraybook.vvvv.org/reference/language/links.html#moving-links).
 
-<video width=50% controls autoplay>
+<video width=50% controls autoplay loop>
     <source src="links.mp4" type="video/mp4">
     Your browser does not support the video tag.  
 </video>
@@ -59,7 +59,7 @@ You can now take links at their start or end and move them around. Specifically 
 ### Handling Regions
 There is now much improved support for patching with regions. Inserting regions in an existing link, adding a region with a link at hand and surrounding nodes with a region were not much fun. Until now:
 
-<video width=100% controls autoplay>
+<video width=100% controls autoplay loop>
     <source src="regionux.mp4" type="video/mp4">
     Your browser does not support the video tag.  
 </video>
@@ -67,7 +67,7 @@ There is now much improved support for patching with regions. Inserting regions 
 ### Viewing Constants
 Constant values are often hidden in a nodes input pins and can only be inspected when hovering. Placing an IOBox only to see a value often feels too bold. With this new feature, input pins can be configured to display a minimal read-only rendering of their current value. 
 
-<video width=50% controls autoplay>
+<video width=50% controls autoplay loop>
     <source src="valueinpatch.mp4" type="video/mp4">
     Your browser does not support the video tag.  
 </video>
@@ -75,7 +75,7 @@ Constant values are often hidden in a nodes input pins and can only be inspected
 ### Choice Providers
 String inputs can now come with a list of options to choose from. If a right press on a string input opens a pulldown like the following it does have a choice provider attached. You can now select an option from the list or still type your own string. For developers, here is how you can [create choice providers](https://thegraybook.vvvv.org/reference/extending/writing-nodes.html#choice-providers).
 
-<video width=50% controls autoplay>
+<video width=50% controls autoplay loop>
     <source src="pinvalue.mp4" type="video/mp4">
     Your browser does not support the video tag.  
 </video>
