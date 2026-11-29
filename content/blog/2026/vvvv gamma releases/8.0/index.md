@@ -25,7 +25,7 @@ So let's unwrap this release and let us give you an overview of what's new:
 
 ## Distributed Rendering
 
-![Dataland by Refik Anadol Studio, 2026](<Gallery A – Data Pavilion_07.png>)
+![](<Gallery A – Data Pavilion_07.png>)
 <small>[Dataland](https://dataland.art/) by [Refik Anadol Studio](http://refikanadolstudio.com): 42 PCs powering 84 4k projectors for a seamless ouput.</small>
 
 With this release we're bringing vvvv gamma back up to speed when it comes to developing applications for large-scale and interactive spaces. Our very own distributed rendering system dubbed "Boygrouping" makes it a breeze to live-code an application that runs distributed over any number of PCs. Develop on the main PC, and see changes applied live, on the big screen, without the need for any kind of deployment. Saves time, nerves and leaves a lot of space for play-testing with real user-input on-site. On top: No cumbersome setup required to get started.
@@ -41,7 +41,7 @@ This includes the convenience that when opening patches on a new PC for the firs
 The newly introduced Package Manager allows you to browse for available packs (including bare .NET NuGets) and choose to reference specific versions if required or simply update to the latest available version of a pack.
 
 ![](packman.png)
-<small>Packman: Be in control of your references</small>
+<small>Packman: Any reference at the click of a button</small>
 
 Read all about [Packman](https://thegraybook.vvvv.org/reference/hde/packman.html) in vvvv's docs.
 
