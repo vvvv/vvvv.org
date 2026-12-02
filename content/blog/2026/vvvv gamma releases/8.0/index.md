@@ -7,7 +7,7 @@ author: joreg
 thumb: vvvv80-thumb.png
 ---
 
-![vvvv gamma 8.0 release](vvvv8-blog.jpg)
+![](vvvv8-blog.jpg)
 <small>Artwork by [Juan Hurlé](https://vvvv.org/people/juanhurle)</small>
  
 Here is to introduce **vvvv gamma 8.0**, ready for visual live-coding at scale powered by "Boygrouping", much simplified dependency management, Rive integration and some more...
@@ -28,13 +28,15 @@ So let's unwrap this release and let us give you an overview of what's new:
 ![](<Gallery A – Data Pavilion_07.png>)
 <small>[Dataland](https://dataland.art/) by [Refik Anadol Studio](http://refikanadolstudio.com): 42 PCs powering 84 4k projectors for a seamless ouput.</small>
 
-With this release we're bringing vvvv gamma back up to speed when it comes to developing applications for large-scale and interactive spaces. Our very own distributed rendering system dubbed "Boygrouping" makes it a breeze to live-code an application that runs distributed over any number of PCs. Develop on the main PC, and see changes applied live, on the big screen, without the need for any kind of deployment. Saves time, nerves and leaves a lot of space for play-testing with real user-input on-site. On top: No cumbersome setup required to get started.
+With this release we're bringing vvvv gamma back up to speed when it comes to developing applications for large-scale and interactive spaces. Ah right, "immersive" is what you call that now... 
+
+vvvv's very own distributed rendering system dubbed "Boygrouping" makes it a breeze to live-code an application that runs distributed over any number of PCs. Develop on the main PC, and see changes applied live, on the big screen, without the need for any kind of deployment. Saves time, nerves and leaves a lot of space for play-testing with real user-input on-site. On top: No cumbersome setup required to get started.
 
 Read all about [Boygrouping](https://thegraybook.vvvv.org/reference/hde/boygrouping.html) in vvvv's docs.
 
 ## Package Management
 
-We've modularized vvvv to the max: The base download is now <40 MB with a 100 MB footprint when installed on disk! Any pack of nodes you don't find in the initial setup can be conveniently downloaded at the click of a button. 
+We've modularized vvvv to the max: The base download is now <40 MB with only a 100 MB footprint when installed on disk! Any pack of nodes you're missing in the initial installation can now be conveniently added at the click of a button. 
 
 This includes the convenience that when opening patches on a new PC for the first time, vvvv will now automatically download any required packs in the right version! 
 
@@ -46,7 +48,7 @@ The newly introduced Package Manager allows you to browse for available packs (i
 Read all about [Packman](https://thegraybook.vvvv.org/reference/hde/packman.html) in vvvv's docs.
 
 ## Quality of patching
-We also took a moment to look at a bunch of long awaited features to reduce clicks while patching and to improve patch readability. Yes, there are more ideas, but please enjoy these for a start:
+We also took a moment to look at a bunch of long awaited features to reduce clicks while patching and to improve patch readability. Here's what we came up with:
 
 ### Moving Links
 You can now take links at their start or end and move them around. Specifically interesting if you have multiple connections to rewire. If an output has multiple links and you only want to move some, select them before grabbing. For more details, see the documentation on [Links](https://thegraybook.vvvv.org/reference/language/links.html#moving-links).
@@ -73,16 +75,12 @@ Constant values are often hidden in a nodes input pins and can only be inspected
 </video>
 
 ### Choice Providers
-String inputs can now come with a list of options to choose from. If a right press on a string input opens a pulldown like the following it does have a choice provider attached. You can now select an option from the list or still type your own string. For developers, here is how you can [create choice providers](https://thegraybook.vvvv.org/reference/extending/writing-nodes.html#choice-providers).
+String inputs can now come with a list of options to choose from. If a right press on a string input opens a pulldown like the following, it does have a choice provider attached. You can now select an option from the list or still type your own string. For developers, here is how you can [create choice providers](https://thegraybook.vvvv.org/reference/extending/writing-nodes.html#choice-providers).
 
 <video width=50% controls autoplay loop>
     <source src="pinvalue.mp4" type="video/mp4">
     Your browser does not support the video tag.  
 </video>
-
-## Property node
-
-rive, vst, ...
 
 ## Rive
 With the premium integration of [Rive](http://rive.app) you have access to an entirely new way of creating content and then seamlessly integrating it in your patches. 
@@ -95,7 +93,7 @@ Consider it a new 2d/3d render engine at your disposal. Bi-directional data-bind
 
 Resolution independent rendering allows you to scale Rive files to any screen size and since the Rive frame-step is handled by vvvv, it can even be synched across PCs. 
 
-See it in action in two recent vvvvTv episodes: [Introduction to Rive](https://www.youtube.com/live/onLMADROe7o), [Data-Binding with Rive](https://www.youtube.com/live/XCJIkjQkIus) or try it yourself using [VL.Rive](https://www.nuget.org/packages/VL.Rive/)
+See it in action in two recent vvvvTv episodes: [Introduction to Rive](https://www.youtube.com/live/onLMADROe7o), [Data-Binding with Rive](https://www.youtube.com/live/XCJIkjQkIus) or try it yourself using the [VL.Rive](https://www.nuget.org/packages/VL.Rive/) pack.
 
 ## Orbbec depth cameras
 
@@ -103,7 +101,7 @@ With this release we extend the support for depth cameras by [Orbbec](https://ww
 
 [![](orbbec.png)](https://www.orbbec.com/)
 
-The revamped pack is now based on their latest SDK (2.0) and fully implements support for color, IR, depth and IMU data for a wide range of devices. 
+The revamped pack is now based on their latest SDK (2.0) and fully implements support for color, IR, depth, pointcloud and IMU data for a wide range of devices. 
 
 ## Motion Capture
 We've had a bit of a focus on supporting different motion capture solutions lately. Controlling skinned meshes aka "Avateering" with motion capture data is just a few clicks by now. So any motion capture solution can now be quite easily adapted. Here are the most recent packs, check out their help patches to learn more:
@@ -145,7 +143,7 @@ See the helppatch: "HowTo Stereoscopic Rendering" that comes with VL.Stride to g
 
 vvvv is based on the [.NET](https://en.wikipedia.org/wiki/.NET) platform which in turn gets regular updates. With this release of vvvv we switch to the current long-term support release of .NET that is .NET 10. A .NET update generally means everything under the hood is running faster, more stable and with a smaller memory footprint. If this applies to your specific patches, is something only you can test. 
 
-But also a .NET update always means support for new C# language features, like language version C# 14 this time.
+But also, a .NET update always means support for new C# language features, like language version C# 14 this time.
 
 If you want to learn more, here is the official [What's new in .NET 10](
 https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-10/overview) article.
@@ -154,11 +152,11 @@ https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-10/overview) arti
 
 With this release come 2 updates to vvvv's killer feature of application export:
 - By default, an export is now "self contained", ie. it contains the .NET runtime which consequently does not have to be installed anymore manually on target PCs
-- There is new nerdy option to use the experimental "Satori" Garbage Collector that in many scenarios will improve performance and memory usage.
+- There is a new nerdy option to use the experimental "Satori" Garbage Collector that in many scenarios will improve performance and memory usage.
 
 ## Updated Libraries
 
-vvvv is a rather modular environment, which makes stable releases like this actually a bit less exciting. A lot of updates to individual libraries don't have to wait for a major releases and instead can be used as they are ready. To give you an idea, here a listing of updates to individual packs (apart from the above and core packs) we've pushed since the 7.0 release:
+vvvv is a rather modular environment, which makes stable releases like this actually a bit less exciting. A lot of updates to individual libraries don't have to wait for a major release and instead can be used as they are ready. To give you an idea, here a listing of updates to individual packs (apart from the above and core packs) we've pushed since the 7.0 release:
 
 <table style="width:100%; border-style: none;">
 <tr>
@@ -167,7 +165,8 @@ vvvv is a rather modular environment, which makes stable releases like this actu
 <a href="https://www.nuget.org/packages/VL.Audio.VST">VL.Audio.VST</a><br>
 <a href="https://www.nuget.org/packages/VL.CEF">VL.CEF</a><br>
 <a href="https://www.nuget.org/packages/VL.Devices.IDS">VL.Devices.IDS</a><br>
-<a href="https://www.nuget.org/packages/VL.Devices.RealSense">VL.Devices.RealSense</a>
+<a href="https://www.nuget.org/packages/VL.Devices.RealSense">VL.Devices.RealSense</a><br>
+<a href="https://www.nuget.org/packages/VL.Devices.ZED">VL.Devices.ZED</a>
 </td>
 <td style="border-style: none;">
 <a href="https://www.nuget.org/packages/VL.IO.ArtNet">VL.IO.ArtNet</a><br>
@@ -177,7 +176,7 @@ vvvv is a rather modular environment, which makes stable releases like this actu
 <a href="https://www.nuget.org/packages/VL.IO.WebServer">VL.IO.WebServer</a><br>
 </td>
 <td style="border-style: none;">
-<a href="https://www.nuget.org/packages/VL.Augmenta">VL.IO.Augmenta</a><br>
+<a href="https://www.nuget.org/packages/VL.Augmenta">VL.Augmenta</a><br>
 <a href="https://www.nuget.org/packages/VL.DollarsMoCap">VL.DollarsMoCap</a><br>
 <a href="https://www.nuget.org/packages/VL.MediaPipe">VL.MediaPipe</a><br>
 <a href="https://www.nuget.org/packages/VL.ScreenRecorder">VL.ScreenRecorder</a><br>
@@ -187,7 +186,7 @@ vvvv is a rather modular environment, which makes stable releases like this actu
 
 ## Community efforts
 
-And the above is only what we've released! But the [vvvv community](https://vvvv.org/community/) didn't sleep as well. The big focus on [extendability](https://thegraybook.vvvv.org/reference/extending/overview.html) we have with vvvv, starts to pay off and we're happy to see countless [new and updated packs](https://vvvv.org/packs/?c=All) every month. Following is a list of profile pages on nuget.org by all individuals and groups that have published libraries for use with vvvv since the vvvv gamma 7.0 release. In no particular order:
+And the above is only what we've been working on! But the [vvvv community](https://vvvv.org/community/) didn't sleep as well. The big focus on [extendability](https://thegraybook.vvvv.org/reference/extending/overview.html) we have with vvvv, starts to pay off and we're happy to see countless [new and updated packs](https://vvvv.org/packs/?c=All) every month. Following is a list of profile pages on nuget.org by all individuals and groups that have published libraries for use with vvvv since the vvvv gamma 7.0 release. In no particular order:
 
 [red_os](https://www.nuget.org/profiles/red_os) - [murxylink](https://www.nuget.org/profiles/murxylink) - [wirmachenbunt](https://www.nuget.org/profiles/wirmachenbunt) - [anamirbast](https://www.nuget.org/profiles/anamirbast) - [microdee](https://www.nuget.org/profiles/microdee) - [bj-rn](https://www.nuget.org/profiles/bj-rn) - [antokhio](https://www.nuget.org/packages/VL.FFmpeg) - [sebescudie](https://www.nuget.org/packages/VL.Prometheus) - [sebl](https://www.nuget.org/profiles/sebl) - [tebjan](https://www.nuget.org/packages/VL.Nvidia.PathTracing) - [reaktant](https://www.nuget.org/profiles/reaktant) - [cnissidis](https://www.nuget.org/profiles/cnisidis) - [phlegma](https://www.nuget.org/profiles/phlegma) - [vultrakley](https://www.nuget.org/profiles/vultraklej) - [AristidesGarcia](https://www.nuget.org/profiles/AristidesGarcia) - [vincent.now](https://www.nuget.org/profiles/vincent.now) - [polysan](https://www.nuget.org/profiles/polysan) - [mhusinsky](https://www.nuget.org/profiles/mhusinsky) - [Bildwerk](https://www.nuget.org/profiles/Bildwerk)
 
@@ -198,8 +197,8 @@ These contributions are extremely valuable and we bow before every single one of
 As y'all know, vvvv has the best licensing model in the world:
 - Free for non-commercial use without any restrictions
 - Commercial use paid per company size (Indy, SME/Freelance, Big Fish)
-- Monthly licenses
 - 20% discount if you extend your license for another year
+- Monthly licenses
 
 We trust you to make sure your commercial use is covered by a license. To check, [view your vvvv gamma licenses](https://store.vvvv.org/licenses). Requires to be logged in!
 
