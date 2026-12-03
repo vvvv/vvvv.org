@@ -15,13 +15,13 @@ It started with 🍿 [not just another meetup](https://www.youtube.com/watch?v=o
 In total we saw a whopping 16 new packs coming in and 27 updates (see below). It will take a while to digest these all, but a lot of promising stuff. 
 
 Some drops from our side:
-- vvvvTv Season 3 has started:
-  🍿vvvvTv S03E01 [Introduction to Public Channels](https://www.youtube.com/live/Lh1y8ezMsJM)
-  🍿vvvvTv S03E02 [Storing and recalling Presets for Public Channels](https://www.youtube.com/live/o15sx0Tso10)
-  🍿vvvvTv S03E03 [Connecting Public Channels to the world](https://www.youtube.com/live/af_2P9gVbSE)
-- [Introducing Rive - Interactive Vector Graphics & UI](https://vvvv.org/blog/2026/introducing-rive-interactive-vector-graphics-ui/)
-  🍿vvvvTv S03E04 [Using Rive in vvvv](https://youtu.be/onLMADROe7o)
-  🍿vvvvTv S03E05 [Data Binding with Rive](https://youtu.be/XCJIkjQkIus)
+- vvvvTv Season 3 has started:  
+  🍿vvvvTv S03E01 [Introduction to Public Channels](https://www.youtube.com/live/Lh1y8ezMsJM)  
+  🍿vvvvTv S03E02 [Storing and recalling Presets for Public Channels](https://www.youtube.com/live/o15sx0Tso10)  
+  🍿vvvvTv S03E03 [Connecting Public Channels to the world](https://www.youtube.com/live/af_2P9gVbSE)  
+- [Introducing Rive - Interactive Vector Graphics & UI](https://vvvv.org/blog/2026/introducing-rive-interactive-vector-graphics-ui/)  
+  🍿vvvvTv S03E04 [Using Rive in vvvv](https://youtu.be/onLMADROe7o)  
+  🍿vvvvTv S03E05 [Data Binding with Rive](https://youtu.be/XCJIkjQkIus)  
 - [MOVIN - Markerless Motion Capture Solution](https://vvvv.org/blog/2026/introducing-support-for-markerless-motion-capture-by-movin/)
 - [Orbbec - Support for nearly all of their cameras](https://vvvv.org/blog/2026/update-support-for-more-orbbec-depth-cameras/)
 - [Support for TUIO 2.0](https://vvvv.org/blog/2026/update-adding-support-for-tuio-2.0/) 
@@ -41,9 +41,9 @@ December and January continue the winter season of vvvv courses hosted by [The N
 - December 8 and 15: [Pixels in Space: Projection Mapping & Immersive Setups](https://thenodeinstitute.org/courses/pixels-in-space-projection-mapping-immersive-setups-in-vvvv?utm_source=vvvv&utm_medium=blog)
 - January 12, 19, 26: [Let’s Build an App Together: Development Patterns for Real Projects](https://thenodeinstitute.org/courses/lets-build-an-app-together-development-patterns-for-real-projects-in-vvvv)
 
-[lavalse](../../../people/lavalse) created 2 fantastic video tutorials supporting his new GIS packs:
-🍿 [Maps are Made Of Tiles: XYZ and TileCache](https://youtu.be/KuTiiBaWXqw)
-🍿 [VL.Mapsui Getting Started](https://youtu.be/hYSj8Lm0Y6M)
+[lavalse](../../../people/lavalse) created 2 fantastic video tutorials supporting his new GIS packs:  
+🍿 [Maps are Made Of Tiles: XYZ and TileCache](https://youtu.be/KuTiiBaWXqw)  
+🍿 [VL.Mapsui Getting Started](https://youtu.be/hYSj8Lm0Y6M)  
 
 ## Contributions
 
