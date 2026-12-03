@@ -10,15 +10,15 @@ Okokok,
 
 The past couple of weeks were a bit overwhelming. Too many things happening in the little world of vvvv alone. This wrapup to the rescue...
 
-It started with [not just another meetup](https://www.youtube.com/watch?v=oela-hW2TWY). Give it a watch, it is full of goodies. To mention only one not to miss: [polysan](../../people/Polysan) gave us a wild ride through his new rendering engine dubbed [VL.Polynesia](https://www.nuget.org/packages/VL.Polynesia)...
+It started with 🍿 [not just another meetup](https://www.youtube.com/watch?v=oela-hW2TWY). Give it a watch, it is full of goodies. To mention only one not to miss: [Polysan](../../../people/Polysan) gave us a wild ride through his new rendering engine dubbed [VL.Polynesia](https://www.nuget.org/packages/VL.Polynesia)...
 
 In total we saw a whopping 16 new packs coming in and 27 updates (see below). It will take a while to digest these all, but a lot of promising stuff. 
 
-Some drops from our end:
+Some drops from our side:
 - vvvvTv Season 3 has started:
-  - 🍿vvvvTv S03E01 [Introduction to Public Channels](https://www.youtube.com/live/Lh1y8ezMsJM)
-  - 🍿vvvvTv S03E02 [Storing and recalling Presets for Public Channels](https://www.youtube.com/live/o15sx0Tso10)
-  - 🍿vvvvTv S03E03 [Connecting Public Channels to the world](https://www.youtube.com/live/af_2P9gVbSE)
+  🍿vvvvTv S03E01 [Introduction to Public Channels](https://www.youtube.com/live/Lh1y8ezMsJM)
+  🍿vvvvTv S03E02 [Storing and recalling Presets for Public Channels](https://www.youtube.com/live/o15sx0Tso10)
+  🍿vvvvTv S03E03 [Connecting Public Channels to the world](https://www.youtube.com/live/af_2P9gVbSE)
 - [Introducing Rive - Interactive Vector Graphics & UI](https://vvvv.org/blog/2026/introducing-rive-interactive-vector-graphics-ui/)
   🍿vvvvTv S03E04 [Using Rive in vvvv](https://youtu.be/onLMADROe7o)
   🍿vvvvTv S03E05 [Data Binding with Rive](https://youtu.be/XCJIkjQkIus)
@@ -28,6 +28,12 @@ Some drops from our end:
 
 Further, we're finalizing the vvvv gamma 8.0 release and in parallel have embarked ([among other things](https://thegraybook.vvvv.org/roadmap/planned.html)) on upcomming app export supporting VL.Skia on other platforms. To this, we've been beaten, as apparently you can [get a preview of this today](https://thegraybook.vvvv.org/roadmap/planned.html).
 
+## Nodevember26
+
+Props go to [CeeYaa](../../../people/CeeYaa) who completed this years [Nodevember](https://graphics.social/@Nodevember) with 30 entries! His pattern: Prompt a patch, export to run on SteamOS and show that this also runs on a Steam Deck. For some live demos, see [CeeYaa on Mastodon](https://techhub.social/@CeeYaa).
+
+![](image.png)
+
 ## Learning
 
 December and January continue the winter season of vvvv courses hosted by [The NODE Institute](https://thenodeinstitute.org/):
@@ -35,9 +41,9 @@ December and January continue the winter season of vvvv courses hosted by [The N
 - December 8 and 15: [Pixels in Space: Projection Mapping & Immersive Setups](https://thenodeinstitute.org/courses/pixels-in-space-projection-mapping-immersive-setups-in-vvvv?utm_source=vvvv&utm_medium=blog)
 - January 12, 19, 26: [Let’s Build an App Together: Development Patterns for Real Projects](https://thenodeinstitute.org/courses/lets-build-an-app-together-development-patterns-for-real-projects-in-vvvv)
 
-[lavalse](../../people/lavalse) created 2 fantastic video tutorials supporting his new GIS packs:
-- [Maps are Made Of Tiles: XYZ and TileCache](https://youtu.be/KuTiiBaWXqw)
-- [VL.Mapsui Getting Started](https://youtu.be/hYSj8Lm0Y6M)
+[lavalse](../../../people/lavalse) created 2 fantastic video tutorials supporting his new GIS packs:
+🍿 [Maps are Made Of Tiles: XYZ and TileCache](https://youtu.be/KuTiiBaWXqw)
+🍿 [VL.Mapsui Getting Started](https://youtu.be/hYSj8Lm0Y6M)
 
 ## Contributions
 
