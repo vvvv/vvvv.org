@@ -28,7 +28,7 @@ So let's unwrap this release and let us give you an overview of what's new:
 ![](<Gallery A – Data Pavilion_07.png>)
 <small>[Dataland](https://dataland.art/) by [Refik Anadol Studio](http://refikanadolstudio.com): 42 PCs powering 84 4k projectors for a seamless ouput.</small>
 
-With this release we're bringing vvvv gamma back up to speed when it comes to developing applications for large-scale and interactive spaces. Ah right, "immersive" is what you call that now... 
+With this release we're bringing vvvv gamma back up to speed when it comes to developing applications for large-scale, interactive "immersive" spaces. 
 
 vvvv's very own distributed rendering system dubbed "Boygrouping" makes it a breeze to live-code an application that runs distributed over any number of PCs. Develop on the main PC, and see changes applied live, on the big screen, without the need for any kind of deployment. Saves time, nerves and leaves a lot of space for play-testing with real user-input on-site. On top: No cumbersome setup required to get started.
 
@@ -46,6 +46,14 @@ The newly introduced Package Manager allows you to browse for available packs (i
 <small>Packman: Any reference at the click of a button</small>
 
 Read all about [Packman](https://thegraybook.vvvv.org/reference/hde/packman.html) in vvvv's docs.
+
+## Extensions
+
+The other type of packs you can install in vvvv are plugins that extend the functionality of the editor. They can now also be installed at the click of a button. Find them in a tab in the Settings:
+
+![](extensions.png)
+
+For some more details, see [Extensions](https://thegraybook.vvvv.org/reference/hde/extensions.html) in vvvv's docs.
 
 ## Quality of patching
 We also took a moment to look at a bunch of long awaited features to reduce clicks while patching and to improve patch readability. Here's what we came up with:
