@@ -7,6 +7,7 @@ slug: "50-generics"
 description: ""
 imported: "true"
 thumb: "old-zips.png"
+draft: "true"
 ---
 
 
