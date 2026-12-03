@@ -6,6 +6,7 @@ title: "MINT Framework for muti-touch gestures"
 slug: "mint-framework-for-muti-touch-gestures"
 description: ""
 imported: "true"
+draft: "true"
 ---
 
 
