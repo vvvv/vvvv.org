@@ -7,7 +7,6 @@ slug: "50-generics"
 description: ""
 imported: "true"
 thumb: "old-zips.png"
-draft: "true"
 ---
 
 
@@ -51,7 +50,7 @@ Secondly (and this is probably a bit more abstract to wrap your head around, but
 *Queue (Value) in 45 vs. Queue (Generic) in 50*
 
 Reading those two patches: 
-The Inlets and Outlets (Item, Insert, ..) of both implementations are the same and the FrameDelay, as we've [already learned](/blog/:50-properties), is replaced by a property (called "Items" here). And while both kind of *look* generic, in the 45 implementation we see the {{< pin "Item" >}} obviously is a value IOBox. Therefore we know that this is a specific implementation for values. 
+The Inlets and Outlets (Item, Insert, ..) of both implementations are the same and the FrameDelay, as we've [/blog/:50-properties](already learned), is replaced by a property (called "Items" here). And while both kind of *look* generic, in the 45 implementation we see the {{< pin "Item" >}} obviously is a value IOBox. Therefore we know that this is a specific implementation for values. 
 
 In the 50 implementation you see all the operations (clear, insert, take) are working on the generic collection type *Spread*, ie. they have not yet been forced to operate on a specific type like *Spread of value* or *Spread of color*. And you can easily identify pins, in- and outputs and the property that are generic as they are visualized in a different way (ie. only showing their contour). So here is a single implementation of a queue that works for any datatype at a time, even ones that you create yourself (more on that in the next post). 
 

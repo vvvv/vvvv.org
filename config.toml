@@ -1,10 +1,10 @@
 baseURL = "https://vvvv.org/"
-languageCode = "en-us"
+locale = "en-US"
+timeZone = "Europe/Berlin"
 pagination.pagerSize = 20
 pagination.path = "page"
 summaryLength = 20
 title = "vvvv - visual live-programming for .NET"
-timeZone = "Europe/Berlin"
 
 [sitemap]
   changefreq = 'daily'

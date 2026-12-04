@@ -6,7 +6,6 @@ title: "Website Updates /3"
 slug: "website-updates-3"
 description: ""
 imported: "true"
-draft: "true"
 ---
 
 
@@ -16,7 +15,7 @@ the avvvvid visitor of our website has noticed some changes the other days. Here
 
 ## Removed Flattr
 
-Over 3 years ago we started an experiment by introducing [flattr](/blog/2014/flattr-on-vvvv.org) to vvvv.org. It allowed you to show your appreciation towards other users contributions via a microdonation. Admittedly our use-case was never the original intention of flattr and they made this clear by their [recent rework]([https://blog.flattr.net/2017/10/the-flattr-relaunch-what-to-expect) which broke our integration on vvvv, hence we had to remove it.
+Over 3 years ago we started an experiment by introducing [flattr](/blog/2014/flattr-on-vvvv.org) to vvvv.org. It allowed you to show your appreciation towards other users contributions via a microdonation. Admittedly our use-case was never the original intention of flattr and they made this clear by their [recent rework](https://blog.flattr.net/2017/10/the-flattr-relaunch-what-to-expect) which broke our integration on vvvv, hence we had to remove it.
 
 My conclusion for the experiment: you tried it in the beginning but after about the first 1.5 years your interest in it was lost. I'm sure we could have kept that interest up by promoting it more, which just didn't feel right after flattr announced upcoming changes to their model already a long time ago. So let's see what the future brings in regards to microdonations..and of course everyone please don't forget about the [/Store](https://store.vvvv.org/)! One more thing we can reveal: Over the years vvvv.org has earned 308,88€ through your flattrs for which we cannot be grateful enough. Dankeschön!
 
