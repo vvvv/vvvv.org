@@ -4,7 +4,7 @@
 {{ if ne $category "Monthly Reviews" }}
   {{ with .Params.thumb}}
     {{ with $.Resources.GetMatch .}}
-        {{ $thumb = .Fill "80x80 Center png q99"}}
+        {{ $thumb = .Fill "180x180 Center webp q85 Lanczos"}}
     {{ end }}
   {{ end }}
 {{ end }}
