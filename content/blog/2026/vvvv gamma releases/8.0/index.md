@@ -1,5 +1,5 @@
 ---
-date: "2026-12-3"
+date: "2026-12-03"
 title: "vvvv gamma 8.0 release"
 description: Release notes
 categories: "vvvv gamma Releases"
