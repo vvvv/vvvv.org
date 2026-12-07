@@ -30,8 +30,8 @@ Doors open: 18:30<br>
 [RSVP here](https://thenodeinstitute.org/event/37-vvvv-worldwide-meetup)
 
 ## Online
-[Watch via YouTube](TODO-YOUTUBE-LINK)<br>
-[Join via Zoom](TODO-ZOOM-LINK)
+[Watch via YouTube](https://youtube.com/live/e8H0JRuq9Dk?feature=share)<br>
+[Join via Zoom](https://us02web.zoom.us/j/86079145161?pwd=XOVgPA7oAEb7X3BpPXDgzsMr2mXe4h.1)
 {{< /box >}}
 
 ## Want to share your work?
