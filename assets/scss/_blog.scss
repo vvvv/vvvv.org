@@ -311,8 +311,9 @@ section#Blog
       color: #000 !important;
       text-decoration: underline;
       text-decoration-thickness: 2px;
-      text-underline-offset: 3px !important;
-      text-decoration-color: theme.$orange;
+      text-underline-offset: 4px !important;
+    //   text-decoration-color: theme.$orange;
+      text-decoration-color: #aaa;
 
       &:hover{
         text-decoration-color: theme.$linkOrange !important;
