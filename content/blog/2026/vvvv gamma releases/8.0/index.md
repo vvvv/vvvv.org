@@ -1,5 +1,5 @@
 ---
-date: "2026-12-03"
+date: "2026-12-07"
 title: "vvvv gamma 8.0 release"
 description: Release notes
 categories: "vvvv gamma Releases"
@@ -25,7 +25,7 @@ So let's unwrap this release and let us give you an overview of what's new:
 
 ## Distributed Rendering
 
-![](<Gallery A – Data Pavilion_07.png>)
+![](<Gallery A – Data Pavilion_07.png>)  
 <small>[Dataland](https://dataland.art/) by [Refik Anadol Studio](http://refikanadolstudio.com): 42 PCs powering 84 4k projectors for a seamless ouput.</small>
 
 With this release we're bringing vvvv gamma back up to speed when it comes to developing applications for large-scale, interactive "immersive" spaces. 
@@ -42,8 +42,8 @@ This includes the convenience that when opening patches on a new PC for the firs
 
 The newly introduced Package Manager allows you to browse for available packs (including bare .NET NuGets) and choose to reference specific versions if required or simply update to the latest available version of a pack.
 
-![](packman.png)
-<small>Packman: Any reference at the click of a button</small>
+![](packman.png)  
+<small>Packman: Any reference at the click of a button!</small>
 
 Read all about [Packman](https://thegraybook.vvvv.org/reference/hde/packman.html) in vvvv's docs.
 
@@ -51,12 +51,21 @@ Read all about [Packman](https://thegraybook.vvvv.org/reference/hde/packman.html
 
 The other type of packs you can install in vvvv are plugins that extend the functionality of the editor. They can now also be installed at the click of a button. Find them in a tab in the Settings:
 
-![](extensions.png)
+![](extensions.png)  
+<small>Extensions: Pimp your vvvv!</small>
 
 For some more details, see [Extensions](https://thegraybook.vvvv.org/reference/hde/extensions.html) in vvvv's docs.
 
 ## Quality of patching
 We also took a moment to look at a bunch of long awaited features to reduce clicks while patching and to improve patch readability. Here's what we came up with:
+
+### Linking into Pingroups
+Nodes like a Cons, + or Group take any number of inputs. So far you'd have to manually (Ctrl +/-) expand a pingroup before being able to connect a new link to it. Finally this can be done entirely intuitively. And removing a pin? Note the middle-click:
+
+<video controls autoplay loop>
+    <source src="pingroupinsert.mp4" type="video/mp4">
+    Your browser does not support the video tag.  
+</video>
 
 ### Moving Links
 You can now take links at their start or end and move them around. Specifically interesting if you have multiple connections to rewire. If an output has multiple links and you only want to move some, select them before grabbing. For more details, see the documentation on [Links](https://thegraybook.vvvv.org/reference/language/links.html#moving-links).
@@ -69,7 +78,7 @@ You can now take links at their start or end and move them around. Specifically 
 ### Handling Regions
 There is now much improved support for patching with regions. Inserting regions in an existing link, adding a region with a link at hand and surrounding nodes with a region were not much fun. Until now:
 
-<video width=100% controls autoplay loop>
+<video controls autoplay loop>
     <source src="regionux.mp4" type="video/mp4">
     Your browser does not support the video tag.  
 </video>
@@ -97,17 +106,15 @@ With the premium integration of [Rive](http://rive.app) you have access to an en
 
 Consider it a new 2d/3d render engine at your disposal. Bi-directional data-binding allows you to read data from Rive files and probably even more relevant, write data into rives ViewModels. 
 
-![](image.png)
-
-Resolution independent rendering allows you to scale Rive files to any screen size and since the Rive frame-step is handled by vvvv, it can even be synched across PCs. 
+![](rive.png)
 
 See it in action in two recent vvvvTv episodes: [Introduction to Rive](https://www.youtube.com/live/onLMADROe7o), [Data-Binding with Rive](https://www.youtube.com/live/XCJIkjQkIus) or try it yourself using the [VL.Rive](https://www.nuget.org/packages/VL.Rive/) pack.
 
 ## Orbbec depth cameras
 
-With this release we extend the support for depth cameras by [Orbbec](https://www.orbbec.com/) to nearly their whole fleet. 
+With this release we extend the support for depth cameras by [Orbbec](https://www.orbbec.com/) to nearly their whole fleet (except Lidars!). 
 
-[![](orbbec.png)](https://www.orbbec.com/)
+![](orbbec.png)
 
 The revamped pack is now based on their latest SDK (2.0) and fully implements support for color, IR, depth, pointcloud and IMU data for a wide range of devices. 
 
@@ -205,6 +212,7 @@ These contributions are extremely valuable and we bow before every single one of
 As y'all know, vvvv has the best licensing model in the world:
 - Free for non-commercial use without any restrictions
 - Commercial use paid per company size (Indy, SME/Freelance, Big Fish)
+- Free updates for one year since purchase
 - 20% discount if you extend your license for another year
 - Monthly licenses
 
@@ -217,7 +225,7 @@ After the release is before the release. Now that you take 8.0 already for grant
 - Export VL.Skia to macOS, Linux
 - vvvv on macOS, Linux
 - More support for lasers and lights
-- Update to Stride 4.4
+- Update to Stride >= 4.4
 
 For a permalink on the topic, follow our [roadmap](https://thegraybook.vvvv.org/roadmap/planned.html).
 
