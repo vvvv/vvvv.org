@@ -3,10 +3,10 @@
 {{- $img := .Page.Resources.GetMatch .Destination -}}
 {{- $titleArray := slice -}}
 {{- with .Text -}}{{$titleArray = $titleArray | append .}}{{- end -}}
-{{- with .Title -}}{{$titleArray = $titleArray | append .}}{{- end -}}
+{{- with .Title -}}{{$titleArray = $titleArray | append (htmlEscape .)}}{{- end -}}
 {{- $title := "" -}}
 {{- if $titleArray -}}
-  {{- $title = delimit $titleArray " / " -}}
+  {{- $title = delimit $titleArray " / " | safeHTML -}}
 {{- end -}}
 {{- $widths := slice 400 800 1000 -}}
 {{- $srcset := slice -}}
@@ -33,8 +33,8 @@
       srcset="{{ delimit $srcset ", " }}" 
       sizes="100vw" 
       loading="lazy"
-      {{- with .Text }}alt="{{ . }}"{{ end -}}
-      {{- with $title }}title="{{ . }}"{{ end -}}
+      {{- with .Text }} alt="{{ . }}"{{ end -}}
+      {{- with $title }} title="{{ . }}"{{ end -}}
       />
   {{- else -}}
     <img src="{{ .Destination | safeURL }}" alt="{{ .Text }}" loading="lazy"/>
