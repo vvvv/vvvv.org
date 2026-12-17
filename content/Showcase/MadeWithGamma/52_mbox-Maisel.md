@@ -5,5 +5,6 @@ title: Maisel's Bier-Erlebniswelt
 subtitle: 
 link: https://www.m-box.de/maisels-bier-erlebniswelt/
 img: img/MadeWithGamma/mbox-Maisel.png
+draft: true
 ---
-Eine immersive räumliche Inszenierung macht den komplexen Prozess des Bierbrauens sinnlich erlebbar.
+An immersive spatial presentation makes the complex process of brewing beer a sensual experience.
