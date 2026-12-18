@@ -125,8 +125,8 @@ blog = '/blog/:sections[1]/:slug'
 		Headline = "Download"
 
 		[params.Download.gamma]
-		StableLink64 = "https://teamcity.vvvv.org/guestAuth/app/rest/builds/id:40621/artifacts/content/vvvv_gamma_8.0-win-x64_setup.exe"
-		StableLinkARM = "https://teamcity.vvvv.org/guestAuth/app/rest/builds/id:40622/artifacts/content/vvvv_gamma_8.0-win-arm64_setup.exe"
+		StableLink64 = "https://teamcity.vvvv.org/guestAuth/app/rest/builds/id:40646/artifacts/content/vvvv_gamma_8.1-win-x64_setup.exe"
+		StableLinkARM = "https://teamcity.vvvv.org/guestAuth/app/rest/builds/id:40647/artifacts/content/vvvv_gamma_8.1-win-arm64_setup.exe"
 		CurrentPreview64BuildType = "vvvv_gamma_Build20225"
 		CurrentPreviewArmBuildType = "vvvv_gamma_BuildWinArm64"
 
@@ -138,7 +138,7 @@ blog = '/blog/:sections[1]/:slug'
 		TabMac = "Mac / Parallels"
 
 		StableText  = "Download: Stable"
-		StableVersion = "Version: 8.0"
+		StableVersion = "Version: 8.1"
 
 		PreviewText = "Download: Preview"
 		PreviewLink = "PreviewDownloads"

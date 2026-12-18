@@ -90,3 +90,59 @@ fieldset[disabled] .btn-primary.active {
     color: theme.$strongOrange;
     background-color: #fff;
 }
+
+.action-btn {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 6px;
+    font-family: theme.$sans;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+    text-decoration: none;
+    margin: 0.25rem 0.5rem 0.25rem 0;
+
+    &:focus-visible {
+        outline: 2px solid #1f2328;
+        outline-offset: 2px;
+    }
+
+    &__icon {
+        width: 1em;
+        height: 1em;
+        flex-shrink: 0;
+    }
+
+    &--primary {
+        gap: 0.45rem;
+        padding: 0.45rem 0.95rem;
+        border: none;
+        background-color: #1f2328;
+        color: #ffffff;
+        transition: opacity 0.15s ease;
+
+        &:hover,
+        &:focus {
+            opacity: 0.88;
+            color: #ffffff;
+            text-decoration: none;
+        }
+    }
+
+    &--secondary {
+        gap: 0.35rem;
+        padding: 0.4rem 0.8rem;
+        border: 1px solid #d1d9e0;
+        background-color: #f6f8fa;
+        color: #1f2328;
+        transition: background-color 0.15s ease, border-color 0.15s ease;
+
+        &:hover,
+        &:focus {
+            background-color: #eaeef2;
+            border-color: #59636e;
+            color: #1f2328;
+            text-decoration: none;
+        }
+    }
+}

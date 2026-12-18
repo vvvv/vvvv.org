@@ -311,7 +311,7 @@ section#Blog
         }
     }
 
-    a:not(:has(img), .btn)
+    a:not(:has(img), .btn, .action-btn)
     {
       color: #000 !important;
       text-decoration: underline;
