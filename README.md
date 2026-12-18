@@ -19,6 +19,7 @@ For embedding external media use these short codes:
 * Vimeo: `{{< "vimeo" "761078720" >}}` Parameters: "Vimeo ID"
 * Youtube: `{{< youtube "761078720" "123">}}` Parameters: "Youtube ID" "Starttime"
 * Pic (image, that hugo won't rescale): {{< pic src="foo.png" alt="bar" title="bar" width="10">}}. alt, title, width - optional. width is in px.
+* Action Button: `{{< button text="Getting Started" href="https://thegraybook.vvvv.org/" >}}` Parameters: `text`, `href` (or positional `"text" "href"`), optional `variant="primary|secondary"` (default `primary`), `arrow="true|false"` (default `true`), `external="true|false"` (auto-detected for `http`/`https`).
  
 ## Local build:
 * [Download Hugo](https://github.com/gohugoio/hugo/releases/), unzip and place that into some folder
