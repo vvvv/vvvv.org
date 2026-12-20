@@ -1,7 +1,7 @@
 ---
 title: |-
     Latest release:
-    vvvv gamma 8.0
+    vvvv gamma 8.1
 weight: 1
 button:
     title: Download
