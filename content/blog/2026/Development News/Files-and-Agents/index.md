@@ -123,7 +123,7 @@ Use this prompt with your coding agent to try it:
 </div>
 
 <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.5em; margin-bottom: 1.5em;">
-  <img src="octopus.png" alt="Pink octopus" style="width: 100px; height: auto;">
+  <img src="octopus.webp" alt="Pink octopus" style="width: 100px; height: auto;">
   <a href="https://matrix.to/#/#vvvv-agentic:matrix.org">Join us in the chat</a>
 </div>
 
