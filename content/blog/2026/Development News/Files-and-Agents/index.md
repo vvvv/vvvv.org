@@ -85,7 +85,7 @@ Regarding bytes, we lost about 80%. Expect the files to be much smaller.
 
 ![File size comparison](filesize.png)
 
-## Patching with Robots 
+## Patching with Creatures 
 The main goal is to keep you in the loop.
  * show changes that thing did while you were away 
  * give it insight into what you changed
