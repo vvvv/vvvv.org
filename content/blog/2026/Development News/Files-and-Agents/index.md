@@ -22,6 +22,11 @@ And while XML and JSON are text-based, they're not what you'd call human-readabl
 Textual readability is of value in situations where you are handling bigger projects in a team.
 Teamwork these days can also mean the human-in-the-loop interaction with LLMs. So yes, we wanted to make it less cumbersome for an agent to make sense of patches and work together with you.
 
+![Main application](app.png)
+
+<details>
+<summary style="margin-bottom: 0.75em;"><h3 style="display: inline;">More about the format</h3></summary>
+
 ### Approach and design goals
 
 With the new file format these creatures would be able to make sense of patches just by looking at the files on disk – even in situations where vvvv isn't running! 
@@ -29,8 +34,6 @@ With the new file format these creatures would be able to make sense of patches 
 While our whole love is ___touchable___ programs, we didn't shy away from asking: can we make the text-based version readable in a way like textual programming languages and are there even aspects where the text-based version adds some more insight?
 
 ### A language with two representations
-
-![Main application](app.png)
 
 While searching for the right words for that language we found parts that are descriptive in nature, others are meant to be read like in an imperative language, where a line's position also tells us something about _when_ nodes get called.
 
@@ -84,6 +87,8 @@ Let's zoom out again.
 Regarding bytes, we lost about 80%. Expect the files to be much smaller.
 
 ![File size comparison](filesize.png)
+
+</details>
 
 ## Patching with Creatures 
 The main goal is to keep you in the loop.
