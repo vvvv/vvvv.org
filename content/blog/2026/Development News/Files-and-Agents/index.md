@@ -4,7 +4,8 @@ author: "gregsn"
 date: "2026-12-24"
 title: "Preview: Files and Agents"
 slug: "files-and-agents"
-description: "One language with two representations"
+description: "One language, two representations and a few creatures"
+thumb: "octopus.webp"
 ---
 
 Dear patchers,
