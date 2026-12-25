@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "vvvv-cli",
+      "type": "skill-md",
+      "description": "Install and use vvvv-cli to create, pull to text (.vls), edit, apply, inspect nodes, run, and snapshot vvvv gamma patches on Windows, and navigate vvvv documentation and packages.",
+      "url": "https://vvvv.org/agent-skills/vvvv-cli/SKILL.md",
+      "digest": "sha256:064daefc8d5846f87aacf9ff1a140b2273fc1419a9769ba1abe868ff1b99a3b5"
+    }
+  ]
+}
