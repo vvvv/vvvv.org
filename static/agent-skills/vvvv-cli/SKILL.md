@@ -59,7 +59,7 @@ vvvv-cli snapshot Main.vl --window
 - The Gray Book (official docs) index: `https://thegraybook.vvvv.org/llms.txt`
 - The Gray Book structured JSON catalog: `https://thegraybook.vvvv.org/docs-index.json`
 - The Gray Book focused bundles: `llms-reference.txt`, `llms-3d.txt`, `llms-extending.txt`, `llms-full.txt` (under `https://thegraybook.vvvv.org/`)
-- VL Packages (NuGets): `https://vvvv.org/packs/`
+- VL Packages API & browser: `https://io.vvvv.org/v1/packs` (`https://vvvv.org/packs/`)
 - Editor Extensions (including `VL.MCP.HDE`): `https://vvvv.org/extensions/`
 - Downloads (vvvv gamma 8.x stable & previews): `https://vvvv.org/download/`
 - Agentic patching chat: `https://matrix.to/#/#vvvv-agentic:matrix.org`

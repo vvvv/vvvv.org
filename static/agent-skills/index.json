@@ -6,7 +6,14 @@
       "type": "skill-md",
       "description": "Install and use vvvv-cli to create, pull to text (.vls), edit, apply, inspect nodes, run, and snapshot vvvv gamma patches on Windows, and navigate vvvv documentation and packages.",
       "url": "https://vvvv.org/agent-skills/vvvv-cli/SKILL.md",
-      "digest": "sha256:064daefc8d5846f87aacf9ff1a140b2273fc1419a9769ba1abe868ff1b99a3b5"
+      "digest": "sha256:b4c9850f1b4912075768971928342b967b73a88ff8210ec0868236a42f796012"
+    },
+    {
+      "name": "vvvv-packs",
+      "type": "skill-md",
+      "description": "Discover and search official and community VL packages (packs) and HDE editor extensions via https://io.vvvv.org/v1/packs, vvvv.org/packs, and NuGet.",
+      "url": "https://vvvv.org/agent-skills/vvvv-packs/SKILL.md",
+      "digest": "sha256:a17201b142a3e75a98b9c73fd285d65881c2d78830a5fcfdf5011de5360387e7"
     }
   ]
 }

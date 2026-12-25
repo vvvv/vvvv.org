@@ -1,29 +1,30 @@
 # vvvv
 
-> Official website for vvvv (vvvv gamma 8.x) — a visual live-programming environment for .NET used for real-time 2D/3D graphics, interactive installations, projection mapping, custom media servers, hardware/sensor integration, and standalone Windows application deployment.
+> Official website for vvvv (vvvv gamma 8.x) - a visual live-programming environment for .NET used for real-time 2D/3D graphics, interactive installations, projection mapping, custom media servers, hardware/sensor integration, and standalone Windows application deployment.
 
 ## Agentic & Machine-Readable Resources
 
 - [vvvv CLI (vvvv-cli)](https://vvvv.org/cli/): Official command-line tool for creating, editing as text (`.vls`), inspecting nodes, running, and snapshotting vvvv gamma patches on Windows (`irm https://vvvv.org/cli/install.ps1 | iex`).
+- [VL Packs Catalog API (io.vvvv.org/v1/packs)](https://io.vvvv.org/v1/packs): Canonical machine-readable JSON API of all official and community VL NuGet packages, including `projectUrl` repository links, versions, tags, and categories (browse UI at `https://vvvv.org/packs/`).
 - [Preview: Files and Agents](https://vvvv.org/blog/2026/files-and-agents/): Overview of the human- and LLM-readable `.vls` text patch format, auto-layout, and agentic patching workflow.
 - [Agentic Resource Discovery Manifest (ard.json)](https://vvvv.org/ard.json): ARD catalog of machine-readable agent skills and resources for vvvv (`https://vvvv.org/.well-known/ard.json`).
-- [vvvv CLI Agent Skills Index](https://vvvv.org/agent-skills/index.json): Discoverable Agent Skill (`SKILL.md`) for installing and using `vvvv-cli` to work with vvvv patches.
-- [The Gray Book — llms.txt](https://thegraybook.vvvv.org/llms.txt): Structured index of the official vvvv gamma and VL documentation with per-page `.md` endpoints.
-- [The Gray Book — Full Documentation Corpus (llms-full.txt)](https://thegraybook.vvvv.org/llms-full.txt): Complete active vvvv gamma 8.x documentation concatenated in TOC order for single-context LLM ingestion.
-- [The Gray Book — Reference Manual Bundle (llms-reference.txt)](https://thegraybook.vvvv.org/llms-reference.txt): Getting Started, Development Environment, VL Language, Libraries, Extending, and Best Practice.
-- [The Gray Book — 3D Graphics & Stride Bundle (llms-3d.txt)](https://thegraybook.vvvv.org/llms-3d.txt): Rendering, shaders, TextureFX, models, projection mapping, VR, and GPU debugging.
-- [The Gray Book — Extending vvvv Bundle (llms-extending.txt)](https://thegraybook.vvvv.org/llms-extending.txt): Writing C# nodes, forwarding .NET libraries, custom regions, node factories, and publishing packs.
-- [The Gray Book — Documentation Catalog JSON (docs-index.json)](https://thegraybook.vvvv.org/docs-index.json): Structured page index with titles, descriptions, headings, breadcrumbs, and Markdown URLs.
-- [The Gray Book — ARD Manifest (ard.json)](https://thegraybook.vvvv.org/ard.json): ARD catalog of machine-readable agent skills for The Gray Book.
-- [The Gray Book — Agent Skills Index](https://thegraybook.vvvv.org/agent-skills/index.json): Discoverable Agent Skill for querying The Gray Book Markdown endpoints and using `vvvv-cli`.
+- [vvvv Agent Skills Index](https://vvvv.org/agent-skills/index.json): Discoverable Agent Skills (`vvvv-cli` and `vvvv-packs`) for working with vvvv patches and finding VL NuGet packages.
+- [The Gray Book - llms.txt](https://thegraybook.vvvv.org/llms.txt): Structured index of the official vvvv gamma and VL documentation with per-page `.md` endpoints.
+- [The Gray Book - Full Documentation Corpus (llms-full.txt)](https://thegraybook.vvvv.org/llms-full.txt): Complete active vvvv gamma 8.x documentation concatenated in TOC order for single-context LLM ingestion.
+- [The Gray Book - Reference Manual Bundle (llms-reference.txt)](https://thegraybook.vvvv.org/llms-reference.txt): Getting Started, Development Environment, VL Language, Libraries, Extending, and Best Practice.
+- [The Gray Book - 3D Graphics & Stride Bundle (llms-3d.txt)](https://thegraybook.vvvv.org/llms-3d.txt): Rendering, shaders, TextureFX, models, projection mapping, VR, and GPU debugging.
+- [The Gray Book - Extending vvvv Bundle (llms-extending.txt)](https://thegraybook.vvvv.org/llms-extending.txt): Writing C# nodes, forwarding .NET libraries, custom regions, node factories, and publishing packs.
+- [The Gray Book - Documentation Catalog JSON (docs-index.json)](https://thegraybook.vvvv.org/docs-index.json): Structured page index with titles, descriptions, headings, breadcrumbs, and Markdown URLs.
+- [The Gray Book - ARD Manifest (ard.json)](https://thegraybook.vvvv.org/ard.json): ARD catalog of machine-readable agent skills for The Gray Book.
+- [The Gray Book - Agent Skills Index](https://thegraybook.vvvv.org/agent-skills/index.json): Discoverable Agent Skill for querying The Gray Book Markdown endpoints and using `vvvv-cli`.
 
 ## Core Pages
 
 - [Home](https://vvvv.org/): Overview of vvvv, visual live-programming for .NET.
 - [Features](https://vvvv.org/features/): Interactive installations, large-scale projection mapping, custom media servers, real-time 3D/2D graphics, rapid prototyping, .NET extensibility, and standalone app deployment.
 - [Download](https://vvvv.org/download/): Stable (Windows x64 and ARM64) and daily preview installers for vvvv gamma; free for non-commercial, evaluation, and educational use.
-- [Packs (VL Packages)](https://vvvv.org/packs/): Directory of official and community NuGet packages for vvvv gamma (Stride 3D, Fuse GPU shaders, Skia 2D, Avalonia UI, depth cameras, LiDAR, DMX/ArtNet, lasers, OSC, MIDI, computer vision, machine learning, robotics).
-- [Editor Extensions](https://vvvv.org/extensions/): Optional HDE extensions for the vvvv gamma editor, including `VL.MCP.HDE` (live MCP bridge), snippets, TUIO simulator, and Spout monitor.
+- [Packs (VL Packages)](https://vvvv.org/packs/): Interactive directory of official and community NuGet packages for vvvv gamma (Stride 3D, Fuse GPU shaders, Skia 2D, Avalonia UI, depth cameras, LiDAR, DMX/ArtNet, lasers, OSC, MIDI, computer vision, machine learning, robotics; JSON API at `https://io.vvvv.org/v1/packs`).
+- [Editor Extensions](https://vvvv.org/extensions/): Optional HDE extensions for the vvvv gamma editor, including `VL.MCP.HDE`, snippets, TUIO simulator, and Spout monitor.
 - [Showcase](https://vvvv.org/showcase/): Gallery and showreels of installations, exhibitions, stage designs, and generative art built with vvvv.
 - [Blog](https://vvvv.org/blog/): Release announcements, development news, monthly reviews, workshops, and community events.
 - [Learn](https://vvvv.org/learn/): Getting started guides, courses at The NODE Institute, video tutorials, and the integrated Help Browser.

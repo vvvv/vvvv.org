@@ -24,6 +24,9 @@
 {{ with .OutputFormats.Get "rss" -}}
     {{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
 {{ end -}}
+{{- if and .IsSection (eq .Section "packs") }}
+<link rel="alternate" type="application/json" href="https://io.vvvv.org/v1/packs" />
+{{- end }}
 
 {{ "<!-- Favicon -->" | safeHTML }}
 <link rel="shortcut icon" href="{{ .Site.Params.favicon | relURL }}">

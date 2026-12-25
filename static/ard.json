@@ -1,16 +1,20 @@
 {
   "entries": [
     {
-      "identifier": "urn:air:vvvv.org:skill:vvvv-cli",
-      "displayName": "vvvv CLI (vvvv-cli) - Agentic Patching Skill",
+      "identifier": "urn:air:vvvv.org:skill:vvvv",
+      "displayName": "vvvv CLI (vvvv-cli) & VL Packs Skills",
       "type": "application/agent-skills+json",
       "url": "https://vvvv.org/agent-skills/index.json",
-      "description": "Agent skill for installing and using vvvv-cli (https://vvvv.org/cli/) to create, pull to text (.vls), edit, apply, inspect nodes, run, and snapshot vvvv gamma patches on Windows.",
+      "description": "Agent skills for installing and using vvvv-cli (https://vvvv.org/cli/) to work with vvvv gamma patches on Windows, and for discovering VL packages and editor extensions via https://io.vvvv.org/v1/packs and https://vvvv.org/packs/.",
+      "capabilities": [
+        "vvvv-cli",
+        "vvvv-packs"
+      ],
       "representativeQueries": [
-        "How do I install and use vvvv-cli to work with vvvv patches from the command line?",
-        "How do I create a new vvvv gamma patch and edit it as text with vvvv-cli?",
-        "How do I find nodes, run a vvvv patch, and take a window snapshot with vvvv-cli?",
-        "Where can I find vvvv gamma downloads, VL packs, and official agentic resources?"
+        "How do I install and use vvvv-cli to create, edit as text (.vls), run, and snapshot vvvv patches?",
+        "What VL packs or NuGet libraries exist for vvvv gamma (shaders, 3D, UI, depth cameras, LiDAR, DMX, robotics)?",
+        "Where is the machine-readable catalog of VL packages and editor extensions on vvvv.org?",
+        "How do I find nodes and build a vvvv gamma patch from the command line?"
       ]
     },
     {

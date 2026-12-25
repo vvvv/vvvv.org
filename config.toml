@@ -54,6 +54,12 @@ blog = '/blog/:sections[1]/:slug'
     mediatype = "application/json"
     baseName = "index"
 
+[[cascade]]
+  outputs = ["html", "json"]
+  [cascade.target]
+    kind = "section"
+    path = "{/packs,/extensions}"
+
 [params]
 
 		title = "vvvv - visual live-programming for .NET"
