@@ -10,9 +10,9 @@
 {{ end }}
 
 {{ if eq $category "Monthly Reviews" }}
-    <div class="post-thumb"><img src="/img/blog/review-thumb.png" class="img-fluid"/></div>
+    <div class="post-thumb"><img src="/img/blog/review-thumb.webp" class="img-fluid"/></div>
 {{ else if ne $thumb "" }}
     <div class="post-thumb"><img src="{{ $thumb.Permalink }}" class="img-fluid"/></div>
 {{ else }}
-    <div class="post-thumb"><img src="/img/blog/grey-thumb.png" class="img-fluid"/></div>
+    <div class="post-thumb"><img src="/img/blog/grey-thumb.webp" class="img-fluid"/></div>
 {{ end }}
