@@ -1,1 +1,5 @@
+User-agent: *
+Allow: /
+
+Agentmap: https://vvvv.org/ard.json
 Sitemap: https://vvvv.org/sitemap.xml

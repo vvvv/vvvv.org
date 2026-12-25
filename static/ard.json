@@ -1,0 +1,30 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:vvvv.org:skill:vvvv-cli",
+      "displayName": "vvvv CLI (vvvv-cli) - Agentic Patching Skill",
+      "type": "application/agent-skills+json",
+      "url": "https://vvvv.org/agent-skills/index.json",
+      "description": "Agent skill for installing and using vvvv-cli (https://vvvv.org/cli/) to create, pull to text (.vls), edit, apply, inspect nodes, run, and snapshot vvvv gamma patches on Windows.",
+      "representativeQueries": [
+        "How do I install and use vvvv-cli to work with vvvv patches from the command line?",
+        "How do I create a new vvvv gamma patch and edit it as text with vvvv-cli?",
+        "How do I find nodes, run a vvvv patch, and take a window snapshot with vvvv-cli?",
+        "Where can I find vvvv gamma downloads, VL packs, and official agentic resources?"
+      ]
+    },
+    {
+      "identifier": "urn:air:vvvv.org:skill:the-gray-book",
+      "displayName": "The Gray Book - vvvv gamma & VL Documentation Skill",
+      "type": "application/agent-skills+json",
+      "url": "https://thegraybook.vvvv.org/agent-skills/index.json",
+      "description": "Agent skill for navigating the official vvvv gamma and VL documentation (The Gray Book) via Markdown endpoints (llms.txt, llms-full.txt, docs-index.json, per-page .md) and working with vvvv patches.",
+      "representativeQueries": [
+        "How do I create a custom C# node or forward a .NET library in vvvv gamma?",
+        "How do regions, process nodes, and pads work in VL?",
+        "How do I render 3D scenes, materials, and shaders with Stride in vvvv gamma?",
+        "Where can I read the official vvvv gamma documentation in Markdown format?"
+      ]
+    }
+  ]
+}

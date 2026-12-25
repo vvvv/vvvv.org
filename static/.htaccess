@@ -32,3 +32,6 @@ RewriteRule ^features/developerfriendly/?$ /features/#developer-friendly [NE,R=3
 RewriteRule ^features/extendability/?$ /features/#extendability [NE,R=301,L]
 RewriteRule ^features/deployment/?$ /features/#deployment [NE,R=301,L]
 
+# Serve ARD manifest at well-known path from single source /ard.json
+RewriteRule ^\.well-known/ard\.json$ /ard.json [L]
+

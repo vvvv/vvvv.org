@@ -8,6 +8,8 @@
 <meta name="description" content="{{if isset .Params "description"}}{{.Params.description}}{{else}}{{.Site.Params.description}}{{end}}">
 
 <link rel="canonical" href="{{ .Permalink }}" />
+<link rel="alternate" type="text/plain" title="llms.txt" href="{{ "llms.txt" | absURL }}" />
+<link rel="ard" href="{{ "ard.json" | absURL }}" />
 
 {{/* <link rel="image_src" href="{{ partial "ogimage" . }}" /> */}}
 {{/* {{ partial "ogdata" . }} */}}
