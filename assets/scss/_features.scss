@@ -141,6 +141,38 @@
     padding-bottom: 1rem;
   }
 
+  .feature-section-title{
+    font-size: 3rem;
+    padding-bottom: 1rem;
+    color: #000;
+  }
+
+  .feature-detail-link{
+    margin-top: 1.5rem;
+    font-weight: 600;
+  }
+
+  .feature-lead{
+    font-size: 1.2rem;
+    color: #444;
+    margin-bottom: 1.5rem;
+  }
+
+  .feature-faq{
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid #dfdfdf;
+
+    h2{
+      font-size: 1.75rem;
+    }
+
+    h3{
+      font-size: 1.2rem;
+      margin-top: 1.75rem;
+    }
+  }
+
   h2{
     font-size: 2.5rem;
     color: #666;

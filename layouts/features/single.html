@@ -4,13 +4,22 @@
 
 {{ define "main" }}
 
-  {{ $pages := .CurrentSection.RegularPages.ByWeight }}
+  <article class="feature-single">
+    <section id="{{ .Title | anchorize }}">
+      <h1>{{ .Params.seoHeadline | default .Title }}</h1>
+      {{ with .Params.lead }}<p class="feature-lead">{{ . }}</p>{{ end }}
+      {{ .Content }}
 
-  {{ range $pages }}
-      <section>
-        <h1>{{ .Title }}</h1>
-        {{ .Content }}
-      </section>
-  {{ end }}
+      {{ with .Params.faq }}
+      <div class="feature-faq">
+        <h2>FAQ</h2>
+        {{ range . }}
+        <h3>{{ .question }}</h3>
+        <p>{{ .answer | markdownify }}</p>
+        {{ end }}
+      </div>
+      {{ end }}
+    </section>
+  </article>
 
 {{ end }}

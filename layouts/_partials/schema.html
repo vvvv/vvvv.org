@@ -62,18 +62,17 @@
 
 {{/* Download */}}
 {{- if or (eq .Section "download") (eq .RelPermalink "/download/") -}}
-{{- $gammaVersion := .Site.Params.latestGammaVersion | default (strings.TrimSpace (strings.TrimPrefix "Version:" (.Site.Params.download.gamma.StableVersion | default ""))) | default "8.1" -}}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "vvvv gamma",
-  "operatingSystem": "Windows 11",
+  "operatingSystem": "Windows 10, Windows 11",
   "applicationCategory": "MultimediaApplication",
   "description": "vvvv is a visual live-programming environment for .NET used for interactive installations, real-time graphics, projection mapping, and custom media servers.",
   "downloadUrl": "https://vvvv.org/download/",
   "url": "https://vvvv.org/download/",
-  "softwareVersion": "{{ $gammaVersion }}",
+  "softwareVersion": "{{ .Site.Params.Download.gamma.StableVersion | strings.TrimPrefix "Version: " | default "8.1" }}",
   "fileFormat": "application/x-msdownload",
   "offers": [
     {
@@ -109,40 +108,53 @@
 {{- end -}}
 
 {{- if gt (len $items) 0 -}}
+  {{- $listItems := slice -}}
+  {{- range $index, $pack := $items -}}
+    {{- $cat := "All" -}}
+    {{- with $pack.category -}}
+      {{- $cat = . -}}
+    {{- else -}}
+      {{- with $pack.categories -}}
+        {{- if gt (len .) 0 -}}
+          {{- $firstCat := index . 0 -}}
+          {{- if reflect.IsSlice $firstCat -}}
+            {{- if gt (len $firstCat) 0 -}}{{- $cat = index $firstCat 0 -}}{{- end -}}
+          {{- else -}}
+            {{- $cat = $firstCat -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $app := dict
+      "@type" "SoftwareApplication"
+      "name" ($pack.title | default $pack.id)
+      "description" ($pack.summary | default $pack.description | default "VL package for vvvv gamma")
+      "applicationCategory" "DeveloperApplication"
+      "operatingSystem" "Windows 10, Windows 11"
+      "url" (printf "https://vvvv.org/packs/?c=%s#%s" ($cat | urlquery) $pack.id)
+    -}}
+    {{- with ($pack.latestVersion | default $pack.version) -}}
+      {{- $app = merge $app (dict "softwareVersion" .) -}}
+    {{- end -}}
+    {{- with $pack.authors -}}
+      {{- $authorName := . -}}
+      {{- if reflect.IsSlice . -}}
+        {{- $authorName = delimit . ", " -}}
+      {{- end -}}
+      {{- $app = merge $app (dict "author" (dict "@type" "Person" "name" $authorName)) -}}
+    {{- end -}}
+    {{- $listItems = $listItems | append (dict "@type" "ListItem" "position" (add $index 1) "item" $app) -}}
+  {{- end -}}
+  {{- $packsSchema := dict
+    "@context" "https://schema.org"
+    "@type" "ItemList"
+    "name" (cond (eq .Section "extensions") "VL Extensions for vvvv" "VL Packages for vvvv")
+    "description" "Directory of community and official packages, plugins, and libraries for vvvv gamma."
+    "numberOfItems" (len $items)
+    "itemListElement" $listItems
+  -}}
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": {{ if eq .Section "extensions" }}"VL Extensions for vvvv"{{ else }}"VL Packages for vvvv"{{ end }},
-  "description": "Directory of community and official packages, plugins, and libraries for vvvv gamma.",
-  "numberOfItems": {{ len $items }},
-  "itemListElement": [
-    {{- range $index, $pack := $items }}
-    {{- if $index }},{{ end }}
-    {
-      "@type": "ListItem",
-      "position": {{ add $index 1 }},
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": {{ $pack.title | default $pack.id | jsonify }},
-        "description": {{ with $pack.description }}{{ . | jsonify }}{{ else }}"VL package for vvvv gamma"{{ end }},
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Windows 11",
-        "url": {{ printf "https://vvvv.org/packs/?c=%s#%s" ($pack.category | default "All") $pack.id | jsonify }},
-        {{- with $pack.version }}
-        "softwareVersion": {{ . | jsonify }},
-        {{- end }}
-        {{- with $pack.authors }}
-        "author": {
-          "@type": "Person",
-          "name": {{ . | jsonify }}
-        },
-        {{- end }}
-      }
-    }
-    {{- end }}
-  ]
-}
+{{ $packsSchema | jsonify (dict "indent" "  ") | safeJS }}
 </script>
 {{- end -}}
 
@@ -182,6 +194,27 @@
     }
   }
 }
+</script>
+{{- end -}}
+
+{{/* FAQPage */}}
+{{- with .Params.faq -}}
+  {{- $mainEntity := slice -}}
+  {{- range . -}}
+    {{- $qa := dict
+      "@type" "Question"
+      "name" .question
+      "acceptedAnswer" (dict "@type" "Answer" "text" (.answer | markdownify | plainify))
+    -}}
+    {{- $mainEntity = $mainEntity | append $qa -}}
+  {{- end -}}
+  {{- $faqSchema := dict
+    "@context" "https://schema.org"
+    "@type" "FAQPage"
+    "mainEntity" $mainEntity
+  -}}
+<script type="application/ld+json">
+{{ $faqSchema | jsonify (dict "indent" "  ") | safeJS }}
 </script>
 {{- end -}}
 

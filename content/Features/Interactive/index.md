@@ -1,6 +1,17 @@
 ---
 title: Interactive
 weight: 2
+seoTitle: "Interactive Installation Software: LiDAR, Motion Capture & Multi-Touch | vvvv"
+seoHeadline: "Interactive Installation & Sensor Tracking Software"
+description: "Build interactive museum exhibits, crowd-tracked spaces, and multi-touch walls with LiDAR, depth cameras, OptiTrack and Captury motion capture, TUIO, Rive, and real-time graphics in vvvv."
+lead: "Connect crowd tracking, LiDARs, depth cameras, motion capture, and multi-touch hardware directly to real-time 2D/3D visuals for exhibitions and public spaces."
+faq:
+  - question: "Which depth cameras and LiDAR sensors work with vvvv?"
+    answer: "For large-space crowd tracking, vvvv integrates with **Augmenta** and **BlueIOT**. For custom sensor setups, a wide range of depth cameras and LiDARs are supported via packages in the [Devices section](/packs/?c=Devices#Depth%20Cameras) of the packs browser."
+  - question: "How do I build multi-touch walls, floors, or tabletop exhibits in vvvv?"
+    answer: "vvvv supports **TUIO** for tangible and multi-touch surfaces, **TrackObjects** for assigning stable unique IDs to tracked points over time, **Rive** for interactive vector UI with bi-directional data binding, and **CEF** for rendering web content."
+  - question: "Does vvvv support full-body motion capture?"
+    answer: "Yes. Professional skeletal motion capture is integrated via **OptiTrack** and **Captury**, alongside lower-cost tracking options listed under [Motion Capture](/packs/?c=Motion%20Capture) in the packs browser."
 ---
 Interactivity is a wide topic and often involves external systems, sensors or protocols. vvvv brings them all together and connects them to realtime output.
 

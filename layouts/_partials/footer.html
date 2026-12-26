@@ -1,6 +1,46 @@
 {{ "<!-- FOOTER -->" | safeHTML }}
-<footer id="footer" class="grayLight">
+<footer id="footer" class="grayLight pt-4 border-top">
   <div class="container">
+    <div class="row pt-2 pb-3">
+      <div class="col-6 col-md-4 mb-3">
+        <h6 class="text-uppercase font-weight-bold mb-2">Capabilities</h6>
+        <ul class="list-unstyled mb-0">
+          <li class="mb-1"><a href="/features/largescale/">Projection Mapping &amp; LED Walls</a></li>
+          <li class="mb-1"><a href="/features/interactive/">Interactive Installations &amp; Sensors</a></li>
+          <li class="mb-1"><a href="/features/mediaserver/">Custom Media Servers</a></li>
+          <li class="mb-1"><a href="/features/rapidprototyping/">Rapid Prototyping &amp; Hardware IO</a></li>
+          <li class="mb-1"><a href="/features/visualliveprogramming/">Visual Live-Programming (.NET)</a></li>
+          <li class="mb-1"><a href="/features/developerfriendly/">Developer-Friendly Visual IDE</a></li>
+          <li class="mb-1"><a href="/features/extendability/">C# Nodes &amp; .NET Extendability</a></li>
+          <li class="mb-1"><a href="/features/deployment/">Standalone App Deployment</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-4 mb-3">
+        <h6 class="text-uppercase font-weight-bold mb-2">Hardware &amp; Packs</h6>
+        <ul class="list-unstyled mb-0">
+          <li class="mb-1"><a href="/packs/?c=Devices#Depth%20Cameras">Depth Cameras &amp; LiDAR</a></li>
+          <li class="mb-1"><a href="/packs/?c=Motion%20Capture">Motion Capture (OptiTrack, Captury)</a></li>
+          <li class="mb-1"><a href="/packs/?c=Projection%20Mapping">Projection Mapping Tools</a></li>
+          <li class="mb-1"><a href="/packs/?c=Devices#Lighting">Lighting (DMX, Art-Net, sACN)</a></li>
+          <li class="mb-1"><a href="/packs/?c=Devices#Lasers">Laser Control (DACs)</a></li>
+          <li class="mb-1"><a href="/packs/?c=IO">Protocols (OSC, MQTT, TUIO, NDI)</a></li>
+          <li class="mb-1"><a href="/extensions/">Editor Extensions</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-4 mb-3">
+        <h6 class="text-uppercase font-weight-bold mb-2">Explore vvvv</h6>
+        <ul class="list-unstyled mb-0">
+          <li class="mb-1"><a href="/features/">All Features Overview</a></li>
+          <li class="mb-1"><a href="/showcase/">Installation Showcase</a></li>
+          <li class="mb-1"><a href="/download/">Download vvvv gamma</a></li>
+          <li class="mb-1"><a href="/blog/">Blog &amp; Releases</a></li>
+          <li class="mb-1"><a href="/community/">Community Directory</a></li>
+          <li class="mb-1"><a href="/forhire/">Hire vvvv Specialists</a></li>
+          <li class="mb-1"><a href="/support/">Support &amp; Consulting</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="my-3" style="border-color: rgba(0,0,0,0.1);">
     <div class="row">
       <div class="col">
         <p>{{ .Site.Params.footer.hugoText | markdownify}}<br>

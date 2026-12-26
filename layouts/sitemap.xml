@@ -12,6 +12,14 @@
     <loc>{{- .Site.BaseURL -}}features</loc>
     <changefreq>weekly</changefreq>
   </url>
+  {{- with .Site.GetPage "features" -}}
+    {{- range .RegularPages.ByWeight }}
+  <url>
+    <loc>{{- .Permalink -}}</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+    {{- end -}}
+  {{- end -}}
   <url>
     <loc>{{- .Site.BaseURL -}}blog</loc>
     <changefreq>weekly</changefreq>

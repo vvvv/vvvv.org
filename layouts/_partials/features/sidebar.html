@@ -4,10 +4,18 @@
 
 <nav id="features-menu">
   <ul class="nav featuresMenu">
-    {{ range $pages }}
-      <li class="nav-item">
-        <a href="#{{ .Title | anchorize }}" class="nav-link">{{ .Title }}</a>
-      </li>
-    {{ end }}
+    {{- if $current.IsSection -}}
+      {{ range $pages }}
+        <li class="nav-item">
+          <a href="#{{ .Title | anchorize }}" class="nav-link">{{ .Title }}</a>
+        </li>
+      {{ end }}
+    {{- else -}}
+      {{ range $pages }}
+        <li class="nav-item">
+          <a href="{{ .RelPermalink }}" class="nav-link{{ if eq .RelPermalink $current.RelPermalink }} active{{ end }}">{{ .Title }}</a>
+        </li>
+      {{ end }}
+    {{- end -}}
   </ul>
 </nav>

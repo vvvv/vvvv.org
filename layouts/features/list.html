@@ -4,12 +4,15 @@
 
 {{ define "main" }}
 
+  <h1 class="sr-only">{{ .Params.seoHeadline | default "vvvv Features: Visual Live-Programming, Projection Mapping, Interactive Installations & Media Servers" }}</h1>
+
   {{ $pages := .CurrentSection.RegularPages.ByWeight }}
 
   {{ range $pages }}
       <section id="{{ .Title | anchorize }}">
-        <h1>{{ .Title }}</h1>
+        <h2 class="feature-section-title">{{ .Title }}</h2>
         {{ .Content }}
+        <p class="feature-detail-link"><a href="{{ .RelPermalink }}">Explore {{ .Title }} in detail &rarr;</a></p>
       </section>
   {{ end }}
 

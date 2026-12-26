@@ -35,7 +35,7 @@
                 <h2>{{$elem.Title}}</h2>
                 {{ if (in .RawContent "<!--more-->") }}
                   {{ .Summary }}
-                  <a class="btn btn-secondary" href="/features#{{$elem.Title | anchorize}}" title="More">Read more</a>
+                  <a class="btn btn-secondary" href="{{ $elem.RelPermalink }}" title="Learn more about {{ $elem.Title }}">Read more</a>
                 {{ else }}
                   {{ .Content }}
                 {{ end }}

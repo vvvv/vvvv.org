@@ -3,14 +3,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="{{ .Site.Params.author }}">
 
-<title>{{ .Title }}</title>
+{{- $pageTitle := .Title -}}
+{{- if .Params.seoTitle -}}
+  {{- $pageTitle = .Params.seoTitle -}}
+{{- else if and (not .IsHome) (not (in (lower .Title) "vvvv")) -}}
+  {{- $pageTitle = printf "%s | vvvv" .Title -}}
+{{- end -}}
+<title>{{ $pageTitle }}</title>
 
 <meta name="description" content="{{if isset .Params "description"}}{{.Params.description}}{{else}}{{.Site.Params.description}}{{end}}">
 
 <link rel="canonical" href="{{ .Permalink }}" />
 
 {{/* <link rel="image_src" href="{{ partial "ogimage" . }}" /> */}}
-{{/* {{ partial "ogdata" . }} */}}
+{{ partial "ogdata" . }}
 {{/*{{ partial "structuredData/structuredData" . }}*/}}
 
 <link rel="shortlink" href="{{ .Permalink }}" />

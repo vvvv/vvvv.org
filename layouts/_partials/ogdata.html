@@ -1,10 +1,31 @@
+{{- $ogTitle := .Params.seoTitle | default .Title -}}
+{{- $ogDesc := .Site.Params.ogDescription -}}
+{{- if isset .Params "description" -}}
+  {{- $ogDesc = .Params.description -}}
+{{- end -}}
+{{- $ogImage := partial "ogimage" . -}}
+{{- $hasCustomOg := or .Params.ogImage (and (not .Params.thumb) .CurrentSection .CurrentSection.Params.ogImage) -}}
+{{- $ogWidth := 610 -}}
+{{- $ogHeight := 320 -}}
+{{- $ogImageType := "image/jpeg" -}}
+{{- $ogAlt := .Title -}}
+{{- if $hasCustomOg -}}
+  {{- $ogWidth = .Params.ogImageWidth | default .CurrentSection.Params.ogImageWidth | default 1200 -}}
+  {{- $ogHeight = .Params.ogImageHeight | default .CurrentSection.Params.ogImageHeight | default 630 -}}
+  {{- $ogImageType = .Params.ogImageType | default .CurrentSection.Params.ogImageType | default "image/png" -}}
+  {{- $ogAlt = .Params.ogImageAlt | default .CurrentSection.Params.ogImageAlt | default $ogTitle -}}
+{{- end -}}
 <meta property="og:site_name" content="{{ .Site.Params.title }}" />
 <meta property="og:type" content="website" />
-<meta property="og:url" content=" {{ .Permalink }}" />
-<meta property="og:title" content="{{ .Title }}" />
-<meta property="og:description" content="{{if isset .Params "description"}}{{.Params.description}}{{else}}{{.Site.Params.ogDescription}}{{end}}" />
-<meta property="og:image" content="{{ partial "ogimage" . }}" />
-<meta property="og:image:alt" content="{{ .Title }}" />
-<meta property="og:image:type" content="image/jpeg" />
-<meta property="og:image:width" content="610" />
-<meta property="og:image:height" content="320" />
+<meta property="og:url" content="{{ .Permalink }}" />
+<meta property="og:title" content="{{ $ogTitle }}" />
+<meta property="og:description" content="{{ $ogDesc }}" />
+<meta property="og:image" content="{{ $ogImage }}" />
+<meta property="og:image:alt" content="{{ $ogAlt }}" />
+<meta property="og:image:type" content="{{ $ogImageType }}" />
+<meta property="og:image:width" content="{{ $ogWidth }}" />
+<meta property="og:image:height" content="{{ $ogHeight }}" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="{{ $ogTitle }}" />
+<meta name="twitter:description" content="{{ $ogDesc }}" />
+<meta name="twitter:image" content="{{ $ogImage }}" />

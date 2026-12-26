@@ -1,18 +1,29 @@
 ---
 title: Media Server
 weight: 3
+seoTitle: "Custom Real-Time Media Server Software (Video, 3D, DMX & Lasers) | vvvv"
+seoHeadline: "Custom Real-Time Media Server Software"
+description: "Build custom Windows media servers with vvvv: high-performance video and DDS playback, Stride 3D and Skia 2D graphics, TextureFX shaders, VST3 audio, DMX/laser control, and custom ImGui UIs."
+lead: "Design and export tailored real-time media servers combining video playback, 3D/2D graphics, audio, DMX lighting, lasers, and your own custom operator UI."
+faq:
+  - question: "Why build a custom media server with vvvv instead of buying one off the shelf?"
+    answer: "Off-the-shelf media servers excel at fixed timeline workflows, whereas vvvv lets you tailor playback logic, interactive sensor input, shader effects, plugin architectures, and custom control UIs to exact project requirements—and export the result as a [standalone Windows application](https://thegraybook.vvvv.org/reference/hde/exporting.html)."
+  - question: "Can vvvv share video textures with other engines or media servers?"
+    answer: "Yes. vvvv supports real-time texture and parameter sharing (such as **Spout** and **NDI**) so you can route content between vvvv and other engines or media servers in either direction."
+  - question: "Can I ship my custom media server with its own user interface?"
+    answer: "Yes. You can build bi-directional operator UIs with **Dear ImGui** or other packages in the [UI section](/packs/?c=UI) of the packs browser, and export your media server as a standalone Windows app for easy [deployment](/features/deployment/)."
 ---
 
-When off-the-shelf media servers don't suite your needs, create your own with vvvv. All the components typically needed (video, audio, realtime graphics, lights, lasers) are there for you to customize and tailor to your specific use case. Combine with your own idea of a UI and finally export your media server as a windows app for easy [deployment](/features/deployment).
+When off-the-shelf media servers don't suit your needs, create your own with vvvv. All the components typically needed (video, audio, realtime graphics, lights, lasers) are there for you to customize and tailor to your specific use case. Combine with your own idea of a UI and finally export your media server as a windows app for easy [deployment](/features/deployment/).
 
 ![Elbphilharmonie](sbb_mediaserver.png "Schnelle Bunte Bilder")
 
 ### Audio, Video, Lights and Lasers
 
-- Image sequence playback (.dds files for best performance/quality)
-- Video playback based on Microsoft Media Foundation <!-- or VLC -->
-- [Projection Mapping](/features/largescale#projection-mapping) support via multiple thirdparty integrations
-- Shader based image effects (TextureFX)
+- [Image sequence playback](https://thegraybook.vvvv.org/reference/best-practice/video-synchronization.html) (.dds files for best performance/quality)
+- [Video playback](https://thegraybook.vvvv.org/reference/best-practice/video-playback.html) based on Microsoft Media Foundation <!-- or VLC -->
+- [Projection Mapping](/features/largescale/#projection-mapping) support via multiple thirdparty integrations
+- Shader based image effects ([TextureFX](https://thegraybook.vvvv.org/reference/libraries/3d/texturefx.html))
 - Multichannel audio engine with [VST3](https://en.wikipedia.org/wiki/Virtual_Studio_Technology) audio plugin integration 
 - Support for [protocols to control stage lights](https://vvvv.org/packs/?c=Devices#Lighting)
 - Support for [Lasers](https://vvvv.org/packs/?c=Devices#Lasers) plus a set of nodes to generate paths with blanking
@@ -21,14 +32,14 @@ When off-the-shelf media servers don't suite your needs, create your own with vv
 
 ### Realtime Graphics
 
-- [Stride](https://stride3d.net/) based (3d, stereoscopic, VR) rendering engine 
+- [Stride](https://stride3d.net/) based ([3D](https://thegraybook.vvvv.org/reference/libraries/graphics-3d.html), stereoscopic, [VR](https://thegraybook.vvvv.org/reference/libraries/3d/virtual-reality.html)) rendering engine 
 - [Skia](https://skia.org/) based 2d rendering engine 
 - [Rive](https://rive.app/) integration including bi-directional data-binding
 - [CEF](https://www.nuget.org/packages/VL.CEF) for rendering web content
 
 ### Integrations
 
-When it comes to running content of other engines or media servers through vvvv or the other way round, running vvvv content through other media servers or engines, there are not limits. It always comes down to parameter and texture sharing (think [Spout](https://spout.zeal.co/)) and can be realized in many ways. If you need a hand with this, we'd be happy to help, please [get in touch](mailto:devvvvs@vvvv.org).
+When it comes to running content of other engines or media servers through vvvv or the other way round, running vvvv content through other media servers or engines, there are no limits. It always comes down to parameter and texture sharing (think [Spout](https://spout.zeal.co/)) and can be realized in many ways. If you need a hand with this, we'd be happy to help, please [get in touch](mailto:devvvvs@vvvv.org).
 
 ### Plugin Architecture
 
