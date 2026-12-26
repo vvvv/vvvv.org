@@ -5,6 +5,27 @@ seoTitle: "Projection Mapping, LED Walls & Distributed Rendering Software | vvvv
 seoHeadline: "Projection Mapping, LED Walls & Distributed Rendering"
 description: "Build large-scale architectural projection mapping, multi-PC distributed rendering (Boygrouping), NVIDIA Quadro Sync LED walls, and real-time DMX, Art-Net, and laser shows with vvvv."
 lead: "Power architectural projection mapping, multi-PC LED walls, and synchronized light and laser installations from a single live-programming environment."
+ogImage: "img/og-features-largescale.png"
+ogImageAlt: "vvvv Projection Mapping & LED Walls (Living Architecture: Gehry / Refik Anadol Studio)"
+packCategories:
+  - name: "Projection Mapping"
+    url: "/packs/?c=Projection%20Mapping"
+    description: "Multi-projector auto-calibration (VIOSO, Scalable) and custom warping and blending tools"
+  - name: "Lighting"
+    url: "/packs/?c=Devices#Lighting"
+    description: "Real-time stage and architectural lighting via DMX, Art-Net, sACN, and PosiStageNet"
+  - name: "Lasers"
+    url: "/packs/?c=Devices#Lasers"
+    description: "Real-time ILDA laser DAC control and path generation with blanking"
+showcase:
+  - "50_RAS-Dataland"
+  - "45_m-box-expo-osaka"
+  - "47_RAS-Machine-Dreams-Biophilia"
+deepDive:
+  - heading: "Multi-Projector & Dome Auto-Calibration"
+    body: "Build architectural projection mapping, 360° dome projections, and multi-projector setups with automatic warping, edge blending, and color correction via **VIOSO** and **Scalable Display Systems**, or craft custom calibration pipelines using vvvv's [projection mapping tooling](https://thegraybook.vvvv.org/reference/libraries/3d/projectionmapping.html)."
+  - heading: "Synchronized Multi-PC Rendering & Frame Lock"
+    body: "Scale across as many render nodes as your venue requires using [Boygrouping](https://thegraybook.vvvv.org/reference/hde/boygrouping.html) for live distributed rendering, **NVIDIA Quadro Sync** for hardware genlock across multi-GPU LED walls, and [PTP High Precision Clock](https://thegraybook.vvvv.org/reference/best-practice/ptp.html) synchronization."
 faq:
   - question: "Which projector auto-calibration systems are integrated with vvvv?"
     answer: "vvvv natively integrates **VIOSO** and **Scalable Display Systems** for automatic multi-projector calibration, edge blending, and warping. Learn more about [projection mapping](https://thegraybook.vvvv.org/reference/libraries/3d/projectionmapping.html) or explore community packages in the [Projection Mapping](/packs/?c=Projection%20Mapping) section of the packs browser."

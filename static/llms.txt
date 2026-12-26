@@ -1,0 +1,41 @@
+# vvvv
+
+> vvvv gamma is a visual live-programming environment for .NET used for interactive installations, real-time graphics, projection mapping, custom media servers, and rapid prototyping to final production.
+
+## CLI & AI Agents
+
+- [vvvv-cli](https://vvvv.org/cli/): Command-line interface preview for creating, editing, inspecting, and running vvvv patches with AI agents and automation pipelines.
+- [vvvv-cli on GitHub](https://github.com/vvvv/cli): Source repository, installation script details, and usage instructions for `vvvv-cli`.
+- [The Gray Book llms.txt](https://thegraybook.vvvv.org/llms.txt): Official LLM-friendly index of the vvvv gamma and VL language documentation.
+
+## Capabilities & Features
+
+- [All Features Overview](https://vvvv.org/features/): Overview of vvvv gamma capabilities and architecture.
+- [Projection Mapping & LED Walls](https://vvvv.org/features/largescale/): Large-scale architectural projection mapping, multi-projector calibration, and distributed rendering.
+- [Interactive Installations & Sensors](https://vvvv.org/features/interactive/): Real-time sensor integration, depth cameras, LiDAR, motion capture, and multi-touch.
+- [Custom Media Servers](https://vvvv.org/features/mediaserver/): Multi-GPU LED wall playback, synchronized video output, shaders, lighting, and laser control.
+- [Rapid Prototyping & Hardware IO](https://vvvv.org/features/rapidprototyping/): Live patching workflows with hardware, network protocols, and external devices.
+- [Visual Live-Programming (.NET)](https://vvvv.org/features/visualliveprogramming/): Node-based visual programming powered by the VL language and .NET runtime.
+- [Developer-Friendly Visual IDE](https://vvvv.org/features/developerfriendly/): Strongly typed visual language with live compilation, debugging, and inspection.
+- [C# Nodes & .NET Extendability](https://vvvv.org/features/extendability/): Use any .NET library or NuGet package and write custom C# nodes.
+- [Standalone App Deployment](https://vvvv.org/features/deployment/): Export patches as standalone Windows executables.
+
+## Packs, Extensions & Feeds
+
+- [Packs Browser](https://vvvv.org/packs/): Browse official and community VL packages, libraries, and hardware integrations.
+- [Packs JSON Feed](https://vvvv.org/packs/index.json): Machine-readable catalog of VL packs for vvvv gamma.
+- [Editor Extensions](https://vvvv.org/extensions/): Browse HDE extensions for the vvvv gamma patch editor.
+- [Extensions JSON Feed](https://vvvv.org/extensions/index.json): Machine-readable catalog of vvvv gamma editor extensions.
+- [Community Directory JSON](https://vvvv.org/community/index.json): Machine-readable community directory data.
+
+## Documentation, Download & Community
+
+- [The Gray Book](https://thegraybook.vvvv.org/): Official documentation, language reference, and tutorials for vvvv gamma.
+- [Download vvvv gamma](https://vvvv.org/download/): Stable and preview builds for Windows x64 and Windows Arm64, free for non-commercial use.
+- [Commercial Licensing](https://store.vvvv.org/): Commercial licenses and store.
+- [Installation Showcase](https://vvvv.org/showcase/): Projects, installations, and showreels made with vvvv.
+- [Blog & Releases](https://vvvv.org/blog/): Release announcements, development news, and community events.
+- [Support & Consulting](https://vvvv.org/support/): Custom support, training, and demos.
+- [Hire vvvv Specialists](https://vvvv.org/forhire/): Directory of studios and freelancers available for hire.
+- [Forum](https://forum.vvvv.org/c/vvvv-gamma): Community Q&A and discussions.
+- [Chat](https://matrix.to/#/#vvvv-space:matrix.org): Matrix community chat space.

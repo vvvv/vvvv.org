@@ -5,6 +5,27 @@ seoTitle: "Interactive Installation Software: LiDAR, Motion Capture & Multi-Touc
 seoHeadline: "Interactive Installation & Sensor Tracking Software"
 description: "Build interactive museum exhibits, crowd-tracked spaces, and multi-touch walls with LiDAR, depth cameras, OptiTrack and Captury motion capture, TUIO, Rive, and real-time graphics in vvvv."
 lead: "Connect crowd tracking, LiDARs, depth cameras, motion capture, and multi-touch hardware directly to real-time 2D/3D visuals for exhibitions and public spaces."
+ogImage: "img/og-features-interactive.png"
+ogImageAlt: "vvvv Interactive Installations & Sensor Tracking (We Live in an Ocean of Air / Marshmallow Laser Feast)"
+packCategories:
+  - name: "Depth Cameras"
+    url: "/packs/?c=Devices#Depth%20Cameras"
+    description: "Intel RealSense, Orbbec, Kinect, and depth-sensor tracking"
+  - name: "LiDARs"
+    url: "/packs/?c=Devices#Lidars"
+    description: "2D and 3D LiDAR tracking for interactive floors, walls, and crowds"
+  - name: "Motion Capture"
+    url: "/packs/?c=Motion%20Capture"
+    description: "Full-body skeletal, pose, and hand tracking (OptiTrack, Captury, MediaPipe, Nuitrack)"
+showcase:
+  - "54_bildwerk-SaveLand"
+  - "49_WMB-ExpoOsaka-GermanPavolion"
+  - "40_3e8 Moving Places"
+deepDive:
+  - heading: "Interactive Floors, Walls & Museum Exhibits"
+    body: "Pair industrial LiDAR sensors (**SICK**, **Slamtec RPLidar**) and depth cameras (**Intel RealSense**, **Azure Kinect**, **Orbbec Astra**) with **TUIO** and object tracking to drive responsive floors, walls, and tangible museum tables at exhibition scale."
+  - heading: "Body, Skeleton & Gesture Tracking"
+    body: "Feed studio-grade motion capture (**OptiTrack**, **Captury**) or camera-based body and hand tracking (**Nuitrack**, **MediaPipe**) straight into real-time 2D and 3D visuals—without restarting your patch when calibrating on site."
 faq:
   - question: "Which depth cameras and LiDAR sensors work with vvvv?"
     answer: "For large-space crowd tracking, vvvv integrates with **Augmenta** and **BlueIOT**. For custom sensor setups, a wide range of depth cameras and LiDARs are supported via packages in the [Devices section](/packs/?c=Devices#Depth%20Cameras) of the packs browser."

@@ -1,51 +1,142 @@
 {{ "<!-- FOOTER -->" | safeHTML }}
-<footer id="footer" class="grayLight pt-4 border-top">
+<footer id="footer">
   <div class="container">
-    <div class="row pt-2 pb-3">
-      <div class="col-6 col-md-4 mb-3">
-        <h6 class="text-uppercase font-weight-bold mb-2">Capabilities</h6>
-        <ul class="list-unstyled mb-0">
-          <li class="mb-1"><a href="/features/largescale/">Projection Mapping &amp; LED Walls</a></li>
-          <li class="mb-1"><a href="/features/interactive/">Interactive Installations &amp; Sensors</a></li>
-          <li class="mb-1"><a href="/features/mediaserver/">Custom Media Servers</a></li>
-          <li class="mb-1"><a href="/features/rapidprototyping/">Rapid Prototyping &amp; Hardware IO</a></li>
-          <li class="mb-1"><a href="/features/visualliveprogramming/">Visual Live-Programming (.NET)</a></li>
-          <li class="mb-1"><a href="/features/developerfriendly/">Developer-Friendly Visual IDE</a></li>
-          <li class="mb-1"><a href="/features/extendability/">C# Nodes &amp; .NET Extendability</a></li>
-          <li class="mb-1"><a href="/features/deployment/">Standalone App Deployment</a></li>
-        </ul>
+    {{ "<!-- Tier 1: Brand rail + 3-column navigation grid -->" | safeHTML }}
+    <div class="nav-grid">
+      <div class="brand">
+        <a href="{{ "/" | relLangURL }}" class="logo" title="vvvv - visual live-programming for .NET" aria-label="vvvv home">
+          <img src="{{ "/img/vvvvquad.svg" | relLangURL }}" alt="vvvv" width="36" height="36">
+        </a>
       </div>
-      <div class="col-6 col-md-4 mb-3">
-        <h6 class="text-uppercase font-weight-bold mb-2">Hardware &amp; Packs</h6>
-        <ul class="list-unstyled mb-0">
-          <li class="mb-1"><a href="/packs/?c=Devices#Depth%20Cameras">Depth Cameras &amp; LiDAR</a></li>
-          <li class="mb-1"><a href="/packs/?c=Motion%20Capture">Motion Capture (OptiTrack, Captury)</a></li>
-          <li class="mb-1"><a href="/packs/?c=Projection%20Mapping">Projection Mapping Tools</a></li>
-          <li class="mb-1"><a href="/packs/?c=Devices#Lighting">Lighting (DMX, Art-Net, sACN)</a></li>
-          <li class="mb-1"><a href="/packs/?c=Devices#Lasers">Laser Control (DACs)</a></li>
-          <li class="mb-1"><a href="/packs/?c=IO">Protocols (OSC, MQTT, TUIO, NDI)</a></li>
-          <li class="mb-1"><a href="/extensions/">Editor Extensions</a></li>
+
+      <nav aria-labelledby="footer-heading-capabilities">
+        <h2 id="footer-heading-capabilities">Capabilities</h2>
+        <ul>
+          <li><a href="/features/largescale/">Projection Mapping</a></li>
+          <li><a href="/features/interactive/">Interactive Installations</a></li>
+          <li><a href="/features/mediaserver/">Media Servers</a></li>
+          <li><a href="/features/rapidprototyping/">Rapid Prototyping</a></li>
+          <li><a href="/features/visualliveprogramming/">Live Programming</a></li>
+          <li><a href="/features/developerfriendly/">Visual IDE</a></li>
+          <li><a href="/features/extendability/">C# Extendability</a></li>
+          <li><a href="/features/deployment/">App Deployment</a></li>
         </ul>
+      </nav>
+
+      <div class="col-stack">
+        <nav aria-labelledby="footer-heading-ecosystem">
+          <h2 id="footer-heading-ecosystem">Ecosystem</h2>
+          <ul>
+            <li><a href="/packs/">Packs</a></li>
+            <li><a href="/packs/?c=Featured">Featured Packs</a></li>
+            <li><a href="/extensions/">Extensions</a></li>
+            <li><a href="https://thegraybook.vvvv.org/changelog/" target="_blank" rel="noopener noreferrer">Changelog</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-labelledby="footer-heading-agents">
+          <h2 id="footer-heading-agents">AI &amp; Agents</h2>
+          <ul>
+            <li>
+              <a href="/cli/" class="has-note">
+                <span>vvvv-cli</span>
+                <span class="note">/preview</span>
+              </a>
+            </li>
+            <li><a href="/llms.txt">llms.txt</a></li>
+          </ul>
+        </nav>
       </div>
-      <div class="col-6 col-md-4 mb-3">
-        <h6 class="text-uppercase font-weight-bold mb-2">Explore vvvv</h6>
-        <ul class="list-unstyled mb-0">
-          <li class="mb-1"><a href="/features/">All Features Overview</a></li>
-          <li class="mb-1"><a href="/showcase/">Installation Showcase</a></li>
-          <li class="mb-1"><a href="/download/">Download vvvv gamma</a></li>
-          <li class="mb-1"><a href="/blog/">Blog &amp; Releases</a></li>
-          <li class="mb-1"><a href="/community/">Community Directory</a></li>
-          <li class="mb-1"><a href="/forhire/">Hire vvvv Specialists</a></li>
-          <li class="mb-1"><a href="/support/">Support &amp; Consulting</a></li>
+
+      <nav aria-labelledby="footer-heading-explore">
+        <h2 id="footer-heading-explore">Explore</h2>
+        <ul>
+          <li><a href="/features/">Features</a></li>
+          <li><a href="https://thegraybook.vvvv.org/" target="_blank" rel="noopener noreferrer">Documentation</a></li>
+          <li><a href="/showcase/">Showcase</a></li>
+          <li><a href="/download/">Download</a></li>
+          <li><a href="https://store.vvvv.org/" target="_blank" rel="noopener noreferrer">Licensing</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/community/">Community</a></li>
+          <li><a href="/forhire/">For Hire</a></li>
+          <li><a href="/support/">Support</a></li>
         </ul>
+      </nav>
+    </div>
+
+    {{ "<!-- Tier 2: Imprint, Connect & Newsletter -->" | safeHTML }}
+    <div id="contact" class="contact-band">
+      <div class="spacer" aria-hidden="true"></div>
+
+      <div class="imprint">
+        <h2>{{ .Site.Params.Contact.Imprint.Headline | markdownify }}</h2>
+        <address>
+          {{ .Site.Params.Contact.Imprint.Text | markdownify }}
+        </address>
+      </div>
+
+      <nav class="connect" aria-labelledby="footer-heading-connect">
+        <h2 id="footer-heading-connect">Connect</h2>
+        <ul>
+          <li>
+            <a href="/community/">
+              {{ partial "footer-social-icon" "community" }}
+              <span>Community</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://forum.vvvv.org/c/vvvv-gamma" target="_blank" rel="noopener noreferrer">
+              {{ partial "footer-social-icon" "forum" }}
+              <span>Forum</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://matrix.to/#/#vvvv-space:matrix.org" target="_blank" rel="noopener noreferrer">
+              {{ partial "footer-social-icon" "chat" }}
+              <span>Chat</span>
+            </a>
+          </li>
+          {{- $socialPage := site.GetPage "section" "social" -}}
+          {{- if $socialPage -}}
+            {{- $links := sort (where ($socialPage.Resources.ByType "page") ".Params.follow" true) ".Params.id" "asc" -}}
+            {{- range $links -}}
+              <li>
+                <a href="{{ .Params.link }}" target="_blank" rel="noopener noreferrer">
+                  {{ partial "footer-social-icon" (lower .Params.title) }}
+                  <span>{{ .Params.title }}</span>
+                </a>
+              </li>
+            {{- end -}}
+          {{- end -}}
+        </ul>
+      </nav>
+
+      <div class="newsletter">
+        <h2>Newsletter</h2>
+        <p class="desc">Occasional updates on vvvv releases, showcases, and community events.</p>
+        {{ partial "newsletterForm" . }}
       </div>
     </div>
-    <hr class="my-3" style="border-color: rgba(0,0,0,0.1);">
-    <div class="row">
-      <div class="col">
-        <p>{{ .Site.Params.footer.hugoText | markdownify}}<br>
-        {{ .Site.Params.footer.plausibleText | markdownify}}</p>
-        <!-- <p><a href="/Impressum">Impressum</a> / <a href="/Privacy-Policy">Privacy Policy</a></p> -->
+
+    {{ "<!-- Tier 3: Credits, Legal links & Back to top -->" | safeHTML }}
+    <div class="bottom">
+      <p class="credits">
+        <span>{{ .Site.Params.footer.hugoText | markdownify }}</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>{{ .Site.Params.footer.plausibleText | markdownify }}</span>
+      </p>
+
+      <div class="actions">
+        <nav class="legal" aria-label="Legal">
+          <a href="/impressum/">Impressum</a>
+          <span class="sep" aria-hidden="true">·</span>
+          <a href="/privacy-policy/">Privacy Policy</a>
+        </nav>
+        <button type="button" class="top-btn" aria-label="Back to top" title="Back to top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 12.5V3.5M8 3.5L4 7.5M8 3.5L12 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
       </div>
     </div>
   </div>

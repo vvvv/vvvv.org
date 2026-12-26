@@ -10,16 +10,40 @@
       {{ with .Params.lead }}<p class="feature-lead">{{ . }}</p>{{ end }}
       {{ .Content }}
 
-      {{ with .Params.faq }}
-      <div class="feature-faq">
-        <h2>FAQ</h2>
+      {{ with .Params.deepDive }}
+      <div class="feature-deepdive">
         {{ range . }}
-        <h3>{{ .question }}</h3>
-        <p>{{ .answer | markdownify }}</p>
+        <h3>{{ .heading }}</h3>
+        <p>{{ .body | markdownify }}</p>
         {{ end }}
       </div>
       {{ end }}
     </section>
+
+    <div class="feature-extras">
+      {{ partial "features/related-packs.html" . }}
+
+      {{ partial "features/showcase.html" . }}
+
+      {{ with .Params.faq }}
+      <div class="feature-extra-card feature-faq">
+        <div class="feature-extra-header">
+          <div>
+            <div class="feature-extra-kicker">Quick Answers</div>
+            <h2>FAQ</h2>
+          </div>
+        </div>
+        <div class="feature-faq-list">
+          {{ range . }}
+          <div class="feature-faq-item">
+            <h3>{{ .question }}</h3>
+            <p>{{ .answer | markdownify }}</p>
+          </div>
+          {{ end }}
+        </div>
+      </div>
+      {{ end }}
+    </div>
   </article>
 
 {{ end }}

@@ -1,0 +1,321 @@
+@use 'shared' as theme;
+
+$bg: #202020;
+$text: #a8a8b2;
+$heading: #f0f0f2;
+$muted: #9a9aa4;
+$link-muted: #c6c6ce;
+$icon: #8e8e98;
+$divider: rgba(255, 255, 255, 0.12);
+
+#footer {
+  background-color: $bg;
+  color: $text;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: theme.$sans;
+  font-size: 0.84375rem;
+  line-height: 1.5;
+  margin: auto 0 0;
+  padding: 3.75rem 0 2rem;
+
+  // Reset global rules leaked from creative.css
+  h2,
+  p,
+  ul,
+  li,
+  address {
+    margin: 0;
+    padding: 0;
+  }
+
+  h2 {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    color: $heading;
+    margin-bottom: 0.85rem;
+    line-height: 1.3;
+  }
+
+  ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+
+    li {
+      line-height: 1.45;
+    }
+
+    a {
+      display: inline-block;
+      font-size: 0.84375rem;
+      padding: 0.1rem 0;
+
+      &.has-note {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 0.45rem;
+
+        &:hover .note {
+          color: $icon;
+        }
+      }
+    }
+  }
+
+  a {
+    color: $text;
+    text-decoration: none;
+    border-bottom: none;
+    transition: none;
+
+    &:hover {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    &:focus-visible {
+      outline: 2px solid theme.$strongOrange;
+      outline-offset: 2px;
+      border-radius: 3px;
+      color: #ffffff;
+    }
+  }
+
+  .nav-grid,
+  .contact-band {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr) minmax(0, 1fr) minmax(304px, 1fr);
+    column-gap: 36px;
+    row-gap: 2.25rem;
+    align-items: start;
+  }
+
+  .col-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+
+  .brand {
+    padding-top: 2px;
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 0;
+      border: none;
+      overflow: hidden;
+
+      img {
+        display: block;
+        width: 36px;
+        height: 36px;
+      }
+
+      &:hover {
+        opacity: 0.85;
+      }
+    }
+  }
+
+  .note {
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: #70707a;
+  }
+
+  .contact-band {
+    margin-top: 3rem;
+    padding-top: 2.5rem;
+    border-top: 1px dashed $divider;
+  }
+
+  address {
+    font-style: normal;
+    font-size: 0.84375rem;
+    line-height: 1.65;
+    color: $text;
+  }
+
+  .connect ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.25rem;
+    row-gap: 0.45rem;
+    max-width: 280px;
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .icon {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      color: #ffffff;
+    }
+  }
+
+  .newsletter .desc {
+    font-size: 0.84375rem;
+    line-height: 1.5;
+    color: $text;
+    margin-bottom: 0.85rem;
+    max-width: 304px;
+  }
+
+  .bottom {
+    margin-top: 2.75rem;
+    padding-top: 1.5rem;
+    border-top: 1px dashed $divider;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+  }
+
+  .credits {
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    color: $muted;
+
+    a {
+      color: $link-muted;
+
+      &:hover {
+        color: #ffffff;
+      }
+    }
+  }
+
+  .sep {
+    margin: 0 0.45rem;
+    color: rgba(255, 255, 255, 0.24);
+  }
+
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .legal {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.8125rem;
+
+    a {
+      color: $link-muted;
+
+      &:hover {
+        color: #ffffff;
+      }
+    }
+  }
+
+  .top-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: $text;
+    cursor: pointer;
+    padding: 0;
+    flex-shrink: 0;
+
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+    }
+
+    &:focus-visible {
+      outline: 2px solid #ffffff;
+      outline-offset: 2px;
+    }
+  }
+
+  @media (max-width: 1199.98px) {
+    .nav-grid,
+    .contact-band {
+      column-gap: 24px;
+    }
+  }
+
+  @media (max-width: 991.98px) {
+    padding: 3rem 0 1.75rem;
+
+    .spacer {
+      display: none;
+    }
+
+    .brand {
+      grid-column: 1 / -1;
+    }
+
+    .nav-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: 24px;
+      row-gap: 2rem;
+    }
+
+    .contact-band {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 24px;
+      row-gap: 2rem;
+    }
+
+    .newsletter {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    .nav-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-band {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  @media (max-width: 575.98px) {
+    .nav-grid {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 1.75rem;
+    }
+
+    .contact-band {
+      margin-top: 2.25rem;
+      padding-top: 2rem;
+      row-gap: 2rem;
+    }
+
+    .connect ul {
+      max-width: 100%;
+    }
+
+    .bottom {
+      flex-direction: column;
+      align-items: flex-start;
+      margin-top: 2.25rem;
+    }
+
+    .actions {
+      width: 100%;
+      justify-content: space-between;
+    }
+  }
+}

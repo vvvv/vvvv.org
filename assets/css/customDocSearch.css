@@ -28,7 +28,37 @@ section#Blog .DocSearch-Button:hover
 
 .DocSearch-Container
 {
-    z-index: 1000;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    z-index: 99999 !important;
+}
+
+@media (max-width: 768px) {
+    .DocSearch-Container {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+        width: 100vw !important;
+        height: 100vh !important;
+        height: 100dvh !important;
+    }
+
+    .DocSearch-Modal {
+        margin: 0 !important;
+        border-radius: 0 !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        height: 100% !important;
+        height: 100dvh !important;
+    }
 }
 
 .DocSearch-Hits
@@ -63,6 +93,9 @@ section#Blog .DocSearch-Button:hover
     margin-left: 0px;
     border-radius: 4px;
     height: 40px;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
 }
 
 .DocSearch-Button-Placeholder {

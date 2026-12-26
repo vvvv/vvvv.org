@@ -5,6 +5,27 @@ seoTitle: "Custom Real-Time Media Server Software (Video, 3D, DMX & Lasers) | vv
 seoHeadline: "Custom Real-Time Media Server Software"
 description: "Build custom Windows media servers with vvvv: high-performance video and DDS playback, Stride 3D and Skia 2D graphics, TextureFX shaders, VST3 audio, DMX/laser control, and custom ImGui UIs."
 lead: "Design and export tailored real-time media servers combining video playback, 3D/2D graphics, audio, DMX lighting, lasers, and your own custom operator UI."
+ogImage: "img/og-features-mediaserver.png"
+ogImageAlt: "vvvv Custom Real-Time Media Servers (Elbphilharmonie / Schnelle Bunte Bilder)"
+packCategories:
+  - name: "Video"
+    url: "/packs/?c=Video"
+    description: "GPU-accelerated HAP, FFmpeg, and Media Foundation playback, capture cards, and NDI"
+  - name: "UI"
+    url: "/packs/?c=UI"
+    description: "Custom operator interfaces with Dear ImGui, Avalonia UI, Elementa, and RCP"
+  - name: "Audio"
+    url: "/packs/?c=Audio"
+    description: "Multichannel audio playback, synthesis, analysis, and VST3 plugin hosting"
+showcase:
+  - "30_Dinosauria Museum"
+  - "41_RAS Akbank"
+  - "37_LivingArchitectureGehry"
+deepDive:
+  - heading: "When a Custom Media Server Beats Off-the-Shelf Systems"
+    body: "Combine GPU-accelerated video playback (**HAP**, **.dds** image sequences, Microsoft Media Foundation, **FFmpeg**) with live generative Stride 3D, [TextureFX](https://thegraybook.vvvv.org/reference/libraries/3d/texturefx.html) shaders, real-time sensor triggers, and **Spout** / **NDI** I/O in one unified pipeline tailored exactly to your show."
+  - heading: "Custom Operator Dashboards & Standalone Delivery"
+    body: "Design custom operator control surfaces with **Dear ImGui**, **Avalonia UI**, or **RCP** Web UIs wired to [Public Channels](https://thegraybook.vvvv.org/reference/hde/the_channelbrowser.html), then [export your media server](https://thegraybook.vvvv.org/reference/hde/exporting.html) as a standalone Windows application."
 faq:
   - question: "Why build a custom media server with vvvv instead of buying one off the shelf?"
     answer: "Off-the-shelf media servers excel at fixed timeline workflows, whereas vvvv lets you tailor playback logic, interactive sensor input, shader effects, plugin architectures, and custom control UIs to exact project requirements—and export the result as a [standalone Windows application](https://thegraybook.vvvv.org/reference/hde/exporting.html)."

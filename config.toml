@@ -232,8 +232,8 @@ blog = '/blog/:sections[1]/:slug'
 		text ="vvvv - Dießl & Gregor GbR<br>Oranienstrasse 10 <br> 10997 Berlin/Germany<br>VAT: DE275566955<br><br>groupӘvvvv.org"
 
 		[params.footer]
-		hugoText = "Thanks to <a href=\"https://gohugo.io\" target=\"_blank\">Hugo</a> for building this website."
-		plausibleText = "Analytics by <a href=\"https://plausible.io\" target=\"_blank\">Plausible</a>."
+		hugoText = "Thanks to <a href=\"https://gohugo.io\" target=\"_blank\">Hugo</a> for building this website"
+		plausibleText = "Analytics by <a href=\"https://plausible.io\" target=\"_blank\">Plausible</a>"
 
 	# Video blocker
 		[params.vimeoBlocker]

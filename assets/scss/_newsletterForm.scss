@@ -1,38 +1,231 @@
-#sib-container {
-    padding: 0px;
-    margin: 0px;
+@use 'shared' as theme;
 
-    input:-ms-input-placeholder {
-        text-align: left;
-        color: #c0ccda;
-        border-width: px;
-      }
-
-    input::placeholder {
-    text-align: left;
-    color: #c0ccda;
-    border-width: px;
-    }
-     
-  }
-  
+#footer {
   .sib-form {
-    padding: 0px;
-    margin: 0px;
+    padding: 0;
+    margin: 0;
     font: inherit;
+    text-align: left;
+    background-color: transparent !important;
   }
-  
-  .entry__field
-  {
-    border-top: none;
-    border-left: none;
-    border-right: none;
-    border-bottom: 1px solid #999;
-    border-radius: 0px;
+
+  #sib-form-container {
+    padding: 0;
+    margin: 0;
+    max-width: 304px;
   }
-  
-  .sib-form-block
-  {
-    padding: 0px;
+
+  #sib-container {
+    padding: 0;
+    margin: 0;
+    background-color: transparent !important;
+    border: none !important;
+    border-radius: 0;
+    max-width: 100%;
+    text-align: left;
   }
-  
+
+  #sib-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 0.5rem;
+    row-gap: 0;
+    align-items: start;
+    max-width: 304px;
+
+    .input--hidden {
+      display: none !important;
+    }
+  }
+
+  .sib-form-block {
+    padding: 0;
+    text-align: left;
+  }
+
+  .sib-form__field-group {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+    min-width: 0;
+  }
+
+  .sib-form__action-group {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+  }
+
+  .sib-form__captcha-group {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin: 0;
+    max-width: 100%;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    pointer-events: none;
+    border-radius: 6px;
+  }
+
+  #sib-form-container.sib-form-container--open .sib-form__captcha-group,
+  #sib-form-container:focus-within .sib-form__captcha-group {
+    max-height: 150px;
+    opacity: 1;
+    margin-top: 0.65rem;
+    pointer-events: auto;
+  }
+
+  .entry__field {
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+  }
+
+  #sib-container input.input {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    height: 36px !important;
+    min-height: 0 !important;
+    padding: 0 0.75rem !important;
+    line-height: 36px !important;
+    font-family: theme.$sans;
+    font-size: 0.8125rem !important;
+    color: #f0f0f2 !important;
+    background-color: rgba(0, 0, 0, 0.24) !important;
+    border: none !important;
+    border-radius: 6px !important;
+    outline: none;
+    box-shadow: none;
+    transition: none !important;
+
+    &::placeholder {
+      color: #8e8e98 !important;
+      text-align: left;
+    }
+
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.3) !important;
+    }
+
+    &:focus {
+      background-color: rgba(0, 0, 0, 0.34) !important;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.75) !important;
+    }
+  }
+
+  #sib-container .entry_errored input.input {
+    box-shadow: 0 0 0 1px rgba(248, 113, 113, 0.75) !important;
+  }
+
+  .sib-form-block__button {
+    box-sizing: border-box !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    height: 36px !important;
+    min-height: 0 !important;
+    padding: 0 0.85rem !important;
+    line-height: 1 !important;
+    font-family: theme.$sans;
+    font-size: 0.8125rem !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.01em;
+    color: #f0f0f2 !important;
+    background-color: rgba(255, 255, 255, 0.09) !important;
+    border: none !important;
+    border-radius: 6px !important;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: none !important;
+
+    &:hover,
+    &:active {
+      background-color: #ffffff !important;
+      color: #141416 !important;
+    }
+
+    &:focus-visible {
+      outline: 2px solid #ffffff;
+      outline-offset: 2px;
+    }
+
+    .progress-indicator__icon {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+  }
+
+  .sib-form-message-panel {
+    font-size: 0.8125rem !important;
+    line-height: 1.45 !important;
+    text-align: left;
+    border-radius: 6px !important;
+    max-width: 304px;
+    padding: 0.55rem 0.75rem !important;
+    margin-bottom: 0.75rem !important;
+    border-width: 1px;
+    border-style: solid;
+  }
+
+  .sib-form-message-panel__text {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding: 0 !important;
+    text-align: left !important;
+  }
+
+  .sib-notification__icon {
+    width: 15px !important;
+    height: 15px !important;
+    min-width: 15px;
+    margin-top: 2px;
+    fill: currentColor;
+  }
+
+  .sib-form-message-panel--error {
+    color: #fca5a5 !important;
+    background-color: rgba(239, 68, 68, 0.12) !important;
+    border: 1px solid rgba(239, 68, 68, 0.32) !important;
+  }
+
+  .sib-form-message-panel--success {
+    color: #86efac !important;
+    background-color: rgba(34, 197, 94, 0.12) !important;
+    border: 1px solid rgba(34, 197, 94, 0.32) !important;
+  }
+
+  .entry__error,
+  .entry__error--primary {
+    display: block;
+    font-size: 0.75rem !important;
+    line-height: 1.4 !important;
+    text-align: left;
+    font-family: theme.$sans;
+    color: #fca5a5 !important;
+    background-color: transparent !important;
+    border: none !important;
+    padding: 0.35rem 0 0 !important;
+    margin: 0 !important;
+
+    &:empty {
+      display: none !important;
+    }
+  }
+
+  .sib-visible-recaptcha {
+    transform-origin: 0 0;
+  }
+
+  @media (max-width: 359.98px) {
+    .sib-visible-recaptcha {
+      transform: scale(0.92);
+    }
+  }
+}

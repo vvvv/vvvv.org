@@ -1,0 +1,47 @@
+{{- with .Params.showcase -}}
+  {{- $showcaseSection := site.GetPage "showcase/madewithgamma" -}}
+  {{- if $showcaseSection -}}
+    {{- $matched := slice -}}
+    {{- $allProjects := where $showcaseSection.RegularPages "Draft" false -}}
+    {{- range $slug := . -}}
+      {{- range $proj := $allProjects -}}
+        {{- if eq $proj.File.ContentBaseName $slug -}}
+          {{- $matched = $matched | append $proj -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- if gt (len $matched) 0 -}}
+    <div class="feature-extra-card feature-showcase">
+      <div class="feature-extra-header">
+        <div>
+          <div class="feature-extra-kicker">Showcase</div>
+          <h2>Built with vvvv</h2>
+        </div>
+        <a href="/showcase/" class="feature-extra-cta">View full showcase &rarr;</a>
+      </div>
+      <div class="row">
+        {{- range $proj := $matched -}}
+        <div class="col-12 col-md-4 mb-3 mb-md-0">
+          <a href="{{ $proj.Params.link | default "/showcase/" }}" target="_blank" rel="noopener" class="feature-showcase-card h-100">
+            {{- with $proj.Params.img -}}
+              {{- with resources.Get . -}}
+                {{- $thumb := .Fill "480x300 webp q88 photo center" -}}
+                <div class="feature-showcase-thumb">
+                  <img src="{{ $thumb.RelPermalink }}" alt="{{ $proj.Title }}" loading="lazy" width="480" height="300" />
+                </div>
+              {{- end -}}
+            {{- end -}}
+            <div class="feature-showcase-body">
+              <h3 class="feature-showcase-title">{{ $proj.Title }}</h3>
+              {{- with $proj.Params.author }}<div class="feature-showcase-author">{{ . }}</div>{{ end }}
+              <p class="feature-showcase-desc">{{ $proj.Plain | truncate 120 }}</p>
+            </div>
+          </a>
+        </div>
+        {{- end -}}
+      </div>
+    </div>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

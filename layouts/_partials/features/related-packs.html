@@ -1,0 +1,20 @@
+{{- with .Params.packCategories -}}
+<div class="feature-extra-card feature-packs">
+  <div class="feature-extra-header">
+    <div>
+      <div class="feature-extra-kicker">Ecosystem</div>
+      <h2>Related Pack Categories</h2>
+    </div>
+    <a href="/packs/" class="feature-extra-cta">Browse all packs &rarr;</a>
+  </div>
+  <div class="feature-packs-list">
+    {{- range . -}}
+    <a href="{{ .url }}" class="feature-pack-row">
+      <span class="feature-pack-name">{{ .name }}</span>
+      <span class="feature-pack-summary">{{ .description }}</span>
+      <span class="feature-pack-arrow" aria-hidden="true">&rarr;</span>
+    </a>
+    {{- end -}}
+  </div>
+</div>
+{{- end -}}

@@ -5,6 +5,22 @@ seoTitle: "Developer-Friendly Visual Programming IDE for .NET, C# & Shaders | vv
 seoHeadline: "Developer-Friendly Visual IDE for .NET, C# & Shaders"
 description: "Combine visual programming with C#, F#, Python, and HLSL/SDSL shaders, Git version control, Roslyn debugging, Grafana observability, dotTrace profiling, and NuGet — with zero DRM."
 lead: "A real .NET development environment built for teams: combine visual patching with text code, Git workflows, standard profilers, observability, and DRM-free deployment."
+ogImage: "img/og-features-developerfriendly.png"
+ogImageAlt: "vvvv Developer-Friendly Visual .NET IDE"
+packCategories:
+  - name: "System"
+    url: "/packs/?c=System"
+    description: "OS utilities, inter-process communication, shared memory, and monitoring"
+  - name: "Serialization"
+    url: "/packs/?c=IO#Serialization"
+    description: "Structured data handling for JSON, XML, YAML, MessagePack, and binary formats"
+  - name: "Databases"
+    url: "/packs/?c=Databases"
+    description: "Local and remote storage integrations including SQLite, Redis, and SQL"
+showcase:
+  - "46_sbb-You-Are-Part-of-History"
+  - "36_SMART DATA"
+  - "44_sbb-Schifffahrtsmuseum"
 faq:
   - question: "Does vvvv work with Git and team version control?"
     answer: "Yes. Projects can be split across multiple text-based documents to minimize merge conflicts, and vvvv provides documentation on [Git version control](https://thegraybook.vvvv.org/reference/best-practice/version-control.html) plus the [MergeVLDocs](https://github.com/vvvv/MergeVLDocs) Git mergetool for reviewing and merging patches."

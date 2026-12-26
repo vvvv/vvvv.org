@@ -5,6 +5,22 @@ seoTitle: "Extendable Visual Programming: Custom C# Nodes, .NET & NuGet Packs | 
 seoHeadline: "Extendability: Custom C# Nodes, .NET Libraries & Editor Extensions"
 description: "Extend vvvv with reusable visual packs, pure C# or F# nodes without wrapper boilerplate, any NuGet/.NET library, and custom HDE editor extensions."
 lead: "Keep your setup lean and extend vvvv whenever you need—from reusable visual node packs to pure C#/F# libraries and custom editor tools."
+ogImage: "img/og-features-extendability.png"
+ogImageAlt: "vvvv Extendability with C#, .NET & NuGet (Polytopes 2025 / ExperiensS x 665.99)"
+packCategories:
+  - name: "Bindings"
+    url: "/packs/?c=Bindings"
+    description: "Protocol bindings and bi-directional bridges for Public Channels"
+  - name: "Machine Learning"
+    url: "/packs/?c=Machine%20Learning"
+    description: "ONNX inference, AI models, and neural network integrations in .NET"
+  - name: "Computer Vision"
+    url: "/packs/?c=Computer%20Vision"
+    description: "OpenCV image processing, tracking, calibration, and camera pipelines"
+showcase:
+  - "43_Museumofchange"
+  - "39_City in the Cloud"
+  - "56_bruell-Kuwait-ExpoOsaka"
 faq:
   - question: "Do I need proprietary boilerplate code to write custom nodes?"
     answer: "No. Standard [C#](https://thegraybook.vvvv.org/reference/extending/writing-nodes.html) or F# methods are exposed directly as nodes in VL with no plugin-wrapping boilerplate, making custom nodes fast to write and maintain."

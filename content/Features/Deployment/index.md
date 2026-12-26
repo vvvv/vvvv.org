@@ -5,6 +5,12 @@ seoTitle: "Export Standalone Windows Apps & Commercial Deployment | vvvv"
 seoHeadline: "Standalone App Export & Production Deployment"
 description: "Export vvvv projects as standalone Windows desktop or console apps (plus Linux and macOS console apps), automate builds via CLI, ship on Steam or Microsoft Store, or run live on premise."
 lead: "Ship your projects as standalone apps, automate builds in CI/CD, distribute via Steam or Microsoft Store, or run live editable vvvv instances on premise."
+ogImage: "img/og-features-deployment.png"
+ogImageAlt: "vvvv Standalone App Deployment (We Live in an Ocean of Air / Marshmallow Laser Feast)"
+showcase:
+  - "51_Zukunft-der-Energie"
+  - "33_HOUSE OF SILHOUETTE"
+  - "31_Nexus"
 faq:
   - question: "Does vvvv run on macOS or Linux?"
     answer: "The vvvv editor does not have a native macOS version, though on Apple silicon Macs you can run the Windows Arm build via Parallels (see [Running vvvv on a Mac](https://thegraybook.vvvv.org/reference/best-practice/vvvv-on-mac.html)). For deployment, vvvv 7.x and later support exporting standalone **Windows** desktop and console apps as well as **Linux and macOS** console apps."

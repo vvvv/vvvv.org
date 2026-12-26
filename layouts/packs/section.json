@@ -1,0 +1,14 @@
+{
+  "source": "https://io.vvvv.org/v1/packs",
+  "title": {{ .Title | jsonify }},
+  "url": {{ .Permalink | jsonify }},
+  "createdAt": {{ .Params.createdAt | jsonify }},
+  "totalCount": {{ .Params.totalCount | jsonify }},
+  "categories": {{ .Params.categories | jsonify }}
+  {{- with .Params.packs -}},
+  "packs": {{ . | jsonify }}
+  {{- end -}}
+  {{- with .Params.extensions -}},
+  "extensions": {{ . | jsonify }}
+  {{- end }}
+}

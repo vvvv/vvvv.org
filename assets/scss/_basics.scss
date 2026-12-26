@@ -2,11 +2,19 @@
 
 html{
   scroll-behavior: auto !important;
+  background-color: theme.$header-dark;
+}
+
+body{
+  background-color: theme.$header-dark;
 }
 
 .main
 {
-  min-height: 80%;
+  min-height: 100%;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
 }
 
 figcaption{

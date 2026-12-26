@@ -366,43 +366,6 @@ aside {
   background-color: #eee;
 }
 
-#footer
-{
-  margin: 0;
-  padding: 0 0 0.7rem 0;
-  font-family: sans-serif;
-  font-size: 0.8rem;
-}
-
-#footer a
-{
-  text-decoration: underline;
-  border-bottom: none;
-}
-
-#footer a:hover
-{
-  color: #ffa800;
-}
-
-
-#sib-container
-{
-  background-color: #eee !important;
-}
-
-#sib-container input
-{
-  background-color: #eee;
-  color: #000;
-  outline: none !important;
-}
-
-#sib-container input::placeholder
-{
-  color: #777 !important;
-}
-
 .paddingRight
 {
   padding-right: 3em;
