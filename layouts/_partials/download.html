@@ -36,7 +36,7 @@
                                     <a 
                                         href="{{ .StableLink64 }}" 
                                         class="btn btn-primary btn-xl mb-2" 
-                                        id="stableDownload"
+                                        id="stableDownload64"
                                         onclick="plausible('download')" 
                                         target="{{ .Target }}">
                                         {{ .StableText }}
@@ -60,7 +60,8 @@
                                         <a 
                                             href="{{ .StableLinkARM }}" 
                                             class="btn btn-primary btn-xl mb-2" 
-                                            id="stableDownload" 
+                                            id="stableDownloadArm"
+                                            onclick="plausible('download')"
                                             target="{{ .Target }}">
                                             {{ .StableText }}
                                         </a>
@@ -92,7 +93,7 @@
                {{ end }}
                {{ with .Site.Params.download.beta }}
                 <div class="col-12 mt-4 pl-0" id="beta">
-                    {{.Copy}} <a href="{{ .Link }}" class="link" target="{{ .Target }}" onclick="plausible('gotobeta')">{{ .Text }}</a> {{.Copy2}}
+                    {{ .Copy }} <a href="{{ .Link }}" class="link" target="{{ .Target }}" onclick="plausible('gotobeta')">{{ .Text }}</a>{{ .Copy2 }}
                 </div>
                 {{ end }}
             </div>
@@ -114,6 +115,21 @@
                         <div class="col">
                             <p>{{ .Copy }}</p>
                             <a href="{{ .Link }}" class="btn btn-secondary btn-xl mb-2" onclick="plausible('additionalpacks')">{{ .Text }}</a>
+                        </div>
+                    </div>
+                {{ end }}
+
+                {{ with .Site.Params.download.cli }}
+                    <div id="cli">
+                        <h4 class="mb-4 mt-4 underlined">{{ .Headline }}{{ with .Status }} <span class="preview-note">{{ . }}</span>{{ end }}</h4>
+                        <div class="row">
+                            <div class="col">
+                                <p>{{ .Copy | markdownify }}</p>
+                                <a href="{{ .Link }}" class="btn btn-secondary btn-xl mb-2" onclick="plausible('gotocli')">{{ .Text }}</a>
+                                {{ with .Note }}
+                                <div class="version text">&nbsp;&nbsp;{{ . }}</div>
+                                {{ end }}
+                            </div>
                         </div>
                     </div>
                 {{ end }}

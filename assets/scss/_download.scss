@@ -55,6 +55,7 @@
 
                 &:hover{
                     color: theme.$orange;
+                    text-decoration-color: theme.$orange;
                 }
             }
 
@@ -155,6 +156,20 @@
         
         border-bottom: 1px solid #888;
         text-decoration: none;
+
+        &:hover
+        {
+            color: theme.$orange;
+            border-bottom-color: theme.$orange;
+        }
+    }
+
+    .preview-note
+    {
+        font-size: 0.8em;
+        font-weight: 400;
+        color: #aaa;
+        margin-left: 1rem;
     }
     
     

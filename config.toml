@@ -180,7 +180,14 @@ blog = '/blog/:sections[1]/:slug'
 		Headline = "Packs"
 		Copy = "By default vvvv ships with small range of core libraries. Browse all available optional packs."
 		Text = "Explore Packs"
-		Link = "/packs"
+		Link = "/packs/"
+
+		[params.Download.cli]
+		Headline = "CLI & AI Agents"
+		Status = "preview"
+		Copy = "Patching with an AI agent? Try the vvvv-cli preview."
+		Text = "Try cli"
+		Link = "/cli/"
 
 		[params.Showcase]
 		headline = "Showcase"
