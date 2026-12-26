@@ -50,8 +50,8 @@ A lot is happening this month, save those dates:
 ## Contributions
 
 More works in progress have been posted:
-* [mxmi.UX](https://discourse.vvvv.org/t/mxmi-ux/17943) by {{< user "mxmi" >}}
-* [VL.PjLink](https://discourse.vvvv.org/t/vl-pjlink/17966) by {{< user "sebl" >}}
+* [mxmi.UX](https://forum.vvvv.org/t/mxmi-ux/17943) by {{< user "mxmi" >}}
+* [VL.PjLink](https://forum.vvvv.org/t/vl-pjlink/17966) by {{< user "sebl" >}}
 
 ---
 

@@ -3,7 +3,7 @@
 {{- $name := index $ctx "name" -}}
 {{- $text := index $ctx "text" -}}
 {{- $titleHidden := index $ctx "titleHiddenOnDesktop" -}}
-{{- $url := index $ctx "name" | absLangURL -}}
+{{- $url := printf "%s/" (strings.TrimRight "/" $name) | absLangURL -}}
 {{- $selectedStyle := "" -}}
 {{- $style := "" -}}
 {{- $icon := false -}}

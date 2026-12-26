@@ -113,7 +113,7 @@ Plus a couple of interesting threads in the forums WIP section:
 
 ## Jobs
 
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There maybe some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/jobs/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://vvvv.org/forhire/)
 

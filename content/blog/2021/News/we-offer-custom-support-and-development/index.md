@@ -37,6 +37,6 @@ And we'll get back to you as soon as possible!
 ## More options
 legacy.vvvv.org/documentation
 You can also always get help:
-* via the [forum](https://discourse.vvvv.org/) and [chat](https://app.element.io/#/room/#vvvv:matrix.org)
-* the [job-board](https://discourse.vvvv.org/c/jobs/26)
+* via the [forum](https://forum.vvvv.org/) and [chat](https://app.element.io/#/room/#vvvv:matrix.org)
+* the [job-board](https://forum.vvvv.org/c/jobs/26)
 * or from [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)

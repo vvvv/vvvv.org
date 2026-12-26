@@ -49,7 +49,7 @@ Plus two new entries in the forum’s work-in-progress section:
 [3e8](https://3e8.studio) is in the process of finalizing experiments with spatial sound synthesis and visualization, in close collaboration with artist and composer Ben Wesch - making use of #puredata, vvvv and a 20 speaker dodecahedron provided by OTTOsonics and the [Tangible Music Lab Linz](https://tamlab.kunstuni-linz.at/).
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There maybe some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/jobs/) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

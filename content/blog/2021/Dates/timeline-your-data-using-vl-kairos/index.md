@@ -33,4 +33,4 @@ Webinar: https://thenodeinstitute.org/event/timeline-your-data-using-vl-kairos/
 
 
 Join the discussion here: https://app.element.io/#/room/#VL.Kairos:matrix.org
-News here: https://discourse.vvvv.org/t/kairos-software/15506
+News here: https://forum.vvvv.org/t/kairos-software/15506

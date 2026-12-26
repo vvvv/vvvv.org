@@ -27,4 +27,4 @@ To realize all that, the IHDEHost interface got some new goodies:
 
 have a look at the corresponding [documentation pages](https://legacy.vvvv.org/pluginspecs/).
 
-please report all missing dance steps in the [alpha forums](https://discourse.vvvv.org/).
+please report all missing dance steps in the [alpha forums](https://forum.vvvv.org/).

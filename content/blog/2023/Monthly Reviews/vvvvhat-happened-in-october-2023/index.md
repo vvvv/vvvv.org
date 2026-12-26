@@ -49,7 +49,7 @@ And updates to the following:
 - VL.Audio (which is shipping with vvvv) got a new extension contributed by your fellow patcher `chk` that allows you to view the Spectrum of the current input. Available in latest previews!
 
 Plus a new entry in the forum’s work-in-progress section:
-- [Music Sequencer](https://discourse.vvvv.org/t/music-sequencer/21971)
+- [Music Sequencer](https://forum.vvvv.org/t/music-sequencer/21971)
 
 ## Gallery
 
@@ -58,7 +58,7 @@ Plus a new entry in the forum’s work-in-progress section:
 American Museum of Natural History / Invisible Worlds - by [Tamschick Media + Space](https://www.tamschick.com/)
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There are often some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

@@ -55,4 +55,4 @@ Sounds simple enough, but believe me for once, if you're looking at the details,
 
 --- 
 
-So now go ahead, use your favorite .NET libraries like a pro and hit us in the forum if you encounter any troubles.. Even if you don't encounter any troubles we'd love to hear about what you're working on. Try the new forum category [WIP](https://discourse.vvvv.org/c/wip) for this!
+So now go ahead, use your favorite .NET libraries like a pro and hit us in the forum if you encounter any troubles.. Even if you don't encounter any troubles we'd love to hear about what you're working on. Try the new forum category [WIP](https://forum.vvvv.org/c/wip) for this!

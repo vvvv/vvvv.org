@@ -83,7 +83,7 @@ Shifting Selves - Registrazione schermo
 by [Simone Martinotta](https://simonemartinotta.com/shifting-selves/)
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There maybe some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/jobs/) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

@@ -50,7 +50,7 @@ We received updates to the following:
 UTOPIAN GARDEN, An immersive, interactive experience by [flora&faunavisions](https://www.florafaunavisions.de/) and [wirmachenbunt](https://wirmachenbunt.de/work/utopian-garden)
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There are often some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

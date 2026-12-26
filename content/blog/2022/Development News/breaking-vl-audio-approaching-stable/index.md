@@ -46,9 +46,9 @@ A new set of nodes allows you to record/play and save/load audio, using buffers.
 
 ## Fixed issues
 
-* [Creating and disposing VL.Audio player leaks memory?](https://discourse.vvvv.org/t/creating-and-disposing-vl-audio-player-leaks-memory/19645/19)
-* [VL.Audio Player - Break playback by hovering any FileStreamSignal link or pin](https://discourse.vvvv.org/t/vl-audio-player-break-playback-by-hovering-any-filestreamsignal-link-or-pin/19652)
-* [Record audio in gamma](https://discourse.vvvv.org/t/record-audio-in-gamma/19029/5)
+* [Creating and disposing VL.Audio player leaks memory?](https://forum.vvvv.org/t/creating-and-disposing-vl-audio-player-leaks-memory/19645/19)
+* [VL.Audio Player - Break playback by hovering any FileStreamSignal link or pin](https://forum.vvvv.org/t/vl-audio-player-break-playback-by-hovering-any-filestreamsignal-link-or-pin/19652)
+* [Record audio in gamma](https://forum.vvvv.org/t/record-audio-in-gamma/19029/5)
 * [AudioEngine - Dynamic enum not set on startup](https://github.com/vvvv/VL.Audio/issues/5)
 * [Gamma crashes when changing samplerate](https://github.com/vvvv/VL.Audio/issues/3)
 

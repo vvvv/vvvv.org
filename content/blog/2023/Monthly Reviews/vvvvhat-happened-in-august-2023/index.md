@@ -16,7 +16,7 @@ Nothing new in the previews yet, but a lot is being worked on. Here some teasers
 - A pack for easy integration with [Augmenta](https://augmenta.tech/) is in the making
 - We've started looking into supporting [OSCQuery](https://github.com/Vidvox/OSCQueryProposal)
 - Work on a set of nodes for logging based on [MEL](https://learn.microsoft.com/en-us/dotnet/core/extensions/logging) is ongoing
-- Work continued on allowing to [annotate Compute4 as Color](https://discourse.vvvv.org/t/add-feature-to-annotate-computefloat4-as-color/21591) in shaders
+- Work continued on allowing to [annotate Compute4 as Color](https://forum.vvvv.org/t/add-feature-to-annotate-computefloat4-as-color/21591) in shaders
 - We did initial experiments on adding a boygrouping-like experience to vvvv gamma
 
 And probably a few more things. September will hopefully show some results already...
@@ -31,10 +31,10 @@ We received updates to the following:
 - [VL.IO.Midi](https://www.nuget.org/packages/VL.IO.Midi)
 
 Plus a new entry in the forum’s work-in-progress section:
-- [VL.ModelUtils](https://discourse.vvvv.org/t/vl-modelutils/21759)
+- [VL.ModelUtils](https://forum.vvvv.org/t/vl-modelutils/21759)
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There are often some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

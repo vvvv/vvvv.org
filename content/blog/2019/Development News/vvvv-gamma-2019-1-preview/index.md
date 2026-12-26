@@ -71,7 +71,7 @@ Besides staying true to its nature of being a an easy to use and quick prototypi
 
 <!--~~~-->
 ### Node Library
-While for now the number of libraries we ship is limited, the fact that you can essentially use any .NET libary directly mitigates this problem at least a bit. Besides there is already quite some user contributions available in the [wip forum](https://discourse.vvvv.org/c/wip) and here is what we ship:
+While for now the number of libraries we ship is limited, the fact that you can essentially use any .NET libary directly mitigates this problem at least a bit. Besides there is already quite some user contributions available in the [wip forum](https://forum.vvvv.org/c/wip) and here is what we ship:
 - A thorough core library for all your basic needs
 - State of the art 2d drawing with VL.Skia
 - Effortless computervision via [VL.OpenCV](/blog/2019/vl.opencv-release-candidate)
@@ -80,7 +80,7 @@ While for now the number of libraries we ship is limited, the fact that you can 
 <!--{SPLIT}-->
 
 ## Forum
-To accommodate for the fact that from now on we essentially have 2 products, we added two main categories to [the forum](https://discourse.vvvv.org/categories): 
+To accommodate for the fact that from now on we essentially have 2 products, we added two main categories to [the forum](https://forum.vvvv.org/categories): 
 
 ![](gammaforum.png)
 *Living together in harmony: beta and gamma*
@@ -88,7 +88,7 @@ To accommodate for the fact that from now on we essentially have 2 products, we 
 The existing question, feature, bug, general sections were moved into vvvv beta, and the vvvv gamma section got its own question, feature, bug and general sub-sections. Note that by default the search is constrained to the category you're currently viewing. When you're using vl in beta, still feel free to ask questions in the beta forum. We'll handle that. 
 
 ## Tutorials
-Head over to this forum section to watch some video tutorials: <https://discourse.vvvv.org/c/tutorials>
+Head over to this forum section to watch some video tutorials: <https://forum.vvvv.org/c/tutorials>
 
 ## Pricing
 We've [previously announced](/blog/2019/vvvv-gamma-licensing) the upcoming pricing model for vvvv gamma, which we're currently refining and we'll update you on changes to it soon. 
@@ -128,7 +128,7 @@ Here you go: **[vvvv gamma 2019.1 preview](http://teamcity.vvvv.org/guestAuth/ap
 - fixed timings not working on Cache region 
 - fixed serializer not dealing with fields of type object correctly
 - fixed serializer crashing with a stack overflow when data like vectors or colors stored in an object field were re-interpreted as arrays
-- fixed IL emitter not picking up type dependencies on fields if the type was a generic type instance (https://discourse.vvvv.org/t/weird-reference-documents-behavior/17949)
+- fixed IL emitter not picking up type dependencies on fields if the type was a generic type instance (https://forum.vvvv.org/t/weird-reference-documents-behavior/17949)
 - added Random implementation for RGBA
 - fixed hue calculation and minor improvements in color space conversions
 - added String <-> Array<Char> conversions
@@ -198,9 +198,9 @@ Here you go: **[vvvv gamma 2019.1 preview](http://teamcity.vvvv.org/guestAuth/ap
 
 **411:** 12 06 19
 - Value to bytes nodes now have defaults
-- Fixed somehow newly introduced crash in patches making use of serialization (like [Tilda](https://discourse.vvvv.org/t/vl-tilda)) or reflection API (like the {{< contribution "model-runtime-editor-design-pattern" "runtime-model-editor demos" >}})
-- Fixed accumulators on loops being auto-disposed causing object disposed exceptions in more complex patches (ike [Tilda](https://discourse.vvvv.org/t/vl-tilda))
-- Fixed Sampler (Reactive) getting stuck in an endless loop if upstream observable crashed (also seen in [Tilda](https://discourse.vvvv.org/t/vl-tilda))
+- Fixed somehow newly introduced crash in patches making use of serialization (like [Tilda](https://forum.vvvv.org/t/vl-tilda)) or reflection API (like the {{< contribution "model-runtime-editor-design-pattern" "runtime-model-editor demos" >}})
+- Fixed accumulators on loops being auto-disposed causing object disposed exceptions in more complex patches (ike [Tilda](https://forum.vvvv.org/t/vl-tilda))
+- Fixed Sampler (Reactive) getting stuck in an endless loop if upstream observable crashed (also seen in [Tilda](https://forum.vvvv.org/t/vl-tilda))
 
 **406:** 10 06 19
 - Fixed crash when creating IOBoxes in regions while linking
@@ -347,10 +347,10 @@ Here you go: **[vvvv gamma 2019.1 preview](http://teamcity.vvvv.org/guestAuth/ap
 - several fixes for IOBox drawing and interaction
 
 **139:**
-- fixes various assembly not found exceptions when using nodes of the Midi category, the Script region or binary serialization: [a](https://discourse.vvvv.org/t/error-with-serialize-binary-and-json/17397/2), [b](https://discourse.vvvv.org/t/v4g-first-impressions-bugs-i-found-in-10-minutes/17382), [c](https://discourse.vvvv.org/t/error-with-serialize-binary-and-json/17397/2)
+- fixes various assembly not found exceptions when using nodes of the Midi category, the Script region or binary serialization: [a](https://forum.vvvv.org/t/error-with-serialize-binary-and-json/17397/2), [b](https://forum.vvvv.org/t/v4g-first-impressions-bugs-i-found-in-10-minutes/17382), [c](https://forum.vvvv.org/t/error-with-serialize-binary-and-json/17397/2)
 
 **137:**
-- fixes problems with pin-editors: [a](https://discourse.vvvv.org/t/2d-vector-pin-bug/17401), [b](https://discourse.vvvv.org/t/change-in-stroke-width-not-registering), [c](https://discourse.vvvv.org/t/split-string-separator-pin-not-registering-inputs/17385)
+- fixes problems with pin-editors: [a](https://forum.vvvv.org/t/2d-vector-pin-bug/17401), [b](https://forum.vvvv.org/t/change-in-stroke-width-not-registering), [c](https://forum.vvvv.org/t/split-string-separator-pin-not-registering-inputs/17385)
 - enables spread-editors directly on pins
 
 **134:**

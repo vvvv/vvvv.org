@@ -5,5 +5,5 @@ created: "1502105289"
 
 great news, thanks dominik!
 
-but one impuls @{{< user "joreg" "joreg" >}}: why dont we have a showcase directly here at http://vvvv.org?
+but one impuls @{{< user "joreg" "joreg" >}}: why dont we have a showcase directly here at https://vvvv.org?
 

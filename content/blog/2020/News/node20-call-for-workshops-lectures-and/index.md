@@ -72,8 +72,8 @@ Not too many people may yet feel confident enough to teach with vvvv gamma. This
 
 For details on how to contribute please read
 
-* [How to request a workshop, lecture or presentation](https://discourse.vvvv.org/t/how-to-request-a-workshop-lecture/18298)
-* [How to propose a workshop lecture or presentation](https://discourse.vvvv.org/t/how-to-propose-a-workshop-lecture/18299)
+* [How to request a workshop, lecture or presentation](https://forum.vvvv.org/t/how-to-request-a-workshop-lecture/18298)
+* [How to propose a workshop lecture or presentation](https://forum.vvvv.org/t/how-to-propose-a-workshop-lecture/18299)
 
 
 Feel free to request/propose as many events as you like. Only before you do so please check if there is already a similar request/proposal and consider adding to that existing discussion rather than starting a new topic. Discussing entries is very much encouraged hoping that it can help us all to better define individual proposals/requests.

@@ -33,6 +33,6 @@ information given in the [vvvv-unicorn-upgrade](/blog/2012/vvvv-unicorn-upgrade)
 {{< /box >}}
 
 enjoy.
-and if you find a specific unicode-related bugger -> [alpha forum](https://discourse.vvvv.org/).
+and if you find a specific unicode-related bugger -> [alpha forum](https://forum.vvvv.org/).
 
 @devvvvelopers: this would be a good time to pull upstream

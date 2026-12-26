@@ -49,10 +49,10 @@ And there've been updates to the following:
 - [VL.AlchemX](https://www.nuget.org/packages/VL.AlchemX)
 
 Plus updates in the forum’s work-in-progress section:
-- [Zalgo (String)](https://discourse.vvvv.org/t/zalgo-string/22352)
-- [VL.Animation.Sequence](https://discourse.vvvv.org/t/vl-animation-sequence/22411)
-- [Clear Coat Stride material](https://discourse.vvvv.org/t/clear-coat-stride-material/22392)
-- [Toms Gallery](https://discourse.vvvv.org/t/toms-gallery/22340)
+- [Zalgo (String)](https://forum.vvvv.org/t/zalgo-string/22352)
+- [VL.Animation.Sequence](https://forum.vvvv.org/t/vl-animation-sequence/22411)
+- [Clear Coat Stride material](https://forum.vvvv.org/t/clear-coat-stride-material/22392)
+- [Toms Gallery](https://forum.vvvv.org/t/toms-gallery/22340)
 
 ## Gallery
 {{< vimeo 906038517 >}}
@@ -65,7 +65,7 @@ Plus updates in the forum’s work-in-progress section:
 
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There are often some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

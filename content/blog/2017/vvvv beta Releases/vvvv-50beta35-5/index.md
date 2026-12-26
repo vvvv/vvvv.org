@@ -24,7 +24,7 @@ Basically a maintenance and bugfix vvvv release, wouldn't there be so much new V
 
 ## VVVV Highlights
 
-* window layout changes don't lead to a [changed patch file anymore](https://discourse.vvvv.org/t/navigating-vvvv-patches-in-large-projects/14765).
+* window layout changes don't lead to a [changed patch file anymore](https://forum.vvvv.org/t/navigating-vvvv-patches-in-large-projects/14765).
 * r nodes don't forget last sender when sender got deleted
 * s/r channels sorted in pop up
 * improvements and additions for [the EditingFramework](/blog/2017/editing-framework-update)

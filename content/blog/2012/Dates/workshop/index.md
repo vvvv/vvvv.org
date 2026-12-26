@@ -60,6 +60,6 @@ kinect - interactivität via kinect
 osc - senden und empfangen von Daten
 write - speichern von sequences auf HDrive
 
-http://www.vvvv.org
+https://vvvv.org/
 
 2 x 4 Stunden 

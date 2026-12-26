@@ -11,7 +11,7 @@ imported: "true"
 
 we did it,
 
-[vvvv 50beta37 is out](/blog/2018/vvvv50beta37)! and you're hopefully using it already. since we haven't gotten any problematic reports since, it seems fair to say that we managed to get out another quite stable release. if you find otherwise, you know how to reach us in the [forum](https://discourse.vvvv.org/) or [chat](https://betadocs.vvvv.org/chat.html). we're here to help!
+[vvvv 50beta37 is out](/blog/2018/vvvv50beta37)! and you're hopefully using it already. since we haven't gotten any problematic reports since, it seems fair to say that we managed to get out another quite stable release. if you find otherwise, you know how to reach us in the [forum](https://forum.vvvv.org/) or [chat](https://betadocs.vvvv.org/chat.html). we're here to help!
 
 so what next? 
 ouright, let's wrap this up a bit: our goal for the vvvv 50 series was to add vl as a first class patching citizen. and obviously there are still a few ideas of how to make it even better, but for the biggest parts we'd argue: mission accomplished. we hear people are using it to their favor, we're using it ourselves, time for the next big steps.
@@ -42,10 +42,10 @@ some fine updates
 <!--{SPLIT}-->
 
 and a couple of new works in progress:
-* [VL.ndi](https://discourse.vvvv.org/t/vl-ndi/16733) by {{< user "motzi" >}}
-* [DMX to TPZ Converter](https://discourse.vvvv.org/t/dmx-to-tpz-converter/16713) by {{< user "io" >}}
-* [Form Menues](https://discourse.vvvv.org/t/form-menus/16707) by {{< user "sebl" >}}
-* [VL.NetMQ](https://discourse.vvvv.org/t/vl-io-netmq/16704) by {{< user "joreg" >}}
+* [VL.ndi](https://forum.vvvv.org/t/vl-ndi/16733) by {{< user "motzi" >}}
+* [DMX to TPZ Converter](https://forum.vvvv.org/t/dmx-to-tpz-converter/16713) by {{< user "io" >}}
+* [Form Menues](https://forum.vvvv.org/t/form-menus/16707) by {{< user "sebl" >}}
+* [VL.NetMQ](https://forum.vvvv.org/t/vl-io-netmq/16704) by {{< user "joreg" >}}
 
 ## Gallery
 

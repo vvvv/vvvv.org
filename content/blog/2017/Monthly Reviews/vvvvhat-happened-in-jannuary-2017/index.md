@@ -20,12 +20,12 @@ in latest [alphas](https://legacy.vvvv.org/downloads/previews) you can also alre
 * new midi-file reader nodes: **MidiFile (Midi)** and **MidiTrack (Midi)** 
 
 and then there've been a range of interesting forum-threads that got nice solutions with VL:
-* [ConnectAll](https://discourse.vvvv.org/t/vl-first-go-connect-all/14614)
-* [Differential Growth](https://discourse.vvvv.org/t/differential-growth-patched-in-vl/14603)
-* [Particles with Collision](https://discourse.vvvv.org/t/custom-datatypes-think-particlesystem/14580)
-* [Resample](https://discourse.vvvv.org/t/vl-resample/14622)
-* [Recording Midi Notes](https://discourse.vvvv.org/t/storing-midi-notes/14561)
-* [Recording Values](https://discourse.vvvv.org/t/scale-time-slow-motion/14641)
+* [ConnectAll](https://forum.vvvv.org/t/vl-first-go-connect-all/14614)
+* [Differential Growth](https://forum.vvvv.org/t/differential-growth-patched-in-vl/14603)
+* [Particles with Collision](https://forum.vvvv.org/t/custom-datatypes-think-particlesystem/14580)
+* [Resample](https://forum.vvvv.org/t/vl-resample/14622)
+* [Recording Midi Notes](https://forum.vvvv.org/t/storing-midi-notes/14561)
+* [Recording Values](https://forum.vvvv.org/t/scale-time-slow-motion/14641)
 
 ## Contributions
 
@@ -57,7 +57,7 @@ while guest offers some cookies [noise-machine-0](/blog/noise-machine-0) and a [
 
 for years this was high up on the wishlist of many vvvv users: a node that would play back [HAP](https://github.com/Vidvox/hap) video files. and suddenly there are two solutions on the horizon:
 * github user arronsmith has shared a repository with a c# implementation 
-* {{< user "lev" >}} is running a crowdfunding for a HAP video player node, see this forum thread: [Funding Hap video playback solution](https://discourse.vvvv.org/t/decent-hap-playback-solution-for-vvvv-gpu-video-decoding/14663). in a move of cool the [m-box](https://legacy.vvvv.org/businesses/m-box-bewegtbild-gmbh) people apparently made a financial contribution so that the crowdfunding now only needs to unlock the availability of the node for non-commercial use! see the thread for details..
+* {{< user "lev" >}} is running a crowdfunding for a HAP video player node, see this forum thread: [Funding Hap video playback solution](https://forum.vvvv.org/t/decent-hap-playback-solution-for-vvvv-gpu-video-decoding/14663). in a move of cool the [m-box](https://legacy.vvvv.org/businesses/m-box-bewegtbild-gmbh) people apparently made a financial contribution so that the crowdfunding now only needs to unlock the availability of the node for non-commercial use! see the thread for details..
 
 ![](mbox.PNG)
 *m-box, the cool kids*

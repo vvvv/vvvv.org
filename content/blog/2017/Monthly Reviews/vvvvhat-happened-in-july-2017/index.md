@@ -58,7 +58,7 @@ in case you're bored in berlin right now there is a 3 day [Parametric Design wit
 
 a little reminder: this friday: [CreativeCodeBerlin Meetup](https://www.meetup.com/de-DE/creativeCodeBerlin/)
 
-and in case you're up for a residency on the cozy island of tenerife in november check this [Open Call](https://discourse.vvvv.org/t/residency-in-tenerife-spain-november-2017-open-call/15382) by {{< user "io" >}} with a deadline of August 31.
+and in case you're up for a residency on the cozy island of tenerife in november check this [Open Call](https://forum.vvvv.org/t/residency-in-tenerife-spain-november-2017-open-call/15382) by {{< user "io" >}} with a deadline of August 31.
 
 ## Gallery
 
@@ -73,7 +73,7 @@ then learn from the below how you properly document your projects. very well don
 {{< vimeo "201167317" >}}
 *[Talk To Me](http://waltzbinaire.com/work/talktome/) by [Waltz Binaire](http://waltzbinaire.com)*
 
-and a [3d Virtual Tour](https://discourse.vvvv.org/t/my-vvvv-js-project-a-3d-virtual-tour/15384) done in vvvv.js by {{< user "4Fx" >}}.
+and a [3d Virtual Tour](https://forum.vvvv.org/t/my-vvvv-js-project-a-3d-virtual-tour/15384) done in vvvv.js by {{< user "4Fx" >}}.
 
 ## Blast from the past
 

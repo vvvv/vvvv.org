@@ -43,6 +43,6 @@ There is more to the nerds pleasing: TUIO is based on the [OSC](http://opensound
 If you're interested in the implementations have a look at the VL files in:
  \packs\VL.IO.OSC
  \packs\VL.IO.TUIO
-Otherwise just go ahead, use the nodes in vvvv and please report your findings in the comments or in the [alpha forum](https://discourse.vvvv.org).
+Otherwise just go ahead, use the nodes in vvvv and please report your findings in the comments or in the [alpha forum](https://forum.vvvv.org).
 
 

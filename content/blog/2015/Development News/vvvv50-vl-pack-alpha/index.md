@@ -38,7 +38,7 @@ Interested in more history? Watch our [NODE08 Keynode](https://vimeo.com/6315788
 
 Documentation is still very rough, we're on it. For now you have two entry points:
 
-1) For getting started read the [Dynamic VL plugin reference](https://betadocs.vvvv.org/devvvveloping/dynamic-vl-plugin-reference.html) and then continue browsing [The Gray Book](https://www.gitbook.com/book/vvvv/the-gray-book). This is where we're going to put everything we know about VL. In order to help us focus on the right content for the book please ask questions in the [alpha forum](https://discourse.vvvv.org/) using the *VL* tag so we get an idea about the most pressing issues.
+1) For getting started read the [Dynamic VL plugin reference](https://betadocs.vvvv.org/devvvveloping/dynamic-vl-plugin-reference.html) and then continue browsing [The Gray Book](https://www.gitbook.com/book/vvvv/the-gray-book). This is where we're going to put everything we know about VL. In order to help us focus on the right content for the book please ask questions in the [alpha forum](https://forum.vvvv.org/) using the *VL* tag so we get an idea about the most pressing issues.
 
 2) For just having a look check the girlpowers:
  \packs\VL\girlpower

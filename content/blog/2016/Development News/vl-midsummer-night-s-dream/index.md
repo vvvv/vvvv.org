@@ -19,7 +19,7 @@ In other words: No big deal.
 
 ## What does that mean for you?
 
-Get it, use it and please help us by reporting problems [in our alpha forum](https://discourse.vvvv.org). But always remember this is still alpha-grade code, we're still aware of quite some buggers. If you try it and still think it is too annoying to work with, fair enough, it is definitely not for everyone yet. But we are confident enough with the current state that we thought some of you will be able to handle it. 
+Get it, use it and please help us by reporting problems [in our alpha forum](https://forum.vvvv.org). But always remember this is still alpha-grade code, we're still aware of quite some buggers. If you try it and still think it is too annoying to work with, fair enough, it is definitely not for everyone yet. But we are confident enough with the current state that we thought some of you will be able to handle it. 
 
 One important thing: As mentioned in the previous update, the file-format of .vl documents has changed, meaning: It can still open all old files but once you save them, your files are in the new format and will no longer load in older versions. Just so you know..
 
@@ -62,7 +62,7 @@ If you want to get started right now, her//legacy.vvvv.org/downloads/previews
 * download: [vvvv alpha downloads](https://legacy.vvvv.org/downloads/previews) 
 * demos: see \packs\vlpack_..\girlpower 
 * learn: [VL quick reference](https://betadocs.vvvv.org/devvvveloping/dynamic-vl-plugin-reference.html)
-* discuss: [alpha forum](https://discourse.vvvv.org)
+* discuss: [alpha forum](https://forum.vvvv.org)
 {{< /box >}}
 
 If you want to let us know that you like anything you just read...we're always up for a comment or even a flattr:

@@ -21,7 +21,7 @@ If you look at [our roadmap](https://thegraybook.vvvv.org/roadmap/planned.html),
 
 Still in the works for the release: a UI for Settings, simple shader creation, Entity picking, a TexturePlayer. Other things like the planned NuGet update are currently on hold and may have to be moved to the next release.
 
-As many of you do, you can always help by testing the [latest previews](visualprogramming.net/#Download) and [reporting issues in the forum](https://discourse.vvvv.org/c/vvvv-gamma/bug/31)!
+As many of you do, you can always help by testing the [latest previews](visualprogramming.net/#Download) and [reporting issues in the forum](https://forum.vvvv.org/c/vvvv-gamma/bug/31)!
 
 ## Meetup
 
@@ -63,7 +63,7 @@ And {{< user "takuma" >}} released his [6th vvvv gamma learn log](https://youtu.
 
 ## Jobs
 
-* Always keep an eye on [the vvvv job board](https://discourse.vvvv.org/c/jobs)
+* Always keep an eye on [the vvvv job board](https://forum.vvvv.org/c/jobs)
 * There are often some more on [dasauge.de](https://dasauge.de/sta/Vvvv/)
 * If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

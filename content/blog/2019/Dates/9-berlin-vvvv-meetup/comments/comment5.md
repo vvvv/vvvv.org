@@ -10,4 +10,4 @@ Unfortunately not the whole thing was recorded but you can piece somewhat piece 
 
 2) I talked about Schéma and made a recording. Here's the whole thing except for a few cuts of technical issues: https://youtu.be/_oqonrkE3xU
 
-3) Dottore talked about his VL reference implementation of the Model-Runtime-Editor pattern. And since he already did the hard work of recording videos about each one of his examples, you will probably get all if not more information by watching those. Start here https://discourse.vvvv.org/t/model-runtime-editor-design-pattern-intro-0-6/17597
+3) Dottore talked about his VL reference implementation of the Model-Runtime-Editor pattern. And since he already did the hard work of recording videos about each one of his examples, you will probably get all if not more information by watching those. Start here https://forum.vvvv.org/t/model-runtime-editor-design-pattern-intro-0-6/17597

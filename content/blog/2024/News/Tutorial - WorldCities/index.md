@@ -12,7 +12,7 @@ Continuing the promised new series of beginner video tutorials, we hereby give y
 
 {{< youtube ymzrK7tZLBI >}}
 
-This time you can follow Christoph Ignaz Kirmaier aka [chk](https://discourse.vvvv.org/u/chk/summary) of [3e8](https://3e8.studio/) as he creates a vvvv classic: The World Cities patch, a visualization of the worlds most populated cities. Generated as instanced geometry from a CSV file and prepared for performance using Cache regions. You have questions regarding this video? Please use [this forum thread](https://discourse.vvvv.org/t/world-cities/22874) for discussions. 
+This time you can follow Christoph Ignaz Kirmaier aka [chk](https://forum.vvvv.org/u/chk/summary) of [3e8](https://3e8.studio/) as he creates a vvvv classic: The World Cities patch, a visualization of the worlds most populated cities. Generated as instanced geometry from a CSV file and prepared for performance using Cache regions. You have questions regarding this video? Please use [this forum thread](https://forum.vvvv.org/t/world-cities/22874) for discussions. 
 
 Missed the first video in the series? Here is Nr. 1 again: [Circle Pit](https://youtu.be/Ma1IullIugY)
 

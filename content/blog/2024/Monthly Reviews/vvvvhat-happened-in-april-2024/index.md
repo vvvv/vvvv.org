@@ -29,8 +29,8 @@ Coming up in May:
 * May 29: [Augmented Reality using OpenCV](https://thenodeinstitute.org/courses/ss24-vvvv-introduction-to-core-fuse-principles/)
 
 But also TobyK has released some new video tutorials:
-* [Manipulating Classes and Exploding Barrels](https://discourse.vvvv.org/t/manipulating-classes-and-exploding-barrels/22559)
-* [Type Flexibility tutorials](https://discourse.vvvv.org/t/type-flexibility-tutorials/22589/)
+* [Manipulating Classes and Exploding Barrels](https://forum.vvvv.org/t/manipulating-classes-and-exploding-barrels/22559)
+* [Type Flexibility tutorials](https://forum.vvvv.org/t/type-flexibility-tutorials/22589/)
 
 ## Contributions
 Many thanks to those of you who help complete vvvv with countless additions! For an overview of libraries available for vvvv [start here](https://thegraybook.vvvv.org/reference/libraries/overview.html).
@@ -58,9 +58,9 @@ And updates to the following:
 - [VL.TrackObjects](https://www.nuget.org/packages/VL.TrackObjects)
 
 Plus three enteries in the forum’s work-in-progress section:
-- [VL.PythonNET](https://discourse.vvvv.org/t/vl-pythonnet-and-ai-worflows-like-streamdiffusion-in-vvvv-gamma/22596/1)
-- [vvvVJ Controller](https://discourse.vvvv.org/t/vvvvj-controller/22542)
-- [VL.OpenAI http](https://discourse.vvvv.org/t/vl-openai-http/22567)
+- [VL.PythonNET](https://forum.vvvv.org/t/vl-pythonnet-and-ai-worflows-like-streamdiffusion-in-vvvv-gamma/22596/1)
+- [vvvVJ Controller](https://forum.vvvv.org/t/vvvvj-controller/22542)
+- [VL.OpenAI http](https://forum.vvvv.org/t/vl-openai-http/22567)
 
 ## Gallery
 
@@ -73,7 +73,7 @@ Plus two more:
 * [RetroVision](https://zbm.hs-mainz.de/project/interaktive-installation-retrovisio/), an interactive installation by Benedikt Müller
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There maybe some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

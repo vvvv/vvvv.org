@@ -80,7 +80,7 @@ Next we've asked you to choose your favorite tag-lines that best describe the vv
 
 If you were uncertain, in particular in regards to vvvv gamma, who we make it for and what it aspires to be, this listing gives a good answer. This is where vvvv comes from and it is also where we see its future!
 
-We'd argue that today vvvv gamma improves over beta in points 10 and 7 and also points 1, 2, 3 and 8 are covered for use-cases that do not require 3d graphics. 4, 5 and 6 are waiting for the [announced integration of the Xenko 3d-engine](/blog/2018/vl-threedee) and nr. 9 is "only" short of some better integration of tooling like timeline and automata which is [well underway](https://discourse.vvvv.org/t/model-runtime-editor-design-pattern-intro-0-6/17597)... Overall it gives us great convidence that your wishes seem to be very much aligned with our plans.
+We'd argue that today vvvv gamma improves over beta in points 10 and 7 and also points 1, 2, 3 and 8 are covered for use-cases that do not require 3d graphics. 4, 5 and 6 are waiting for the [announced integration of the Xenko 3d-engine](/blog/2018/vl-threedee) and nr. 9 is "only" short of some better integration of tooling like timeline and automata which is [well underway](https://forum.vvvv.org/t/model-runtime-editor-design-pattern-intro-0-6/17597)... Overall it gives us great convidence that your wishes seem to be very much aligned with our plans.
 
 ### Your favorite vvvv companions
 

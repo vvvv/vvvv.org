@@ -36,7 +36,7 @@ regarding the number of unique visitors i have to remind you that we had this [h
 244.010 | 313.075 | 335.056 | 350.650 | 408.173 | 448.556 | 457.541
 
 
-then again, in case you haven't noticed yet, we have this [new forum](https://discourse.vvvv.org/). here is one of its statistics i found most interesting. do you see what i see? is the number of new topics per day actually growing here since the forum was inaugurated end of october? i guess we'll get a better picture of this next year. 
+then again, in case you haven't noticed yet, we have this [new forum](https://forum.vvvv.org/). here is one of its statistics i found most interesting. do you see what i see? is the number of new topics per day actually growing here since the forum was inaugurated end of october? i guess we'll get a better picture of this next year. 
 
 ![](newtopics.png) 
 

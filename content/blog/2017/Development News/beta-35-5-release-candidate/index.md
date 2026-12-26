@@ -26,7 +26,7 @@ Also try out some new goodies that you can find here:
 And even more: [Change Log](https://betadocs.vvvv.org/changelog/index.html)
 
 ### Temp file issue
-Some have reported that they are seeing ~temp files being written on save. We could not reproduce the error here, but we have now an error pop-up to inform you when something goes wrong and the exception that caused the problem will be copied into the clipboard. Open the projects that have that issue and paste the exception message into a [new forum thread](https://discourse.vvvv.org/) to help us tracking it down.
+Some have reported that they are seeing ~temp files being written on save. We could not reproduce the error here, but we have now an error pop-up to inform you when something goes wrong and the exception that caused the problem will be copied into the clipboard. Open the projects that have that issue and paste the exception message into a [new forum thread](https://forum.vvvv.org/) to help us tracking it down.
 
 ### Download
 **64-bit**

@@ -12,7 +12,7 @@ thumb: "vs_icon.png"
 
 bonjourbonjour,
 
-Following tests from a few months ago regarding [publishing your shiny VL nugets with Github Actions](https://discourse.vvvv.org/t/pushing-plugin-to-nuget-gallery-with-github-actions/18442), we now have a dedicated action ready to be used!
+Following tests from a few months ago regarding [publishing your shiny VL nugets with Github Actions](https://forum.vvvv.org/t/pushing-plugin-to-nuget-gallery-with-github-actions/18442), we now have a dedicated action ready to be used!
 
 ##  Nuget what?
 For more informations on nugets, please refer to [this section](https://thegraybook.vvvv.org/reference/libraries/creating.html?q=nuget) of the Gray Book.

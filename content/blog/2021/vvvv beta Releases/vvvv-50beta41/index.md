@@ -23,8 +23,8 @@ Dear patchers,
 this is **vvvv beta 41**, with mostly 3 changes over the previous release:
 
 * Now includes **VL 2020.2.6**
-* A fix for [troubled BezierEditor nodes](https://discourse.vvvv.org/t/2d-bezier-reader-not-working/19103)
-* A fix for [problems with red Mouse nodes](https://discourse.vvvv.org/t/mouse-devices-window-node-red/19044)
+* A fix for [troubled BezierEditor nodes](https://forum.vvvv.org/t/2d-bezier-reader-not-working/19103)
+* A fix for [problems with red Mouse nodes](https://forum.vvvv.org/t/mouse-devices-window-node-red/19044)
 
 ## Offline Installers
 

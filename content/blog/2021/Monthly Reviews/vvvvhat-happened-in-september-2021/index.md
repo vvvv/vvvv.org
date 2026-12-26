@@ -10,7 +10,7 @@ imported: "true"
 
 Aaaahoi!
 
-The single biggest news this month: The FUSE team had their [preview release party](https://youtu.be/4xDShgbKTsQ) and people are since fusing aways like there's no tomorrow. Check it out, you don't want to be the last one who joins the hype! Any questions? Get them answered in the shiny new [dedicated FUSE section](https://discourse.vvvv.org/c/fuse/37) of the forum.
+The single biggest news this month: The FUSE team had their [preview release party](https://youtu.be/4xDShgbKTsQ) and people are since fusing aways like there's no tomorrow. Check it out, you don't want to be the last one who joins the hype! Any questions? Get them answered in the shiny new [dedicated FUSE section](https://forum.vvvv.org/c/fuse/37) of the forum.
 
 In addition, we had two regular vvvv meetups which you should watch if you don't want to miss out on the latest shenanigans: [meetup 13](https://youtu.be/2gGPh84y-mU) and [meetup 14](https://youtu.be/L9zy-dJw-HQ).
 
@@ -39,7 +39,7 @@ And the following got updated:
 
 ## Jobs
 
-* Always keep an eye on [the vvvv job board](https://discourse.vvvv.org/c/jobs)
+* Always keep an eye on [the vvvv job board](https://forum.vvvv.org/c/jobs)
 * There are often some more on [dasauge.de](https://dasauge.de/sta/Vvvv/)
 * If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

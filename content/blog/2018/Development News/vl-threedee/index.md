@@ -54,7 +54,7 @@ We'd usually not water your mouths before we are more sure about things. But wit
 
 So if you're curious about Xenko's universe, just head over to its website and see what it has to offer. You can even download and play around with the editor and if you're familiar with C# create a little game with fancy graphics and assets in no time.
 
-Next we'll demo what we've got so far to participants at [http://link-summercamp.de/](http://link-summercamp.de/) and start a discussion there. If you're not at LINK please still join the discussion with your thoughts using [this thread](https://discourse.vvvv.org/t/link-topics-2-3d-engine/16544). If all goes well we should also be able to share our proof of concept sometime after LINK.
+Next we'll demo what we've got so far to participants at [http://link-summercamp.de/](http://link-summercamp.de/) and start a discussion there. If you're not at LINK please still join the discussion with your thoughts using [this thread](https://forum.vvvv.org/t/link-topics-2-3d-engine/16544). If all goes well we should also be able to share our proof of concept sometime after LINK.
 
 So we hope you understand that at this stage it is too early to promise anything but at the moment we are confident to having found the right library for implementing a 3d rendering system for VL. Just as we were happy when we finally found Skia as the perfect library for VLs 2d rendering system.
 

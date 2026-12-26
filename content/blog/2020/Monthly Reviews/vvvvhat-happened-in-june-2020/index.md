@@ -13,7 +13,7 @@ It happened so,
 
 that we have just released [vvvv gamma 2020.1.4](/blog/2020/vvvv-gamma-2020.1.4-release) and [vvvv beta40](/blog/2020/vvvv50beta40) which includes latest VL. So beta and gamma are now finally using the same version of VL again. Is this still confusing anyone? 
 
-We still owe you the promised round-up of developments regarding depth cameras but meanwhile already started work on some networking libs. Please check our work in progress on [VL.IO.TCP](https://discourse.vvvv.org/t/vl-io-tcp), [VL.IO.WebSocket](https://discourse.vvvv.org/t/vl-io-websocket/) and [VL.IO.HTTP.WebServer](https://discourse.vvvv.org/t/vl-io-http-webserver). And there is also a library to use tablets now: [VL.Devices.WinTab](https://discourse.vvvv.org/t/vl-devices-wintab).
+We still owe you the promised round-up of developments regarding depth cameras but meanwhile already started work on some networking libs. Please check our work in progress on [VL.IO.TCP](https://forum.vvvv.org/t/vl-io-tcp), [VL.IO.WebSocket](https://forum.vvvv.org/t/vl-io-websocket/) and [VL.IO.HTTP.WebServer](https://forum.vvvv.org/t/vl-io-http-webserver). And there is also a library to use tablets now: [VL.Devices.WinTab](https://forum.vvvv.org/t/vl-devices-wintab).
 
 Have you ever wondered how a visual language is being designed? We invite you to [join our discussions](/blog/2020/vl-language-design-repository) and help us design the future of visual programming.
 
@@ -25,7 +25,7 @@ If you missed it, please checkout the [recording of the 4th worldwide meetup](ht
 
 ### New
 
-* [VL.SharpNoise](https://discourse.vvvv.org/t/vl-sharpnoise/18422/) by {{< user "AKa-visuals" >}}
+* [VL.SharpNoise](https://forum.vvvv.org/t/vl-sharpnoise/18422/) by {{< user "AKa-visuals" >}}
 * {{< contribution "vvvv.pointer" "VVVV.Pointer" >}} for vvvv beta by {{< user "woei" >}}
 * A new series of [vvvv beta tutorials in chinese](https://www.youtube.com/playlist?list=PLlC309TWKG850GrgeuB5YHe5AqTZ_L8NY) by {{< user "tonymark" >}}
 
@@ -34,7 +34,7 @@ If you missed it, please checkout the [recording of the 4th worldwide meetup](ht
 * {{< contribution "vl.elementa" "VL.Elementa" >}} by {{< user "dottore" >}} and contributors
 * The continued series of [vvvv beta tutorials in english](https://www.youtube.com/playlist?list=PLK3HDkvkLePS9UKCVw1o_eb09Ocws6Wcr) by {{< user "takuma" >}}
 
-And always keep an eye on the forums [work-in-progress section](https://discourse.vvvv.org/c/wip/27) that also continuously has goodies coming in.
+And always keep an eye on the forums [work-in-progress section](https://forum.vvvv.org/c/wip/27) that also continuously has goodies coming in.
 
 ## Gallery
 
@@ -47,9 +47,9 @@ And always keep an eye on the forums [work-in-progress section](https://discours
 
 ## Jobs
 
-* [Teaching opportunity at the Creative Computing Institute, London](https://discourse.vvvv.org/t/one-day-a-week-teaching-vvvv-at-the-creative-computing-institute-london/18645)
-* [Multi-media system development for showroom, China](https://discourse.vvvv.org/t/multi-media-system-development-for-showroom-china/18624)
-* Always keep an eye on [the vvvv job board](https://discourse.vvvv.org/c/jobs)
+* [Teaching opportunity at the Creative Computing Institute, London](https://forum.vvvv.org/t/one-day-a-week-teaching-vvvv-at-the-creative-computing-institute-london/18645)
+* [Multi-media system development for showroom, China](https://forum.vvvv.org/t/multi-media-system-development-for-showroom-china/18624)
+* Always keep an eye on [the vvvv job board](https://forum.vvvv.org/c/jobs)
 * There are often some more on [dasauge.de](https://dasauge.de/sta/Vvvv/)
 * If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

@@ -38,7 +38,7 @@ updated:
 - {{< contribution "Superphysical" >}} by {{< user "mburk" >}}
 
 released as work in progress:
-- [VL.GStreamer](https://discourse.vvvv.org/t/gstreamer-video-playback-in-vl/16612)
+- [VL.GStreamer](https://forum.vvvv.org/t/gstreamer-video-playback-in-vl/16612)
 <!--{SPLIT}-->
 
 ##  gallery

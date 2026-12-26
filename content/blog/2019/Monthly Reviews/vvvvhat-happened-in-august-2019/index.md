@@ -37,12 +37,12 @@ and one update:
 * {{< contribution "vl.dbscan" >}} by {{< user "sebescudie" >}}
 
 We saw saw quite some activity in the forums work-in-progress section:
-* [VL.Youtube](https://discourse.vvvv.org/t/vl-youtube/17803)
-* [VL.Yolo.GPU](https://discourse.vvvv.org/t/vl-yolo-gpu/17815)
-* [VL.Mqtt](https://discourse.vvvv.org/t/vl-mqtt/16646)
-* [VL.2D.Simplify](https://discourse.vvvv.org/t/vl-2d-simplify/17839)
-* [VLML.ONNX](https://discourse.vvvv.org/t/vlml-onnx/17848)
-* [TrackObjects](https://discourse.vvvv.org/t/trackobjects/17484)
+* [VL.Youtube](https://forum.vvvv.org/t/vl-youtube/17803)
+* [VL.Yolo.GPU](https://forum.vvvv.org/t/vl-yolo-gpu/17815)
+* [VL.Mqtt](https://forum.vvvv.org/t/vl-mqtt/16646)
+* [VL.2D.Simplify](https://forum.vvvv.org/t/vl-2d-simplify/17839)
+* [VLML.ONNX](https://forum.vvvv.org/t/vlml-onnx/17848)
+* [TrackObjects](https://forum.vvvv.org/t/trackobjects/17484)
 
 ## Gallery
 
@@ -54,7 +54,7 @@ And also: [Steel City Interactive](/blog/steel-city-interactive-installation) by
 ## Jobs
 
 Aas always if you're looking for a vvvv job or even have one to announce, remember these:
-* Worldwide jobs via [our forum](https://discourse.vvvv.org/c/jobs)
+* Worldwide jobs via [our forum](https://forum.vvvv.org/c/jobs)
 * Worldwide jobs via [Interactivejobs.io](https://interactivejobs.io/?category=all&search=vvvv)
 * Jobs in Germany via [Das Auge](https://dasauge.de/sta/Vvvv/)
 

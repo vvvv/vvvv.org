@@ -20,9 +20,9 @@ then an apology for the current release-candidate hiatus. we've been too optimis
 * [Dynamic DX11 Buffers in vl](/blog/2018/dynamic-dx11-buffers-in-vl)
 a new RC is scheduled to be announced this week.
 
-also, the five part vl for vvvv users series of videos is now complete: [part 1](https://discourse.vvvv.org/t/vl-for-vvvv-users-key-differences-1-5/15919), [part 2](https://discourse.vvvv.org/t/vl-for-vvvv-users-how-to-patch-2-5/15948), [part 3](https://discourse.vvvv.org/t/vl-for-vvvv-users-spreads-vs-spreading-pt-1-3-5/15956), [part 4](https://discourse.vvvv.org/t/vl-for-vvvv-users-spreads-vs-spreading-pt-2-4-5/16027), [part 5](https://discourse.vvvv.org/t/vl-for-vvvv-users-spread-of-spread-5-5/16028). it is basically the workshop i gave at node17. it picks you up where you are as a vvvv user and shows you how the basic things are mostly the same in vl but only when it comes to spreading you need to learn about loops instead. and once you're there you'll not want to look back...
+also, the five part vl for vvvv users series of videos is now complete: [part 1](https://forum.vvvv.org/t/vl-for-vvvv-users-key-differences-1-5/15919), [part 2](https://forum.vvvv.org/t/vl-for-vvvv-users-how-to-patch-2-5/15948), [part 3](https://forum.vvvv.org/t/vl-for-vvvv-users-spreads-vs-spreading-pt-1-3-5/15956), [part 4](https://forum.vvvv.org/t/vl-for-vvvv-users-spreads-vs-spreading-pt-2-4-5/16027), [part 5](https://forum.vvvv.org/t/vl-for-vvvv-users-spread-of-spread-5-5/16028). it is basically the workshop i gave at node17. it picks you up where you are as a vvvv user and shows you how the basic things are mostly the same in vl but only when it comes to spreading you need to learn about loops instead. and once you're there you'll not want to look back...
 
-...like e.g. this doctor, who was kind enough to give us an update on the [status of his latest developments](https://discourse.vvvv.org/t/kairos-software/15506/18). must watch!
+...like e.g. this doctor, who was kind enough to give us an update on the [status of his latest developments](https://forum.vvvv.org/t/kairos-software/15506/18). must watch!
 
 what next:
 we have a few independent libraries in the works at the moment that we're planning to announce properly in the coming weeks each. for the bravvvve ones among you, go check our public repositories already:

@@ -17,13 +17,13 @@ in our quest to arrive at a more regular release cycle we gave you [vvvv 50beta3
 vl is going strong. at least on our side. but also more and more of you are eager to get into it as we can see in related forum questions. the discussions there already proof to be valuable sources of knowledge, so we're collecting a few interesting ones for you here: 
 
 <!--{SPLIT()}-->
-* [While Loop](https://discourse.vvvv.org/t/while-loop/14703)
-* [Loop with custom Iterator](https://discourse.vvvv.org/t/loop-with-custom-iterator/14716)
-* [Sort Index](https://discourse.vvvv.org/t/sort-index-in-vl/14714)
+* [While Loop](https://forum.vvvv.org/t/while-loop/14703)
+* [Loop with custom Iterator](https://forum.vvvv.org/t/loop-with-custom-iterator/14716)
+* [Sort Index](https://forum.vvvv.org/t/sort-index-in-vl/14714)
 <!--~~~-->
-* [Scale Time (Slow Motion)](https://discourse.vvvv.org/t/scale-time-slow-motion/14641)
-* [TogEdge inside Update](https://discourse.vvvv.org/t/togedge-exhibiting-surprising-behaviour-when-inside-an-update-method/14778)
-* [Verlet Chain](https://discourse.vvvv.org/t/verletchain-in-vl/14747/)
+* [Scale Time (Slow Motion)](https://forum.vvvv.org/t/scale-time-slow-motion/14641)
+* [TogEdge inside Update](https://forum.vvvv.org/t/togedge-exhibiting-surprising-behaviour-when-inside-an-update-method/14778)
+* [Verlet Chain](https://forum.vvvv.org/t/verletchain-in-vl/14747/)
 <!--{SPLIT}-->
 
 aaaaand the [quickfancypix](https://legacy.vvvv.org/businesses/schnellebuntebilder) are spoiling  you with a [recording of their latest workshop about vl](/blog/2017/video-doc-vvvvorkshop-ii-about-vl) held by {{< user "elias" >}} and {{< user "tonfilm" >}}

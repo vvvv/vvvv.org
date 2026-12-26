@@ -34,13 +34,13 @@ one updated: {{< contribution "vvvv.audio-pack-alpha" "VAudio" >}} by {{< user "
 
 several works in progress announced:
 <!--{SPLIT()}-->
-- [Excel to XDocument](https://discourse.vvvv.org/t/excel-to-xdocument/16904/) by {{< user "sebl" >}}
-- [Fluid3d](https://discourse.vvvv.org/t/fluid3d/16895/) by {{< user "timpernagel" >}}
-- [VL.StringExtensions](https://discourse.vvvv.org/t/vl-stringextensions/16954/) by {{< user "sebescudie" >}}
+- [Excel to XDocument](https://forum.vvvv.org/t/excel-to-xdocument/16904/) by {{< user "sebl" >}}
+- [Fluid3d](https://forum.vvvv.org/t/fluid3d/16895/) by {{< user "timpernagel" >}}
+- [VL.StringExtensions](https://forum.vvvv.org/t/vl-stringextensions/16954/) by {{< user "sebescudie" >}}
 <!--~~~-->
-- [Live Audio Beattracker](https://discourse.vvvv.org/t/live-audio-beat-tracking-with-btrack/16941/) by {{< user "motzi" >}}
-- [VL.Mastodon](https://discourse.vvvv.org/t/vl-mastodon/16938) by {{< user "joreg" >}}
-- [VL.Twitter](https://discourse.vvvv.org/t/vl-twitter/16930) by {{< user "sebl" >}}
+- [Live Audio Beattracker](https://forum.vvvv.org/t/live-audio-beat-tracking-with-btrack/16941/) by {{< user "motzi" >}}
+- [VL.Mastodon](https://forum.vvvv.org/t/vl-mastodon/16938) by {{< user "joreg" >}}
+- [VL.Twitter](https://forum.vvvv.org/t/vl-twitter/16930) by {{< user "sebl" >}}
 <!--{SPLIT}-->
 
 a tease:

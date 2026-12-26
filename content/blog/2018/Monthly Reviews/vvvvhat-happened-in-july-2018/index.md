@@ -33,7 +33,7 @@ Two updated:
 * {{< contribution "vl.typewriteradvanced" "VL.TypewriterAdvanced" >}} by {{< user "tobyk" >}}
 <!--{SPLIT}-->
 
-And also one [WorkInProgress](https://discourse.vvvv.org/t/vlml/16539) and a [Teaser](/blog/opacity-layers-demo).
+And also one [WorkInProgress](https://forum.vvvv.org/t/vlml/16539) and a [Teaser](/blog/opacity-layers-demo).
 
 ## Gallery
 

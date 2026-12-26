@@ -30,4 +30,4 @@ See "girlpower\VVVV Plugin API\VariantPins" for an example for a Switch that is 
 
 ![various data over one connection](VariantTests_20_r.png) 
 
-original request: https://discourse.vvvv.org/t/plugin-interface-feature-request/12639
+original request: https://forum.vvvv.org/t/plugin-interface-feature-request/12639

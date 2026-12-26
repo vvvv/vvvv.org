@@ -27,8 +27,8 @@ Then for both requests and proposals use the like-button of the topic to show yo
 
 For details on how to request/propose a workshop, read the following:
 
-* **[Request a workshop](https://discourse.vvvv.org/t/how-to-request-a-workshop/21317)**
-* **[Propose a workshop](https://discourse.vvvv.org/t/how-to-propose-a-workshop/21316)**
+* **[Request a workshop](https://forum.vvvv.org/t/how-to-request-a-workshop/21317)**
+* **[Propose a workshop](https://forum.vvvv.org/t/how-to-propose-a-workshop/21316)**
 
 Please note that a proposal doesn’t guarantee that your workshop will be running this season! The NODE Institute will evaluate all proposals and include those, they see fit.
 

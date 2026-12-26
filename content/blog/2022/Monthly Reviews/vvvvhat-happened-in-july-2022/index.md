@@ -24,8 +24,8 @@ Further on our current agenda:
 ## Contributions
 We got three new ones:
 * [VL.IO.AbletonLink](https://www.nuget.org/packages/VL.IO.AbletonLink)
-* [VL.OpenAPI](https://discourse.vvvv.org/t/vl-openapi/20659)
-* [VL.Domemaster](https://discourse.vvvv.org/t/vl-domemaster/20660)
+* [VL.OpenAPI](https://forum.vvvv.org/t/vl-openapi/20659)
+* [VL.Domemaster](https://forum.vvvv.org/t/vl-domemaster/20660)
 
 and received updates to the following:
 * [VL.Rhino.3dm](https://www.nuget.org/packages/VL.Rhino.3dm)
@@ -46,7 +46,7 @@ Polytope 2022 - by [ExperiensS](https://experienss.com)
 
 ## Jobs
 
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There are often some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

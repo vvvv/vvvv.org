@@ -35,8 +35,8 @@ And we received updates to the following:
 - [VL.Devices.LeapOrion](https://www.nuget.org/packages/VL.Devices.LeapOrion)
 
 Plus new entries in the forum's work-in-progress section:
-- [VL.RogueSharp](https://discourse.vvvv.org/t/vl-roguesharp/21227)
-- [Open-source additions for VL.Stride](https://discourse.vvvv.org/t/some-improvements-in-vl-stride-made-for-recent-projects/21212)
+- [VL.RogueSharp](https://forum.vvvv.org/t/vl-roguesharp/21227)
+- [Open-source additions for VL.Stride](https://forum.vvvv.org/t/some-improvements-in-vl-stride-made-for-recent-projects/21212)
 
 ## Gallery
 
@@ -45,7 +45,7 @@ MURAIL | MESSIAEN | Couleurs Sonores | Sounding Colors by Konstantin Semilakovs
 
 ## Jobs
 
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There are often some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

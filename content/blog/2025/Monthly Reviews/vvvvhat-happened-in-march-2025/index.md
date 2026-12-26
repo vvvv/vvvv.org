@@ -56,7 +56,7 @@ And here an inspirational article about [Rosi Grillmair's journey teaching vvvv 
 Media artist [Refik Anadol](https://refikanadol.com/) presents Living Architecture: Gehry at the [Guggenheim Museum Bilbao](https://www.guggenheim-bilbao.eus/en/exhibitions/in-situ-refik-anadol) until October 19th, 2025"
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There maybe some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/jobs/) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

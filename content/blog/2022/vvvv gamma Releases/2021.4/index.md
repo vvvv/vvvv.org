@@ -41,7 +41,7 @@ Here is to give you an overview of the most notable changes:
 
 ## UI/UX
 ### Improved patching performance
-Part of the magic of vvvv gamma is, that it has the advantages of a visual live programming environment combined with the advantages of a compiled language. Getting those two to work together smoothly is one hard nut to crack. In this release, we were able to improve the patching performance with larger projects by introducing a new compilation and hotswap strategy. For details, see [this discussion](https://discourse.vvvv.org/t/ui-performance-issues/18638/).
+Part of the magic of vvvv gamma is, that it has the advantages of a visual live programming environment combined with the advantages of a compiled language. Getting those two to work together smoothly is one hard nut to crack. In this release, we were able to improve the patching performance with larger projects by introducing a new compilation and hotswap strategy. For details, see [this discussion](https://forum.vvvv.org/t/ui-performance-issues/18638/).
 
 ### Hamburger menu
 The new hamburger menu in the top right corner of the editor gives you quick access to [Settings](https://thegraybook.vvvv.org/reference/hde/settings.html), [Themes](https://thegraybook.vvvv.org/reference/hde/settings.html), Licensing information and the About page.

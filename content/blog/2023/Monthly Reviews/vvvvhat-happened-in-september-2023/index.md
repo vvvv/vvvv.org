@@ -41,7 +41,7 @@ We received updates to the following:
 - [VL.IO.TUIO](https://www.nuget.org/packages/VL.IO.TUIO) (adds 2.5d and 3d profiles)
 
 Plus a new entry in the forum’s work-in-progress section:
-- [VL.Audio Spectrum](https://discourse.vvvv.org/t/vl-audio-spectrum/21897)
+- [VL.Audio Spectrum](https://forum.vvvv.org/t/vl-audio-spectrum/21897)
 
 ## Gallery
 This years Ars Electronica festival in Linz saw quite some projects realized with vvvv. Here is a [review of vvvvorks shown at Ars Electronica 2023](https://visualprogramming.net/blog/2023/a-revvvview-of-ars-electronica-2023/).
@@ -55,7 +55,7 @@ And here are some [FUSE](https://www.thefuselab.io/) eyecandies from [texone](ht
 {{< mastodon "mastodon.social/@texone/111107797967450931" >}}
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There are often some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

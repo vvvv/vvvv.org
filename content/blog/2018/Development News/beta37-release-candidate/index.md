@@ -16,7 +16,7 @@ hi there,
 
 beta37 is done - as far as we know. Now, please help us to find out! 
 
-Try the release candidate - link at the bottom - by opening the project you're currently working on and see if it opens timely, patching is responsive and everything works correctly. If not, please let us know in the [forum](https://discourse.vvvv.org/) using the *alpha* tag. 
+Try the release candidate - link at the bottom - by opening the project you're currently working on and see if it opens timely, patching is responsive and everything works correctly. If not, please let us know in the [forum](https://forum.vvvv.org/) using the *alpha* tag. 
 
 ## Release Highlights
 

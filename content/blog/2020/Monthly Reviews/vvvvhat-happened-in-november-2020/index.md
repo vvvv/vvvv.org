@@ -34,9 +34,9 @@ A little teaser:
 * [vl-boids-(2d-3d)](/blog/vl-boids-(2d-3d)) by {{< user "nissidis" >}}
 
 And some new works in progress:
-* [Stateless - the statemachine library](https://discourse.vvvv.org/t/stateless-the-statemachine-library/18940) by {{< user "hadasi" >}}
-* [VL.SunCalc](https://discourse.vvvv.org/t/vl-suncalc/18971) by {{< user "texone" >}}
-* [Elementa "timed" widgets](https://discourse.vvvv.org/t/elementa-timed-widgets/18960) by {{< user "bjoern" >}}
+* [Stateless - the statemachine library](https://forum.vvvv.org/t/stateless-the-statemachine-library/18940) by {{< user "hadasi" >}}
+* [VL.SunCalc](https://forum.vvvv.org/t/vl-suncalc/18971) by {{< user "texone" >}}
+* [Elementa "timed" widgets](https://forum.vvvv.org/t/elementa-timed-widgets/18960) by {{< user "bjoern" >}}
 
 ## Learning material
 
@@ -53,7 +53,7 @@ And some new works in progress:
 
 ## Jobs
 
-* Always keep an eye on [the vvvv job board](https://discourse.vvvv.org/c/jobs)
+* Always keep an eye on [the vvvv job board](https://forum.vvvv.org/c/jobs)
 * If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 
 ---

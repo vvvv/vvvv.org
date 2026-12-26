@@ -81,5 +81,5 @@ On our road to beta35 which will be the first vvvversion that includes VL as a f
 * download: [vvvv alpha downloads](https://legacy.vvvv.org/downloads/previews) 
 * demos: see \packs\vlpack_..\girlpower 
 * learn: [VL quick reference](https://betadocs.vvvv.org/devvvveloping/dynamic-vl-plugin-reference.html)
-* discuss: [alpha forum](https://discourse.vvvv.org)
+* discuss: [alpha forum](https://forum.vvvv.org)
 {{< /box >}}

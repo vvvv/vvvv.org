@@ -44,6 +44,6 @@ also crack.exe is now checking for .net4.5 on win>=vista to make sure plugins po
 ---
 
 for even more fixes also check the [Change Log](https://betadocs.vvvv.org/changelog/index.html).
-and so before we make those all into a beta we'd like to ask everyone to take the latest [alpha](https://legacy.vvvv.org/downloads/previews) for a spin and report related issues in the [alpha forum](https://discourse.vvvv.org/). the simplest test would be to just open your current project and see if everything behaves as expected. this is your last chance to complain for before beta32.
+and so before we make those all into a beta we'd like to ask everyone to take the latest [alpha](https://legacy.vvvv.org/downloads/previews) for a spin and report related issues in the [alpha forum](https://forum.vvvv.org/). the simplest test would be to just open your current project and see if everything behaves as expected. this is your last chance to complain for before beta32.
 
 have a good patch. 

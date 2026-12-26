@@ -36,10 +36,10 @@ A few updates:
 * [VVVV.SceneGraph](https://github.com/woeishi/VVVV.SceneGraph)
 
 And there's been some action in the work-in-progress section on the forum:
-* [VL.ColorThief](https://discourse.vvvv.org/t/vl-colorthief/18028)
-* [VL.ColorBlender](https://discourse.vvvv.org/t/vl-colorblender/18040)
-* [Spine](https://discourse.vvvv.org/t/spine/18074)
-* [VL.Material](https://discourse.vvvv.org/t/vl-material/18087)
+* [VL.ColorThief](https://forum.vvvv.org/t/vl-colorthief/18028)
+* [VL.ColorBlender](https://forum.vvvv.org/t/vl-colorblender/18040)
+* [Spine](https://forum.vvvv.org/t/spine/18074)
+* [VL.Material](https://forum.vvvv.org/t/vl-material/18087)
 
 ## Gallery
 
@@ -55,7 +55,7 @@ And some more fresh from the vimeo group:
 
 ## Jobs
 
-* [A new livvvve in Switzerland?](https://discourse.vvvv.org/t/a-new-livvvve-in-switzerland/18112) by [-naut GmbH](https://legacy.vvvv.org/businesses/naut-gmbh)
+* [A new livvvve in Switzerland?](https://forum.vvvv.org/t/a-new-livvvve-in-switzerland/18112) by [-naut GmbH](https://legacy.vvvv.org/businesses/naut-gmbh)
 * [Some more on dasauge.de](https://dasauge.de/sta/Vvvv/)
 
 ---

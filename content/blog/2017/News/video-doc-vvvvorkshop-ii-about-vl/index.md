@@ -22,7 +22,7 @@ Tonfilm and Elias talked about VL in general and its advantages and guided step 
 
 And we've opened this forum thread for any VVVVORKSHOP II - Video Documentation related questions:
 
-<https://discourse.vvvv.org/t/discussion-questions-vvvvorkshop-ii-about-vl/14814>
+<https://forum.vvvv.org/t/discussion-questions-vvvvorkshop-ii-about-vl/14814>
 
 Happy binge watching!
 

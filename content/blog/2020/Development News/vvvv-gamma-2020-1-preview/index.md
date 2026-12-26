@@ -73,7 +73,7 @@ Besides staying true to its nature of being a an easy to use and quick prototypi
 
 <!--~~~-->
 ### Node Library
-While for now the number of libraries we ship is limited, the fact that you can essentially use any .NET libary directly mitigates this problem at least a bit. Besides there is already quite some user contributions available in the [wip forum](https://discourse.vvvv.org/c/wip) and here is what we ship:
+While for now the number of libraries we ship is limited, the fact that you can essentially use any .NET libary directly mitigates this problem at least a bit. Besides there is already quite some user contributions available in the [wip forum](https://forum.vvvv.org/c/wip) and here is what we ship:
 - A thorough core library for all your basic needs
 - State of the art 2d drawing with VL.Skia
 - Effortless computervision via [VL.OpenCV](/blog/2019/vl.opencv-release-candidate)
@@ -102,7 +102,7 @@ Upcoming
 
 **0032** 24 03 20
 * Fixed null pointer when opening patches making use of pin exposure
-* Fixed a few regressions introduced with one commit in previous version which caused issues like https://discourse.vvvv.org/t/2020-1-elementa-bang-broken/18354/3
+* Fixed a few regressions introduced with one commit in previous version which caused issues like https://forum.vvvv.org/t/2020-1-elementa-bang-broken/18354/3
 * Fixed Args node outputs
 * Added base64, url and html encoding nodes
 * Added more HowTos

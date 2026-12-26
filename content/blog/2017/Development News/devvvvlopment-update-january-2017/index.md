@@ -13,7 +13,7 @@ previously on devvvvlopment: [vl-networking-and-async](/blog/2017/vl-networking-
 
 ---
 
-With beta35 (including VL) [out in the wild](/blog/2016/vvvv50beta35) and people apparently starting to use it (see [forum threads](https://discourse.vvvv.org/tags/vl) about it) we're quite happy with the feedback so far. We know of people already including VL in their daily patching and getting the hang of it. Others are still more cautious and are waiting for better documentation or are hoping for node17 to open their eyes. All fair enough, no pressure.. in any case the question is of course:
+With beta35 (including VL) [out in the wild](/blog/2016/vvvv50beta35) and people apparently starting to use it (see [forum threads](https://forum.vvvv.org/tags/vl) about it) we're quite happy with the feedback so far. We know of people already including VL in their daily patching and getting the hang of it. Others are still more cautious and are waiting for better documentation or are hoping for node17 to open their eyes. All fair enough, no pressure.. in any case the question is of course:
 
 ## What next?
 One of the many aspects that vl will be different when compared to vvvv is its node-library. In vvvv we have a closed-source base-library (written in delphi and closely bound to the vvvv core) plus a wide range of open-source nodes including community contributions (written in c# via a plugin-interface). For vl we'll still distinguish between a base-library and the rest, but all libraries will work the same way, ie not be bound to the core. And not even need a plugininterface. And be open-source.

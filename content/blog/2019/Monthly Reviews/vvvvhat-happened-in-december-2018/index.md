@@ -39,8 +39,8 @@ and two updates:
 
 <!--{SPLIT()}-->
 two works in progress:
-* [VL.Automata](https://discourse.vvvv.org/t/vl-automata/17045) by {{< user "azeno" >}}
-* [VL.WorkflowFoundation](https://discourse.vvvv.org/t/vl-workflowfoundation/17055) by {{< user "tonfilm" >}}
+* [VL.Automata](https://forum.vvvv.org/t/vl-automata/17045) by {{< user "azeno" >}}
+* [VL.WorkflowFoundation](https://forum.vvvv.org/t/vl-workflowfoundation/17055) by {{< user "tonfilm" >}}
 <!--~~~-->
 and a little tease:
 [rewire-test](/blog/rewire-test)
@@ -63,8 +63,8 @@ and some more fine stuff:
 ##  jobs
 
 these have been announced for a while now. if you're interested, be quick!
-* [MESO, Frankfurt](https://discourse.vvvv.org/t/senior-vvvv-patcher-developers-wanted-meso-frankfurt/17006)
-* [m box, Berlin](https://discourse.vvvv.org/t/creative-coder-wanted-berlin/17016)
+* [MESO, Frankfurt](https://forum.vvvv.org/t/senior-vvvv-patcher-developers-wanted-meso-frankfurt/17006)
+* [m box, Berlin](https://forum.vvvv.org/t/creative-coder-wanted-berlin/17016)
 
 ---
 

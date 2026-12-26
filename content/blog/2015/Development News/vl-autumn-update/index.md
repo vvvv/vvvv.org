@@ -31,9 +31,9 @@ Hmmja..probably too techy still..
 ### Library
 
 First here is a little update on whats new in the library. {{< user "dominikKoller" >}} implemented the following devices:
-* [Spacemouse](https://discourse.vvvv.org/t/spacemouse-vl-plugin/13207)
-* [TheEyeTribe EyeTracker](https://discourse.vvvv.org/t/theeyetribe-eyetracking-vl-plugin/13201)
-* [Leap](https://discourse.vvvv.org/t/leap-vl-plugin/13344)
+* [Spacemouse](https://forum.vvvv.org/t/spacemouse-vl-plugin/13207)
+* [TheEyeTribe EyeTracker](https://forum.vvvv.org/t/theeyetribe-eyetracking-vl-plugin/13201)
+* [Leap](https://forum.vvvv.org/t/leap-vl-plugin/13344)
 Note that the downloads in those threads are now obsolete since they are now included with alpha downloads. 
 
 Then we cleaned up the BezierSegment and BezierPatch stuff a bit that {{< user "woei" >}} had started and moved it from girlpower to library. And we added some random stuff:
@@ -87,7 +87,7 @@ Meanwhile please get yourself excited a bit more. I don't know how you do it nor
 * download: [vvvv alpha downloads](https://legacy.vvvv.org/downloads/previews) 
 * demos: see \packs\vlpack_..\girlpower 
 * learn: [VL quick reference](https://betadocs.vvvv.org/devvvveloping/dynamic-vl-plugin-reference.html)
-* discuss: [alpha forum](https://discourse.vvvv.org)
+* discuss: [alpha forum](https://forum.vvvv.org)
 {{< /box >}}
 
 (Don't be alarmed by the fact that the alpha-downloads are huge at the moment. That'll be improved at some point..)

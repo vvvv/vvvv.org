@@ -34,9 +34,9 @@ and updates by our trusted gang:
 
 ## Jobsjobsjobs
 
-* looking for a possibly permanent position? consider [this offer by vw](https://discourse.vvvv.org/t/job-creative-technologists-and-coders-at-vw-future-center-europe/16208) in podsdam, near berlin
+* looking for a possibly permanent position? consider [this offer by vw](https://forum.vvvv.org/t/job-creative-technologists-and-coders-at-vw-future-center-europe/16208) in podsdam, near berlin
 * looking for a payed internship? try [this offer by meso](https://meso.design/en/articles/explorer-program-join-us-for-a-six-month-internship) in frankfurt
-* or just wanna take a vacation on a beautiful island teaching some vvvv/vl? have a look at [this offer by io](https://discourse.vvvv.org/t/come-to-tenerife-and-give-a-vvvv-vl-workshop/16161).
+* or just wanna take a vacation on a beautiful island teaching some vvvv/vl? have a look at [this offer by io](https://forum.vvvv.org/t/come-to-tenerife-and-give-a-vvvv-vl-workshop/16161).
 
 all not good enough? check out these job boards:
 * https://www.interactivejobs.io

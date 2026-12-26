@@ -8,6 +8,6 @@ created: "1543956941"
 regarding "more transparency" i need to make sure everyone is aware of these, because i often hear of people not being aware of some:
 * we do this monthly wrapup exactly to better inform everyone about what is being worked on. not only by us, but also by contributors
 * we have the [devvvv blog](/blog/23) where we share latests developments as they happen
-* we frequently prerelease to the [wip section](https://discourse.vvvv.org/c/wip) 
+* we frequently prerelease to the [wip section](https://forum.vvvv.org/c/wip) 
 * we have [instant alpha builds](downloads/alphas) where everyone can play with our latest bugs
 * we're available in a <https://riot.im/app/#/room/#vvvv:matrix.org> basically 24/7 for everyone

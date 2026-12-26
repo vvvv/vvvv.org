@@ -13,7 +13,7 @@ thumb: vvvv80-thumb.png
 Here is to introduce **vvvv gamma 8.0**, ready for visual live-coding at scale powered by "Boygrouping", much simplified dependency management, Rive integration and some more...
 
 {{< box >}}
-__[Download vvvv gamma 8.1](http://vvvv.org/#Download)__  
+__[Download vvvv gamma 8.1](https://vvvv.org/#Download)__  
 
 - [Full Change Log](https://thegraybook.vvvv.org/changelog/8.x.html)
 - [Get started](https://thegraybook.vvvv.org/reference/getting-started/overview.html)  

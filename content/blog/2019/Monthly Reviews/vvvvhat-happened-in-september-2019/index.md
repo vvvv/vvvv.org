@@ -32,7 +32,7 @@ We have a new one by {{< user "u7angel" >}}
 And an update by {{< user "ravazquez" >}}
 {{< contribution "vl.io.net.email" "VL.IO.Net.Email" >}}
 
-But as usual nowadays, more is going on in the [work-in-progress area](https://discourse.vvvv.org/c/wip). Check latest developments on Kinect2 now coming with face and handtracking and the new VL.InfluxDB.
+But as usual nowadays, more is going on in the [work-in-progress area](https://forum.vvvv.org/c/wip). Check latest developments on Kinect2 now coming with face and handtracking and the new VL.InfluxDB.
 
 ## Gallery
 
@@ -44,7 +44,7 @@ And [Lenaura](/blog/lenaura) by {{< user "nissidis" >}}
 ## Jobs
 
 Aas always if you're looking for a vvvv job or even have one to announce, remember these:
-* Worldwide jobs via [our forum](https://discourse.vvvv.org/c/jobs)
+* Worldwide jobs via [our forum](https://forum.vvvv.org/c/jobs)
 * Worldwide jobs via [Interactivejobs.io](https://interactivejobs.io/?category=all&search=vvvv)
 * Jobs in Germany via [Das Auge](https://dasauge.de/sta/Vvvv/)
 

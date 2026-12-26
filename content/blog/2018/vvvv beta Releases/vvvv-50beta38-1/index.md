@@ -29,7 +29,7 @@ And if you haven't already, now is a good time to testdrive our two "prerelease"
     - [VL.OpenCV](https://github.com/vvvv/VL.OpenCV) for all your computervision tasks
     - [VL.Skia](/blog/2018/vl-skia-update) for all your 2d rendering needs
 
-And for the very brave there is a lot of good stuff ready for testing in the [work-in-progress section in the forum](https://discourse.vvvv.org/c/wip).
+And for the very brave there is a lot of good stuff ready for testing in the [work-in-progress section in the forum](https://forum.vvvv.org/c/wip).
 
 That's about it,
 for now,

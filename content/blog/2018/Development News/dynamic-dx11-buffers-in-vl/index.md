@@ -14,7 +14,7 @@ thumb: "9HqhDcmkoU.gif"
 
 ## Dynamic Buffers
 
-Current vvvv alpha and upcoming vvvv beta36 has a new set of nodes that allows you to quickly upload data from VL to the graphics card. We had a WIP forum discussion about it here: [VL - Custom Dynamic Buffer](https://discourse.vvvv.org/t/vl-custom-dynamic-buffer/15703)
+Current vvvv alpha and upcoming vvvv beta36 has a new set of nodes that allows you to quickly upload data from VL to the graphics card. We had a WIP forum discussion about it here: [VL - Custom Dynamic Buffer](https://forum.vvvv.org/t/vl-custom-dynamic-buffer/15703)
 
 On the VL side the nodes are called *ToBufferDescription* and we have them for the basic data types that usually hold big chunks of data: Spread, Array, IntPtr and Stream. The vvvv side is rather easy and only has one node called {{< node "UploadBuffer (DX11.Buffer)" >}}.
 

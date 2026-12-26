@@ -36,11 +36,11 @@ Here are this months updates:
 * {{< contribution "paralib" >}} by {{< user "lasal" >}}
 <!--~~~-->
 and a couple of new works in progress:
-* [log4net](https://discourse.vvvv.org/t/log4net-log-app-crashes/16823) by {{< user "sebl" >}}
-* [2 NDI implementations](https://discourse.vvvv.org/t/vl-ndi/16733) by {{< user "mino" >}} and {{< user "motzi" >}}
+* [log4net](https://forum.vvvv.org/t/log4net-log-app-crashes/16823) by {{< user "sebl" >}}
+* [2 NDI implementations](https://forum.vvvv.org/t/vl-ndi/16733) by {{< user "mino" >}} and {{< user "motzi" >}}
 * [VL.HardwareMonitor](https://github.com/vvvv/VL.HardwareMonitor) by {{< user "joreg" >}}
-* [VL.PsTools](https://discourse.vvvv.org/t/vl-pstools/16879/2) by {{< user "joreg" >}}
-* [Simple OSC nodes for VL](https://discourse.vvvv.org/t/simple-osc-nodes/16796) by {{< user "joreg" >}}
+* [VL.PsTools](https://forum.vvvv.org/t/vl-pstools/16879/2) by {{< user "joreg" >}}
+* [Simple OSC nodes for VL](https://forum.vvvv.org/t/simple-osc-nodes/16796) by {{< user "joreg" >}}
 <!--{SPLIT}-->
 
 And for those into vvvv.js, make sure not to miss: [glTF PBR Rendering in VVVV.JS and UI Patching](/blog/2018/gltf-pbr-rendering-in-vvvv.js-and-ui-patching) by {{< user "tekcor" >}}

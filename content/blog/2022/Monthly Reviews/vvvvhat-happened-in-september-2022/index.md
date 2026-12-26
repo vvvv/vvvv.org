@@ -15,7 +15,7 @@ There is a **12-part vvvv gamma beginner course** starting on October 24th. If y
 But now really, here's what we were up to:
 * First, we added a feature to latest previews, that was long in the making: [Show & Tell](https://visualprogramming.net/blog/2022/introducing-show-tell) let's you quickly share screenshots of what you are working on with the world
 * Then we've added improvements for [Geometry Primitives](https://github.com/vvvv/VL.Stride/pull/561) also to latest previews
-* Also the memory issue identified in [this forum post](https://discourse.vvvv.org/t/total-frame-drop-out-including-audio-dropout-glitching/20701) was tackled successfully 
+* Also the memory issue identified in [this forum post](https://forum.vvvv.org/t/total-frame-drop-out-including-audio-dropout-glitching/20701) was tackled successfully 
 * All along we're polishing the upcoming 2022.5 preview release and have identified the following 3 killerfeatures for you:
   - Support for ImGui, a library for quickly building complex UI's
   - Export of console apps to plaforms other than windows
@@ -42,7 +42,7 @@ And received updates to the following:
 * [VL.IO.AbletonLink](https://www.nuget.org/packages/VL.IO.AbletonLink)
 
 Plus a new entry in the forum's work-in-progress section:
-- [VL.OBSStudio](https://discourse.vvvv.org/t/vl-obsstudio/20796)
+- [VL.OBSStudio](https://forum.vvvv.org/t/vl-obsstudio/20796)
 
 ## Gallery
 {{< youtube X2kFsho3ajA >}}
@@ -50,7 +50,7 @@ Colapso - by mpalenque
 
 ## Jobs
 
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There are often some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

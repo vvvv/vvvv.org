@@ -43,7 +43,7 @@ Intended to benefit the community and wider ecosystem :
 
 We are presenting this project in greater detail on 14th Dec 2020 at 21:00 CET to studios and individuals who are interested in the graphical future of vvvv gamma. 
 
-Project Info: [vvvv.org/fuse-project](https://discourse.vvvv.org/t/fuse-project/19000)
+Project Info: [vvvv.org/fuse-project](https://forum.vvvv.org/t/fuse-project/19000)
 
 The event is kindly hosted by the NODE Institute.
 <https://thenodeinstitute.org/event/the-fuse-project/>

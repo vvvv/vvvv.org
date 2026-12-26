@@ -10,7 +10,7 @@ imported: "true"
 
 
 aaand here is what happened in march in vvvv-land:
-- we now have a dedicated [jobs category](https://discourse.vvvv.org/c/jobs) in the forum
+- we now have a dedicated [jobs category](https://forum.vvvv.org/c/jobs) in the forum
 - we announced the first batch of [workshops for node17](/blog/2017/node17-workshops-announced)
 - the [editing framework got an update](/blog/2017/editing-framework-update)
 - you can now create [test patches](/blog/2017/test-patches-for-vvvv) for vvvv
@@ -29,8 +29,8 @@ and sneakpeak: we're on the finishing touches for XML and MIDI-IO nodes for VL w
 - {{< user "tobyk" >}} shared his {{< contribution "textbox-(dx11)" "Textbox (DX11" >}})
 - {{< user "mburk" >}} can't stop improving his {{< contribution "superphong" "Superphong" >}}
 
-And if you have a minute help {{< user "lev" >}} by giving the [public beta of HAP](https://discourse.vvvv.org/t/decent-hap-video-playback-solution-for-vvvv-gpu-video-decoding/14663/25) a shot so you don't have to complain about it later!
-Or be the first to answer the [Persion New Year Coding Challenge](https://discourse.vvvv.org/t/the-7-s-persian-new-year-coding-challange/14877) of {{< user "remony" >}}.
+And if you have a minute help {{< user "lev" >}} by giving the [public beta of HAP](https://forum.vvvv.org/t/decent-hap-video-playback-solution-for-vvvv-gpu-video-decoding/14663/25) a shot so you don't have to complain about it later!
+Or be the first to answer the [Persion New Year Coding Challenge](https://forum.vvvv.org/t/the-7-s-persian-new-year-coding-challange/14877) of {{< user "remony" >}}.
 
 ## Gallery
 

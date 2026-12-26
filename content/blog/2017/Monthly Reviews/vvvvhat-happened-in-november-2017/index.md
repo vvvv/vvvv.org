@@ -20,7 +20,7 @@ but then that is not all. obviously. besides [adding C#6 support for dynamic plu
 
 ## job
 
-looking for a vvvv job in london? have a look at this fine [offer by YR](https://discourse.vvvv.org/t/full-time-vvvv-developer-fun-and-creative-apps/15865)!
+looking for a vvvv job in london? have a look at this fine [offer by YR](https://forum.vvvv.org/t/full-time-vvvv-developer-fun-and-creative-apps/15865)!
 
 ## vvvv Academy
 
@@ -37,7 +37,7 @@ No big drop this time, but still some updates:
 * {{< contribution "Time" >}} update by {{< user "tmp" >}}
 * [Skeleton v2 for Assimp](/blog/skeleton-v2-for-assimp-too) update by {{< user "microdee" >}}
 
-And i posted a work-in-progress or more a proof-of-concept for an [InputMapper](https://discourse.vvvv.org/t/inputmapper/15876/1) in VL.
+And i posted a work-in-progress or more a proof-of-concept for an [InputMapper](https://forum.vvvv.org/t/inputmapper/15876/1) in VL.
 
 ## Gallery
 

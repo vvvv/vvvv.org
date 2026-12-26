@@ -10,7 +10,7 @@ Those of you...
 
 ... who are old enough, will remember when vvvv was still served from `vvvv.org`. When we introduced vvvv gamma, instead of adding that entirely new product to the same website, we launched it from `visualprogramming.net`. Now running two sites in parallel in order to keep everyone confused. 
 
-For technical reasons, login to our [Store](https://store.vvvv.org/) and [Forum](https://discourse.vvvv.org/) though, were still handled via the old `vvvv.org` website. But now, just moments later, we have a new dedicated login provider and it looks like this:
+For technical reasons, login to our [Store](https://store.vvvv.org/) and [Forum](https://forum.vvvv.org/) though, were still handled via the old `vvvv.org` website. But now, just moments later, we have a new dedicated login provider and it looks like this:
 
 ![](2024-12-12-19-20-47.png)
 
@@ -19,7 +19,7 @@ From **December 13, noon CET**, we're starting the following 2-phased transition
 ## Phase 1
 - Signups on `vvvv.org` will be deactivated (login still possible)
 - Store and Forum will be read-only for a while
-- When signing up or logging in to the [Store](http://store.vvvv.org) or [Forum](http://discourse.vvvv.org), you'll be directed to our new login provider
+- When signing up or logging in to the [Store](http://store.vvvv.org) or [Forum](https://forum.vvvv.org), you'll be directed to our new login provider
 
 > In order to log in via the new login provider for the first time with your existing vvvv.org credentials, **you'll have to go through the "Renew Password" routine once!** This is because the new login provider only knows your username/email but not your password. 
 

@@ -54,7 +54,7 @@ And updates to the following:
 - [VL.MiDi.Music.Utils](https://www.nuget.org/packages/VL.MiDi.Music.Utils)
 
 Plus two entries in the forum’s work-in-progress section:
-- [VL.SCSynth | vvvv <-> SuperCollider](https://discourse.vvvv.org/t/vl-scsynth-vvvv-supercollider/22740)
+- [VL.SCSynth | vvvv <-> SuperCollider](https://forum.vvvv.org/t/vl-scsynth-vvvv-supercollider/22740)
 - [VL.TUIO](https://github.com/InteractiveScapeGmbH/VL.TUIO)
 
 ## Gallery
@@ -68,7 +68,7 @@ Plus two entries in the forum’s work-in-progress section:
 - [ZOE](https://calls.ars.electronica.art/2024/prix/winners/10813/) by [Noor Stenfert Kroese](https://www.stenfertkroese.com/noor/) and [Amir Bastan](https://amirbastan.com/) has recieved the Honorary Mention of Prix Ars Electronica in the Interactive+ category.
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There maybe some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

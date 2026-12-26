@@ -51,7 +51,7 @@ Location: Madrid, Spain
 {{< user "AKa-visuals" >}}
 
 Álvaro Martín Treviño aka {{< user "AKa-visuals" >}}is a visual artist with extensive training in audiovisual production and postproduction and knowledge of realtime applications. A wide professional career endorses him both in audiovisual postproduction for television and in real-time events, carrying out advertising campaigns and live events. See (https://vimeo.com/90342955)
-He will talk about his work on [VL.FastNoise](https://discourse.vvvv.org/t/vl-fastnoise/18420) and VL.SharpNoise
+He will talk about his work on [VL.FastNoise](https://forum.vvvv.org/t/vl-fastnoise/18420) and VL.SharpNoise
 
 ![](3840b889f23042a_r.png) 
 

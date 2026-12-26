@@ -79,7 +79,7 @@ A feature-explosion like this should clearly be reflected in the pricing, right?
 
 Now let's give us a break and you the time to dive into all those new gems. Video tutorials are quasi in the making..documentation will grow as you ask for it. We're looking forward to your feedback and will further outline our next steps at the beginning of 2017.
 
-So please, use VL now! For research, prototyping and production. It works, it is fast, it is tremendous. EVERYONE SAYS SO!!!1!! And in the unlikely event of still encountering problems with it we're looking forward to help you out in the [forum](https://discourse.vvvv.org/)!
+So please, use VL now! For research, prototyping and production. It works, it is fast, it is tremendous. EVERYONE SAYS SO!!!1!! And in the unlikely event of still encountering problems with it we're looking forward to help you out in the [forum](https://forum.vvvv.org/)!
 
 ## Getting started with VL
 

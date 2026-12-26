@@ -35,13 +35,13 @@ All workshops are taking place on Thursdays 18:00 to 21:00 CET
 - 25.01 2024
 **[Create Sequencers and Precise Clock Based Tools](https://thenodeinstitute.org/courses/ws23-vvvv-08-create-sequencers-and-precise-clock-based-tools-in-vvvv-gamma/)** by [Arístides García](https://www.aristidesgarcia.de/)
 - 01.02 2024
-**[Data Sensing and Logging with Arduino](https://thenodeinstitute.org/courses/ws23-vvvv-09-data-sensing-and-logging-with-arduino-and-vvvv/)** by [Vincent Nowak](https://discourse.vvvv.org/u/vincent.now/summary)
+**[Data Sensing and Logging with Arduino](https://thenodeinstitute.org/courses/ws23-vvvv-09-data-sensing-and-logging-with-arduino-and-vvvv/)** by [Vincent Nowak](https://forum.vvvv.org/u/vincent.now/summary)
 - 08.02 2024
 **[ Exploring VL.Stride for 3d graphics rendering](https://thenodeinstitute.org/courses/ws23-vvvv-10-exploring-vl-stride-for-3d-graphics-rendering-in-vvvv/)** by [Randall Vásquez](https://nodeforum.org/people/randall-vazquez/)
 - 15.02 2024
 **[SuperCollider Integration for Sonic Explorations](https://thenodeinstitute.org/courses/ws23-vvvv-11-supercollider-integration-for-sonic-explorations-in-vvvv-gamma/)** by [Christoph Ignaz Kirmaier](https://vimeo.com/threeeeight/)
 - 22.02 2024
-**[Unlocking Shader Artistry: A Journey through ‘The Book of Shaders’ with FUSE](https://thenodeinstitute.org/courses/ws23-vvvv-12-book-of-shaders/)** by [Vincent Nowak](https://discourse.vvvv.org/u/vincent.now/summary)
+**[Unlocking Shader Artistry: A Journey through ‘The Book of Shaders’ with FUSE](https://thenodeinstitute.org/courses/ws23-vvvv-12-book-of-shaders/)** by [Vincent Nowak](https://forum.vvvv.org/u/vincent.now/summary)
  
 {{< box >}}
  ![](TNI.png)  Check out [full details and registration](https://thenodeinstitute.org/ws23-vvvv-intermediates/) at the NODE Institute.

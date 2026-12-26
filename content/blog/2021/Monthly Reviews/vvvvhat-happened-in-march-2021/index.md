@@ -31,7 +31,7 @@ The [last meetup](https://www.youtube.com/watch?v=RcQNe8iuFUU) was a blast again
 Some new:
 * {{< contribution "point-sprites-vlstride" "Point Sprites VL.Stride" >}} by {{< user "catweasel" >}}
 * {{< contribution "dds-cubemap-stride-assets" "DDS cubemap Stride Assets" >}} by {{< user "AKa-visuals" >}}
-* [VL.GnerativeGestaltung](https://discourse.vvvv.org/t/vl-generativegestaltung/19350) by {{< user "phlegma" >}}
+* [VL.GnerativeGestaltung](https://forum.vvvv.org/t/vl-generativegestaltung/19350) by {{< user "phlegma" >}}
 
 And update your nugets for the following:
 * [VL.OpenCV](https://www.nuget.org/packages/VL.OpenCV)
@@ -39,7 +39,7 @@ And update your nugets for the following:
 * [VL.Elementa](https://www.nuget.org/packages/VL.Elementa)
 * [VL.Syslog](https://www.nuget.org/packages/VL.Syslog)
 
-And as always have a look at [the forums Work-In-Progress section](https://discourse.vvvv.org/c/wip/27) for some more recent goodies...
+And as always have a look at [the forums Work-In-Progress section](https://forum.vvvv.org/c/wip/27) for some more recent goodies...
 
 ## Gallery
 
@@ -48,7 +48,7 @@ And as always have a look at [the forums Work-In-Progress section](https://disco
 
 ## Jobs
 
-* Always keep an eye on [the vvvv job board](https://discourse.vvvv.org/c/jobs)
+* Always keep an eye on [the vvvv job board](https://forum.vvvv.org/c/jobs)
 * There are often some more on [dasauge.de](https://dasauge.de/sta/Vvvv/)
 * If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

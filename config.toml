@@ -99,13 +99,13 @@ blog = '/blog/:sections[1]/:slug'
 			[[params.menu.main]]
 				name = 'Download vvvv'
 				text = 'Download'
-				url = '/download'
+				url = '/download/'
 				style = 'download'
 				icon = 'download'
 			[[params.menu.main]]
 				name = 'Packs for vvvv'
 				titleHiddenOnDesktop = 'true'
-				url = '/packs'
+				url = '/packs/'
 				style = 'packs'
 				icon = 'pack'
 
@@ -186,7 +186,7 @@ blog = '/blog/:sections[1]/:slug'
 		Headline = "Packs"
 		Copy = "By default vvvv ships with small range of core libraries. Browse all available optional packs."
 		Text = "Explore Packs"
-		Link = "/packs"
+		Link = "/packs/"
 
 		[params.Showcase]
 		headline = "Showcase"

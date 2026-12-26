@@ -39,7 +39,7 @@ Update your nugets for the following:
 * [VL.IO.M2MQTT](https://www.nuget.org/packages/VL.IO.M2MQTT)
 * [VL.HapPlayer](https://www.nuget.org/packages/VL.HapPlayer)
 
-And as always have a look at [the forums Work-In-Progress section](https://discourse.vvvv.org/c/wip/27) for some more recent goodies...
+And as always have a look at [the forums Work-In-Progress section](https://forum.vvvv.org/c/wip/27) for some more recent goodies...
 
 ## Gallery
 
@@ -48,7 +48,7 @@ And as always have a look at [the forums Work-In-Progress section](https://disco
 
 ## Jobs
 
-* Always keep an eye on [the vvvv job board](https://discourse.vvvv.org/c/jobs)
+* Always keep an eye on [the vvvv job board](https://forum.vvvv.org/c/jobs)
 * There are often some more on [dasauge.de](https://dasauge.de/sta/Vvvv/)
 * If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

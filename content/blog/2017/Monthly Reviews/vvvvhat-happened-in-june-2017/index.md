@@ -64,7 +64,7 @@ And as announced during keynode there is some more stuff available now by [NSYNK
 ## Jobs
 
 Looking for a vvvv internship in london? Here you go:
-- [Cinimod Studio is looking for an intern](https://discourse.vvvv.org/t/cinimod-studio-is-looking-for-an-intern-london/15353)
+- [Cinimod Studio is looking for an intern](https://forum.vvvv.org/t/cinimod-studio-is-looking-for-an-intern-london/15353)
 
 ## Gallery
 

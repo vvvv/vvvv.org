@@ -48,7 +48,7 @@ And updates to these:
 - [VL.BlueIOT](https://www.nuget.org/packages/VL.BlueIOT)
 
 Plus an update in the forum’s work-in-progress section:
-- [VL.Benchmarks: A Performance Benchmarking Tool](https://discourse.vvvv.org/t/vl-benchmarks-a-performance-benchmarking-tool-for-vvvv-gamma/22842)
+- [VL.Benchmarks: A Performance Benchmarking Tool](https://forum.vvvv.org/t/vl-benchmarks-a-performance-benchmarking-tool-for-vvvv-gamma/22842)
 
 ## Gallery
 
@@ -56,7 +56,7 @@ Plus an update in the forum’s work-in-progress section:
 [VW Iconic](https://wirmachenbunt.de/work/iconic) immersive space by [wirmachenbunt](https://wirmachenbunt.de)
   
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There maybe some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

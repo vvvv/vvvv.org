@@ -14,7 +14,7 @@ up till now vvvv installed a so called system wide global hook on startup which 
 for reasons beyond the scope of this blog post, this caused random freezes of vvvv or even crashes of other processes. another issue was that it only worked with one vvvv instance at a time.
 with the new nodes we got rid of those global hooks. in case of the window versions of the nodes we use a much safer technique called [subclassing](http://msdn.microsoft.com/en-us/library/bb773183.aspx) and in case of the global versions the keyboard and mouse states are retrieved at node evaluation.
 
-hopefully this change shouldn't affect the user at all, if it does, please report in our [alpha forum](https://discourse.vvvv.org/).
+hopefully this change shouldn't affect the user at all, if it does, please report in our [alpha forum](https://forum.vvvv.org/).
 
 what's probably also worth mentioning is that the mouse nodes now output the state of XButton1 and XButton2.
 

@@ -19,9 +19,9 @@ And there'll be even [more in February](https://thenodeinstitute.org/winter-seas
 
 But before we divvvve deeper into 2024, here is a final review for last year:
 
-- Minor breaking change: We now have [support for GPU< RGBA>](https://discourse.vvvv.org/t/add-feature-to-annotate-computefloat4-as-color/21591/5) which means when using latest 5.3 previews you'll also need to update to latest VL.Addons and VL.Fuse
+- Minor breaking change: We now have [support for GPU< RGBA>](https://forum.vvvv.org/t/add-feature-to-annotate-computefloat4-as-color/21591/5) which means when using latest 5.3 previews you'll also need to update to latest VL.Addons and VL.Fuse
 - We've massively improved debugging in vvvv. Read all about it in [Debug Views](https://visualprogramming.net/blog/2023/introducing-debug-views/) 
-- We've released an initial version of [VL.MediaPipe](https://www.nuget.org/packages/VL.MediaPipe), read more about it in [this forum entry](https://discourse.vvvv.org/t/vl-mediapipe/22194)
+- We've released an initial version of [VL.MediaPipe](https://www.nuget.org/packages/VL.MediaPipe), read more about it in [this forum entry](https://forum.vvvv.org/t/vl-mediapipe/22194)
 
 Oh and two suggestions:
 - If you need some patching practice: [Genuary](https://genuary.art/) is currently running and encourages you to build and share little beautiful things following their [prompts](https://genuary.art/prompts)
@@ -48,7 +48,7 @@ And updates to the following:
 - [VL.Devices.Kinect2](https://www.nuget.org/packages/VL.Devices.Kinect2)
 
 Plus an update in the forum’s work-in-progress section:
-- [VL.RichtextKit](https://discourse.vvvv.org/t/vl-richtextkit/19883/13) has seen some updates
+- [VL.RichtextKit](https://forum.vvvv.org/t/vl-richtextkit/19883/13) has seen some updates
 
 ## Gallery
 
@@ -57,7 +57,7 @@ This month we celebrate this beauty shot, posted on our shared [madewithvvvv acc
 {{< pixelfed "pixelfed.social/p/madewithvvvv/643182252202243653" >}}
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There are often some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

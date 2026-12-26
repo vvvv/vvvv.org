@@ -19,7 +19,7 @@ you may want to make yourself comfortable before diving into this. summertime is
 our main focus is still getting beta36 out, which will include the new and trivl way to develop nodes for vl as already mentioned here [last time](/blog/2017/vvvvhat-happened-in-september-2017). just still not happy with all the details. we'll get there eventually.. but meanwhile also a few other things happened that are ready for you to test in latest alphas:
 - the VL.Experimental package now includes reworked UDP nodes that will soon leave experimental status and are already being used under the hood now in the ArtNet (Network Sender/Receiver) nodes in vvvv which makes them faster.  
 - also new in experimental: RS232 nodes for vl which will power the FirmataBord (Devices) in vvvv soon to also make it faster.
-- [Custom Dynamic Buffers](https://discourse.vvvv.org/t/vl-custom-dynamic-buffer/15703) allow you to fill textures for DX9 and DX11 and DX11.Buffers directly in vl for later use in vvvv. this should have quite some potential...
+- [Custom Dynamic Buffers](https://forum.vvvv.org/t/vl-custom-dynamic-buffer/15703) allow you to fill textures for DX9 and DX11 and DX11.Buffers directly in vl for later use in vvvv. this should have quite some potential...
 - work is under way to wrap the [DigiCamControl](https://github.com/dukus/digiCamControl) library for vl which allows you to control quite a [wide range of cameras](http://digicamcontrol.com/cameras)
 - we've resumed our work on wrapping [Skia](http://skia.org/) for vl which will provide us with its first rendering engine. 2d only but already looking promising..we hope to be able to show you something soon. 
 ![](pinEditor.gif)
@@ -33,7 +33,7 @@ our main focus is still getting beta36 out, which will include the new and trivl
 ## Contributions
 
 {{< user "woei" >}} once again went totally overboard with 3 new contributions:
-* {{< contribution "stablefluids" "StableFluids" >}} which also is a great resource for [using c++ code in plugins](https://discourse.vvvv.org/t/current-state-of-using-c-code-for-dynamic-plugins/15450/7)
+* {{< contribution "stablefluids" "StableFluids" >}} which also is a great resource for [using c++ code in plugins](https://forum.vvvv.org/t/current-state-of-using-c-code-for-dynamic-plugins/15450/7)
 * {{< contribution "findrelated-(vvvv)" "FindRelated (VVVV" >}})
 * {{< contribution "windowhandler-(vvvv)" "WindowHandler (VVVV" >}})
  
@@ -60,7 +60,7 @@ and a new twitter user to follow: [vvvvmotions](https://twitter.com/vvvvmotions)
 ## Teasers
 
 a couple of interesting teasers...
-* https://discourse.vvvv.org/t/interpole/15566
+* https://forum.vvvv.org/t/interpole/15566
 * [openvr-tracking-without-headset](/blog/openvr-tracking-without-headset)
 * https://twitter.com/vvvv_jp/status/919223251061981185
 

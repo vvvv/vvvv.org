@@ -33,4 +33,4 @@ nota bene:
 - saving a patch with unicorn-characters in alphaXE2 will not let you open the same patch in older vvvv releases. if you still need to do so there is a way... bug us in the alpha-forum for more information.
 - MySQL nodes had to be removed (for now)
 
-now please give us a quick feedback in the comments if that fukcs everything up for you or you'd say it basically works. if you find a specific bugger -> [alpha forum](https://discourse.vvvv.org/).
+now please give us a quick feedback in the comments if that fukcs everything up for you or you'd say it basically works. if you find a specific bugger -> [alpha forum](https://forum.vvvv.org/).

@@ -42,9 +42,9 @@ And updates to the following:
 - [VL.SharedMemory](https://www.nuget.org/packages/VL.SharedMemory)
 
 Plus new entries in the forum’s work-in-progress section:
-- [Typography patches in SKIA](https://discourse.vvvv.org/t/typography-patches-in-skia/22101)
-- [Create VL documents from the explorer’s context menu](https://discourse.vvvv.org/t/create-vl-documents-from-the-explorers-context-menu/22141)
-- [Making Peace with Blending and Color Spaces](https://discourse.vvvv.org/t/making-peace-with-blending-and-color-spaces/22089)
+- [Typography patches in SKIA](https://forum.vvvv.org/t/typography-patches-in-skia/22101)
+- [Create VL documents from the explorer’s context menu](https://forum.vvvv.org/t/create-vl-documents-from-the-explorers-context-menu/22141)
+- [Making Peace with Blending and Color Spaces](https://forum.vvvv.org/t/making-peace-with-blending-and-color-spaces/22089)
 
 ## Gallery
 
@@ -53,7 +53,7 @@ This month we celebrate this beauty shot, posted on our shared [madewithvvvv acc
 {{< pixelfed "pixelfed.social/p/madewithvvvv/628311469870676332" >}}
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There are often some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

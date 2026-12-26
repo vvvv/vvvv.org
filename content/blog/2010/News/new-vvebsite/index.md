@@ -26,7 +26,7 @@ so it was finally time to move on. and here you are. lets see what we've got. fi
  
 and now the specials:
 * the [Contributions](https://legacy.vvvv.org/contributions) section: a place to share modules/effects/demos..., tag, filter and comment them. multiple revisions per item allow to improve stuff instead of having several copies of similar items floating around in the forum. for details see [About the Contributions](https://legacy.vvvv.org/documentation/using-addons#contributions).
-* the [Forum](https://discourse.vvvv.org/) is now reduced to one filterable by various types of tags and replies can now be marked to solve a question cleaning up long threads. for details read [About the Forum](https://discourse.vvvv.org).
+* the [Forum](https://forum.vvvv.org/) is now reduced to one filterable by various types of tags and replies can now be marked to solve a question cleaning up long threads. for details read [About the Forum](https://forum.vvvv.org).
 * the [Documentation](https://betadocs.vvvv.org), while still a wiki is now structured hierarchically. users can place "requests for review" on individual pages that seem outdated. for details read [About the Documentation](https://betadocs.vvvv.org/).
 * the [Blog](https://www.visualprogramming.net/blog/2009/) now automatically posts content added to the vimeo channel vvvv, the flickr group vvvv and links tagged "vvvv" on delicious giving us a better overview of what happens with vvvv on the web. for details read [About the Blog](https://www.visualprogramming.net/blog/2009/).
 

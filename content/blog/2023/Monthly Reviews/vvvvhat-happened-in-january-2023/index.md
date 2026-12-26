@@ -8,7 +8,7 @@ author: joreg
 
 Dear patcher people!
 
-Hope your new year is going as happy as ours. We're currently in full swing polishing the upcoming vvvv gamma 2022.5 release. No ETA yet but we don't have any big issues around anymore, mostly cleanup. One feature in particular that still needed a re-think for the new "precompiled by default" behavior was "Browsable Packages", see [this comment in the forum](https://discourse.vvvv.org/t/cant-open-node/21063/11).
+Hope your new year is going as happy as ours. We're currently in full swing polishing the upcoming vvvv gamma 2022.5 release. No ETA yet but we don't have any big issues around anymore, mostly cleanup. One feature in particular that still needed a re-think for the new "precompiled by default" behavior was "Browsable Packages", see [this comment in the forum](https://forum.vvvv.org/t/cant-open-node/21063/11).
 
 So please go ahead, [read about what's new](http://localhost:1313/blog/2022/vvvv-gamma-2022.5-previews-available-now/) and report if you find any issues with it. 
 
@@ -21,7 +21,7 @@ And we had another juicy meetup just a few weeks ago. If you haven't had a chanc
 Many thanks to those of you who help complete vvvv with countless additions! For an overview of libraries available for vvvv [start here](https://thegraybook.vvvv.org/reference/libraries/overview.html).
 
 We got some new ones:
-- [VL.Addons](https://www.nuget.org/packages/VL.Addons) plus some [more info in the forum](https://discourse.vvvv.org/t/vl-addons/21195)
+- [VL.Addons](https://www.nuget.org/packages/VL.Addons) plus some [more info in the forum](https://forum.vvvv.org/t/vl-addons/21195)
 - [VL.GameAudioPlayer](https://www.nuget.org/packages/VL.GameAudioPlayer)
 
 We received updates to the following:
@@ -40,7 +40,7 @@ We received updates to the following:
 - [VL.IO.Mastonet](https://www.nuget.org/packages/VL.IO.Mastonet)
 
 Plus a new entry in the forum's work-in-progress section:
-- [Simple demo patches with Arduino or MicroPython](https://discourse.vvvv.org/t/serialport4-simple-demo-patches-with-arduino-or-micropython-microprocessor-code-on-a-frame/21186)
+- [Simple demo patches with Arduino or MicroPython](https://forum.vvvv.org/t/serialport4-simple-demo-patches-with-arduino-or-micropython-microprocessor-code-on-a-frame/21186)
 
 ## Gallery
 A quick reminder that we recently added a feature to share screenshots with the world, called [Show & Tell](https://visualprogramming.net/blog/2022/introducing-show-tell/). Big shout out to [texone](https://mastodon.social/@texone) who's regularly posting sneak peeks of the Fuse developments to the fediverse! Here two examples in case you missed them: 
@@ -53,7 +53,7 @@ Please keep them coming. And everyone else: Be the next to join and share your d
 
 ## Jobs
 
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There are often some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

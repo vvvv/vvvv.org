@@ -32,7 +32,7 @@ great updates:
 
 and a teaser: [artnet-polling](/blog/artnet-polling)
 
-but really too much to list here is happening in the forums **[work-in-progress](https://discourse.vvvv.org/c/wip)** section. be sure not to miss those!
+but really too much to list here is happening in the forums **[work-in-progress](https://forum.vvvv.org/c/wip)** section. be sure not to miss those!
 
 ## Gallery
 
@@ -49,7 +49,7 @@ and some more:
 ## Jobs
 
 and as always if you're looking for a vvvv job or even have one to announce, remember these:
-* https://discourse.vvvv.org/c/jobs
+* https://forum.vvvv.org/c/jobs
 * https://dasauge.de/sta/Vvvv/
 * https://interactivejobs.io/?category=all&search=vvvv
 

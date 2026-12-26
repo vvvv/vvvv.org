@@ -30,7 +30,7 @@ Here is your current best opportunity for getting started with vvvv:
 - Starting January 13: A 6 session [Intermediate level course](https://thenodeinstitute.org/courses/ws24-5-vvvv-beginners-part-ii/) run by The NODE Institute
 - It is [Advent of Code](https://adventofcode.com/) time and we're lucky to have 2 of you releasing their solutions:
   - TobyK is [streaming his solutions live on Twitch](https://www.twitch.tv/tobyklight)
-  - yar is [sharing his solutions over here](https://discourse.vvvv.org/t/advent-of-code-2024/23772/1)
+  - yar is [sharing his solutions over here](https://forum.vvvv.org/t/advent-of-code-2024/23772/1)
 - If you haven't yet, watch our latest tutorials: [Circle Pit](https://www.youtube.com/watch?v=Ma1IullIugY) and [World Cities](https://www.youtube.com/watch?v=ymzrK7tZLBI) and pray for the next one to be ready in time for the holidays
 
 ## Contributions
@@ -60,9 +60,9 @@ And updates to the following:
 
 Plus new entries in the forum’s work-in-progress section:
 
-- [Gamma to ComfyUI proof of concept](https://discourse.vvvv.org/t/gamma-to-comfyui-proof-of-concept/23741)
-- [VL.Devices.LaserCube](https://discourse.vvvv.org/t/vl-devices-lasercube/23757)
-- [VL.String.Homoglyph](https://discourse.vvvv.org/t/vl-string-homoglyph/23715)
+- [Gamma to ComfyUI proof of concept](https://forum.vvvv.org/t/gamma-to-comfyui-proof-of-concept/23741)
+- [VL.Devices.LaserCube](https://forum.vvvv.org/t/vl-devices-lasercube/23757)
+- [VL.String.Homoglyph](https://forum.vvvv.org/t/vl-string-homoglyph/23715)
 
 
 ## Gallery
@@ -73,7 +73,7 @@ by [Tim Rumpf](https://www.timrumpf.com/)
 
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There maybe some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/jobs/) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

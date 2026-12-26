@@ -65,7 +65,7 @@ Also available already, but still marked as experimental, ie they still need ano
 And to give you a heads-up, here are a few things you might expect already but are yet to come:
 * Loading models does not bring all their materials and animations in yet. To get a model's materials showing automatically, you need to load them as an AssetModel via an extra Stride project. Animations are for now only supported when loading Prefabs
 * Simple Text Rendering: for now best done via Skia or HTMLRenderers
-* Things you'd do with the most popular vvvv beta contributions InstanceNoodles, DX11.Particles and FieldTrip are currently worked on by the [FUSE](https://discourse.vvvv.org/t/fuse-project/19000) team
+* Things you'd do with the most popular vvvv beta contributions InstanceNoodles, DX11.Particles and FieldTrip are currently worked on by the [FUSE](https://forum.vvvv.org/t/fuse-project/19000) team
 There is more info on that in [this dedicated blog post](/blog/2021/vl-stride-3d-engine-update-4).
 ## Open Source
 

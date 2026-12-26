@@ -46,7 +46,7 @@ You can now share textures with other software using Spout or shared textures. S
 This workflow is for advanced users. It allows you to attach a patch as a [sync script](http://doc.stride3d.net/4.0/en/manual/scripts/types-of-script.html#synchronous-scripts) to an entity. That's a common workflow in ECS-based game engines and you can find many tutorials on youtube that use this design pattern.
 ![](08_PatchScript.png) 
 
-In some cases, this has an advantage over just placing an entity node in a patch and building logic around it. For example, you can retrieve your attached script-patch from the entity somewhere else and call operations on it. You can check out a use case in the forum thread [How can I modify a material without changing the original node?](https://discourse.vvvv.org/t/how-can-i-modify-a-material-without-changing-the-original-node/19121). There is a help patch as well.
+In some cases, this has an advantage over just placing an entity node in a patch and building logic around it. For example, you can retrieve your attached script-patch from the entity somewhere else and call operations on it. You can check out a use case in the forum thread [How can I modify a material without changing the original node?](https://forum.vvvv.org/t/how-can-i-modify-a-material-without-changing-the-original-node/19121). There is a help patch as well.
 ## Light Shafts
 Thanks to the efforts of {{< user "TremensS" >}} we got help patches that explain how to use [LightShafts](https://doc.stride3d.net/latest/en/manual/graphics/lights-and-shadows/light-shafts.html): 
 ![](09_LightShafts.png)
@@ -80,7 +80,7 @@ We'll also add these features:
 * Load Model Animations
 * Load Model Materials
 
-And we are also working together with the [FUSE team](https://discourse.vvvv.org/t/fuse-project/19000) on more advanced rendering node libraries built on top of VL.Stride.
+And we are also working together with the [FUSE team](https://forum.vvvv.org/t/fuse-project/19000) on more advanced rendering node libraries built on top of VL.Stride.
 ![](09_FUSE.png) 
 
 Looking forward to seeing what you will create with it! -> Latest download is always [here](https://visualprogramming.net/#Download).

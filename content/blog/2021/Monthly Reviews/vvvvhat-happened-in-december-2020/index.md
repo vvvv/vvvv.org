@@ -18,20 +18,20 @@ Meanwhile, the promised [rework of the OSC and TUIO nodes](/blog/2020/vl-new-osc
 
 I think it makes sense to start giving you an overview of a few bigger community efforts that have recently started. Please add your expertise where you see fit! Hoping we can gather some regular updates from them in the coming months:
 
-* The [FUSE project](https://discourse.vvvv.org/t/fuse-project/19000) is building GPU tools and libraries to use with VL.Stride. You can [support them here](https://store.vvvv.org/products/fuse)
-* The [Universal Skeleton Bible](https://discourse.vvvv.org/t/universal-skeleton-bible/19059) is meeting for the first time next week
+* The [FUSE project](https://forum.vvvv.org/t/fuse-project/19000) is building GPU tools and libraries to use with VL.Stride. You can [support them here](https://store.vvvv.org/products/fuse)
+* The [Universal Skeleton Bible](https://forum.vvvv.org/t/universal-skeleton-bible/19059) is meeting for the first time next week
 * A new [VL.ML chat room](https://app.element.io/#/room/#vl.ml:matrix.org?via=matrix.org) just opened to discuss all things vvvv and machine learning
 
 ## Contributions
 
 New:
-* [VL.Wekinator](https://discourse.vvvv.org/t/vl-wekinator/18991) by {{< user "sebescudie" >}}
-* [BTrack](https://discourse.vvvv.org/t/live-audio-beat-tracking-with-btrack/16941/6) by {{< user "motzi" >}}
+* [VL.Wekinator](https://forum.vvvv.org/t/vl-wekinator/18991) by {{< user "sebescudie" >}}
+* [BTrack](https://forum.vvvv.org/t/live-audio-beat-tracking-with-btrack/16941/6) by {{< user "motzi" >}}
 * [A massive PR of TextureFX for VL.Stride](https://github.com/vvvv/VL.Stride/pull/387) by {{< user "bjoern" >}}
 
 Updates:
 * [VL.OpenCV meets VL.Stride](/blog/2020/vl.opencv-meets-stride) by {{< user "ravazquez" >}}
-* [VL.IO.NDI](https://discourse.vvvv.org/t/vl-io-ndi/16733/49) by {{< user "bjoern" >}} and {{< user "motzi" >}}
+* [VL.IO.NDI](https://forum.vvvv.org/t/vl-io-ndi/16733/49) by {{< user "bjoern" >}} and {{< user "motzi" >}}
 
 ## Learning material
 
@@ -51,7 +51,7 @@ And more:
 
 ## Jobs
 
-* Always keep an eye on [the vvvv job board](https://discourse.vvvv.org/c/jobs)
+* Always keep an eye on [the vvvv job board](https://forum.vvvv.org/c/jobs)
 * There are often some more on [dasauge.de](https://dasauge.de/sta/Vvvv/)
 * If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

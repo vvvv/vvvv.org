@@ -32,8 +32,8 @@ We received updates to the following:
 - [VL.Rhino.3dm](https://www.nuget.org/packages/VL.Rhino.3dm)
 
 Plus two new entries in the forum's work-in-progress section:
-- [GBoy Theme](https://discourse.vvvv.org/t/gboy-theme/21124/)
-- [Error Finder Theme](https://discourse.vvvv.org/t/errorfinder-theme-for-gamma/21114/)
+- [GBoy Theme](https://forum.vvvv.org/t/gboy-theme/21124/)
+- [Error Finder Theme](https://forum.vvvv.org/t/errorfinder-theme-for-gamma/21114/)
 
 ## Gallery
 A quick reminder that we recently added a feature to quickly share screenshots with the world, called [Show & Tell](https://visualprogramming.net/blog/2022/introducing-show-tell/). Big shout out to [ceeyaa](https://pixelfed.social/ceeyaa) and [texone](https://mastodon.social/@texone) for being the first ones to regularly post to the fediverse! Here two examples in case you missed them: 
@@ -45,7 +45,7 @@ Please keep them coming. And everyone else: Be the next to join them and share y
 
 ## Jobs
 
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There are often some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

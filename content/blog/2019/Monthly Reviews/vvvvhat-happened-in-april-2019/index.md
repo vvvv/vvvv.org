@@ -15,9 +15,9 @@ it is still hot and [regularly updated](/blog/2019/vvvv-gamma-2019.1-preview)! i
 
 while we're onto fixing the still most pressing bugs we're now concentrating on 3 final things we mentioned in the [roadmap](https://betadocs.vvvv.org/roadmap.html): tooltips, executable export, documentation. these are the areas where we're hoping to have something to show next. 
 
-meanwhile if you have thoughts on working with Kinect2 in vl, [please let us know](https://discourse.vvvv.org/t/vl-devices-kinect2/17516).
+meanwhile if you have thoughts on working with Kinect2 in vl, [please let us know](https://forum.vvvv.org/t/vl-devices-kinect2/17516).
 
-and thanks to {{< user "u7angel" >}} we have recordings of a recent [vvvv gamma workshop](https://discourse.vvvv.org/t/particles-with-their-own-behavior/17507/2), a [presentation about Ocean Of Air](https://youtu.be/0laS6O0ET0w) and a [VL.Xenko demo](https://youtu.be/KgkdLZg7BZw).
+and thanks to {{< user "u7angel" >}} we have recordings of a recent [vvvv gamma workshop](https://forum.vvvv.org/t/particles-with-their-own-behavior/17507/2), a [presentation about Ocean Of Air](https://youtu.be/0laS6O0ET0w) and a [VL.Xenko demo](https://youtu.be/KgkdLZg7BZw).
 
 ## Contributions
 
@@ -34,10 +34,10 @@ updated:
 <!--{SPLIT}-->
 
 <!--{SPLIT()}-->
-some new [wips](https://discourse.vvvv.org/c/wip):
-* [$Q Super-Quick Recognizer](https://discourse.vvvv.org/t/vl-q/17508)
-* [TrackObjects](https://discourse.vvvv.org/t/trackobjects/17484)
-* [VL Skia to Twitter](https://discourse.vvvv.org/t/vl-skia-to-twitter/17419)
+some new [wips](https://forum.vvvv.org/c/wip):
+* [$Q Super-Quick Recognizer](https://forum.vvvv.org/t/vl-q/17508)
+* [TrackObjects](https://forum.vvvv.org/t/trackobjects/17484)
+* [VL Skia to Twitter](https://forum.vvvv.org/t/vl-skia-to-twitter/17419)
 <!--~~~-->
 some teasers:
 * [gcode-importer](/blog/gcode-importer)

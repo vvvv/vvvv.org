@@ -22,8 +22,8 @@ So [NODE17](https://nodeforum.org/) is taking place from **June 26th to July 2nd
 Don't be afraid to mention "too simple" or "too crazy" topics. Everything is possible at this stage. As every year we're planning to offer a wide range of workshops covering introductory to hardcore topics and we need to hear from you so we can best cover your needs.
 
 ### For details on how to contribute please read
-* **[How to request a workshop](https://discourse.vvvv.org/t/how-to-request-a-workshop/14252)**
-* **[How to propose a workshop](https://discourse.vvvv.org/t/how-to-propose-a-workshop/14253)**
+* **[How to request a workshop](https://forum.vvvv.org/t/how-to-request-a-workshop/14252)**
+* **[How to propose a workshop](https://forum.vvvv.org/t/how-to-propose-a-workshop/14253)**
 
 Feel free to request/propose as many workshops as you like. Only before you do so please check if there is already a similar request/proposal and consider adding to that existing discussion rather than starting a new topic. Discussing entries is very much encouraged hoping that it can help us all to better define individual proposals/requests.
 

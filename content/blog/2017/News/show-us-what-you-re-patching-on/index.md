@@ -11,7 +11,7 @@ imported: "true"
 
 ![](https://media.giphy.com/media/3o8dFyYG1HuMX3lXAQ/giphy.gif) 
 
-Ever found yourself in the situation that you stumble upon some of your old patches and remember what crazy things you've been working on..but just never finished? And nobody ever saw it? The new **[*wip* forum category](https://discourse.vvvv.org/c/wip)** is all about those unfinished, works in progress.
+Ever found yourself in the situation that you stumble upon some of your old patches and remember what crazy things you've been working on..but just never finished? And nobody ever saw it? The new **[*wip* forum category](https://forum.vvvv.org/c/wip)** is all about those unfinished, works in progress.
 
 So far, wip-teasers have often landed among the [screenshots of the day](/blog/26) where they are soon fading into history, so here is an attempt to put a bit of a spotlight on all those hidden treasures which could be anything like:
 

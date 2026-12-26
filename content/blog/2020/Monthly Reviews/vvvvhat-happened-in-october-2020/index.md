@@ -31,13 +31,13 @@ Updates:
 * {{< contribution "happy.fxh" >}} by {{< user "everyoneishappy" >}}
 
 Quite a few new works in progress:
-* https://discourse.vvvv.org/t/vl-lobe/18897
-* https://discourse.vvvv.org/t/vl-screenrecorder/18892
-* https://discourse.vvvv.org/t/vl-dlibdotnet/18315
-* https://discourse.vvvv.org/t/vl-stride-texturearray/18885
-* https://discourse.vvvv.org/t/vl-assimp/18843
-* https://discourse.vvvv.org/t/vl-io-mqttnet/18794
-* https://discourse.vvvv.org/t/vl-visca-with-dmx-to-visca-rs485-controller/18776
+* https://forum.vvvv.org/t/vl-lobe/18897
+* https://forum.vvvv.org/t/vl-screenrecorder/18892
+* https://forum.vvvv.org/t/vl-dlibdotnet/18315
+* https://forum.vvvv.org/t/vl-stride-texturearray/18885
+* https://forum.vvvv.org/t/vl-assimp/18843
+* https://forum.vvvv.org/t/vl-io-mqttnet/18794
+* https://forum.vvvv.org/t/vl-visca-with-dmx-to-visca-rs485-controller/18776
 
 ## Gallery
 
@@ -54,7 +54,7 @@ Quite a few new works in progress:
 
 ## Jobs
 
-* Always keep an eye on [the vvvv job board](https://discourse.vvvv.org/c/jobs)
+* Always keep an eye on [the vvvv job board](https://forum.vvvv.org/c/jobs)
 * If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 
 ---

@@ -13,7 +13,7 @@ thumb: vvvv70-thumb.jpg
 Here is to introduce **vvvv gamma 7.4** with all its pomp and glory. And make no mistake: This is not your parents vvvv!
 
 {{< box >}}
-__[Download vvvv gamma 7.4](http://vvvv.org/#Download)__  
+__[Download vvvv gamma 7.4](https://vvvv.org/#Download)__  
 
 - [Full Change Log](https://thegraybook.vvvv.org/changelog/7.x.html)
 - [Get started](https://thegraybook.vvvv.org/reference/getting-started/overview.html)  

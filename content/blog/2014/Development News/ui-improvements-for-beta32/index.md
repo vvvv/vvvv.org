@@ -47,7 +47,7 @@ IOBox (Value Advanced) now features a new behavior for 'Boolean' valuetypes call
 as correctly [pointed out](forum) by {{< user "motzi" >}} creating a bool iobox via middleclick was still missing options to quickly choose between *Bang*, *Toggle* and now of course *Press*.
 ![](boolbox.png)
 
-and finally the Bang now has a proper afterglow as asked for by {{< user "elliotwoods" >}} and {{< user "u7angel" >}} [here](forum) and [there](https://discourse.vvvv.org/t/invisible-bang/11732).
+and finally the Bang now has a proper afterglow as asked for by {{< user "elliotwoods" >}} and {{< user "u7angel" >}} [here](forum) and [there](https://forum.vvvv.org/t/invisible-bang/11732).
 
 ### S/R
 
@@ -58,6 +58,6 @@ as [requested](forum) by {{< user "seltzdesign" >}} and {{< user "reaktant" >}} 
 
 ever saw your tty spammed and wanted to find which node this is coming from? now hit debug mode (ctrl+f9) and see nodes logging to tty rendered in a different color. while this feature kind of has been there for quite a while it is now really supposed to work. also Renderer (TTY) has a new configuration pin called {{< pin "Show Node Address" >}} which even displays the full node-path to the node that is spamming.
 
-so you see all simple stuff hopefully improving ease of use..ah and of course now would be a good moment to test all this in the latest [alpha builds](https://legacy.vvvv.org/downloads/previews) and report problems in the [alpha-forum](https://discourse.vvvv.org/) as latest alphas already pretty much are what you'll get with b32. 
+so you see all simple stuff hopefully improving ease of use..ah and of course now would be a good moment to test all this in the latest [alpha builds](https://legacy.vvvv.org/downloads/previews) and report problems in the [alpha-forum](https://forum.vvvv.org/) as latest alphas already pretty much are what you'll get with b32. 
 
 

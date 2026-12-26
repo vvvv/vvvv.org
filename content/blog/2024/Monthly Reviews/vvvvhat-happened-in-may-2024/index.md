@@ -44,9 +44,9 @@ We got updates to the following:
 - [VL.Mapper](https://www.nuget.org/packages/VL.Mapper)
 
 Plus three enteries in the forum’s work-in-progress section:
-- [VL.Mixbox](https://discourse.vvvv.org/t/vl-mixbox/22649)
-- [VL.CredentialManager](https://discourse.vvvv.org/t/vl-credentialmanager-a-way-to-store-passwords-on-windows/22658)
-- [Read ID3 tags from mp3 files](https://discourse.vvvv.org/t/read-id3-tags-from-mp3-files/22653)
+- [VL.Mixbox](https://forum.vvvv.org/t/vl-mixbox/22649)
+- [VL.CredentialManager](https://forum.vvvv.org/t/vl-credentialmanager-a-way-to-store-passwords-on-windows/22658)
+- [Read ID3 tags from mp3 files](https://forum.vvvv.org/t/read-id3-tags-from-mp3-files/22653)
 
 ## Gallery
 
@@ -59,7 +59,7 @@ Plus one publication:
 * ["mandala"](https://academic.oup.com/insilicoplants/article/6/1/diad023/7470451) a research paper on using visual and sound art to translate crop physiology and responses to environmental stresses.
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There maybe some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

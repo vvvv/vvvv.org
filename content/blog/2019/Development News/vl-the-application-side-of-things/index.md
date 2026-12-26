@@ -19,7 +19,7 @@ But now, we want to give you back another, alternative way to look at things - a
 ![Piaggio Ape simulation](ape%20simulation.png)
 *See how one wheel instance is rotated and the others are not*
 
-And also, we did this in reaction to the feedback we got from [Link festival](https://discourse.vvvv.org/t/link-topics-5-authoring-environment/16547/6):
+And also, we did this in reaction to the feedback we got from [Link festival](https://forum.vvvv.org/t/link-topics-5-authoring-environment/16547/6):
 
 You want to be able to navigate the running object graph, where it's about the **instances** of patches, not about their definitions. You want to be able to navigate into a running patch and see the **values that flow in this instance**, not in another instance of the same patch...
 

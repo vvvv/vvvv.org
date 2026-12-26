@@ -35,7 +35,7 @@ A couple of updates
 * {{< contribution "vl.elementa" "VL.Elementa" >}} by {{< user "dottore" >}}
 * [More DX11 based tutorial videos](https://www.youtube.com/playlist?list=PLK3HDkvkLePS9UKCVw1o_eb09Ocws6Wcr) by {{< user "takuma" >}}
 
-And as usual quite some activity in the forums [work-in-progress section](https://discourse.vvvv.org/c/wip/27)!
+And as usual quite some activity in the forums [work-in-progress section](https://forum.vvvv.org/c/wip/27)!
 
 ## Gallery
 
@@ -44,7 +44,7 @@ And as usual quite some activity in the forums [work-in-progress section](https:
 
 ## Jobs
 
-* Always keep an eye on [the vvvv job board](https://discourse.vvvv.org/c/jobs)
+* Always keep an eye on [the vvvv job board](https://forum.vvvv.org/c/jobs)
 * And there are some more on [dasauge.de](https://dasauge.de/sta/Vvvv/)
 
 ---

@@ -18,7 +18,7 @@ In three sessions, three instructors each build a real app from a blank patch: a
 
 All three sessions take place on **January 12th, 19th and 26th** (Tuesdays), **18:00 to 21:00 CET**. They run live and online, and the recordings stay available for at least a year afterwards.
 
-Sign up here: **[Let's Build an App Together](https://thenodeinstitute.org/courses/lets-build-an-app-together-development-patterns-for-real-projects-in-vvvv?utm_source=vvvv&utm_medium=blog)**
+{{< button text="Sign up" href="https://thenodeinstitute.org/courses/lets-build-an-app-together-development-patterns-for-real-projects-in-vvvv?utm_source=vvvv&utm_medium=blog" external="true">}}
 
 ## About the instructors
 

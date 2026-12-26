@@ -24,7 +24,7 @@ This two-day pilot workshop will introduce you to the secrets of light equipment
 Schéma is a new software based on vvvv and VL for controlling audiovisual installations developed in Prague. It allows for simple control of various lights and creating a wide range of animations through a combination of basic building blocks.
 
 I posted more about the software itself in the WIP forum
-https://discourse.vvvv.org/t/schema-streamlined-visual-programming-for-physical-devices/17545
+https://forum.vvvv.org/t/schema-streamlined-visual-programming-for-physical-devices/17545
 Overview also available here http://schema.domj.net/
 
 You will learn how simple it can be to breathe life into various light sources such as classic and smart lightbulbs, moving heads, LED strips or christmas light chains and what kind of equipment is required.

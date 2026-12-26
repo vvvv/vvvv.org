@@ -40,14 +40,14 @@ We received updates to the following:
 - [VL.Devices.AzureKinect.Body](https://www.nuget.org/packages/VL.Devices.AzureKinect.Body)
 
 Plus a new entry in the forum's work-in-progress section:
-- [Wireless communication with ESP32 via MQTT or OSC](https://discourse.vvvv.org/t/vvvv-communicating-over-the-air-with-esp32-via-mqtt-or-osc/21414)
+- [Wireless communication with ESP32 via MQTT or OSC](https://forum.vvvv.org/t/vvvv-communicating-over-the-air-with-esp32-via-mqtt-or-osc/21414)
 
 ## Gallery
 {{< vimeo 816365191 >}}
 Schéma ICE Light Control Reel by [Dominik Jančík](https://domj.net/projects)
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There are often some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

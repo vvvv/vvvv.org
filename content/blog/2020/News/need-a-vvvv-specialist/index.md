@@ -13,7 +13,7 @@ thumb: "specialist.png"
 ![](specialist.png)
 *Symbolic image (Photo: {{< user "woei" >}}, NODE10)*
 
-In these corona times, it is comforting to know that there are vvvv users out there who have years of experience and are available to help you get things done. Not only [for free](https://discourse.vvvv.org/), but also as professionally paid specialists. So we created this long-overdue list:
+In these corona times, it is comforting to know that there are vvvv users out there who have years of experience and are available to help you get things done. Not only [for free](https://forum.vvvv.org/), but also as professionally paid specialists. So we created this long-overdue list:
 
 {{< box >}}
 **[vvvv Specialists Available for Hire!](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)**
@@ -38,7 +38,7 @@ Make sure you're listed on the [/businesses](https://legacy.vvvv.org/businesses/
 
 ## Do you have a job offer?
 
-Please announce it on [the job board](https://discourse.vvvv.org/c/jobs).
+Please announce it on [the job board](https://forum.vvvv.org/c/jobs).
 
 ---
 

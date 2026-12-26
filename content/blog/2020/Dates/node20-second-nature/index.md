@@ -47,7 +47,7 @@ Over the coming weeks, the curation team will reach out with more ideas and note
 ## Workshops
 We're curating a series of about 25 online workshops and lectures. The first bunch is [already confirmed](https://20.nodeforum.org/program/workshops/). Many more are still to come! 
 
-If you want to offer a workshop, please [send us a proposal](https://discourse.vvvv.org/c/node20/proposals/36). If you're missing a workshop on a specific topic, please [send us a request](https://discourse.vvvv.org/c/node20/requests/35).
+If you want to offer a workshop, please [send us a proposal](https://forum.vvvv.org/c/node20/proposals/36). If you're missing a workshop on a specific topic, please [send us a request](https://forum.vvvv.org/c/node20/requests/35).
 
 We want as many people to share their knowledge during NODE20, so even if we don't choose your proposal: Every participant of NODE20 will be able to announce their own lectures/workshops on the spot, unconference style.
 

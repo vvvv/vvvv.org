@@ -22,15 +22,15 @@ So without futher ado...
 <!--{SPLIT()}-->
 ### -The vvvv panda goes to..
 This one was an easy choice: {{< user "sebl" >}} was a super active bug-reporter in the past months and reported these 3 vvvv relevant bugs during the bughunt:
-* https://discourse.vvvv.org/t/ctrl-e-doesnt-hide-nodes/14388
-* https://discourse.vvvv.org/t/nodebrowser-exception/14399
-* https://discourse.vvvv.org/t/length-string-fails-when-not-correctly-evaluated-in-first-frame/14455
+* https://forum.vvvv.org/t/ctrl-e-doesnt-hide-nodes/14388
+* https://forum.vvvv.org/t/nodebrowser-exception/14399
+* https://forum.vvvv.org/t/length-string-fails-when-not-correctly-evaluated-in-first-frame/14455
 <!--~~~-->
 ### -The vl panda goes to..
 Here the choice was more difficult since the only actual two vl relevant bugs were posted by {{< user "dominikKoller" >}} whom we had to exclude from the hunt since he was working with us over the past months and had an unfair advantage. 
 
 In the end we decided to award the panda to {{< user "stalhenk" >}} who posted a nice testpatch that demonstrated a problem with the new firmata nodes (that are internally patched with VL):
-* https://discourse.vvvv.org/t/arduino-firmata-digitalread-and-analogread-problem-with-the-new-alpha-nodes/14441
+* https://forum.vvvv.org/t/arduino-firmata-digitalread-and-analogread-problem-with-the-new-alpha-nodes/14441
 <!--{SPLIT}-->
 
 Congratulations to the winners and thankyouverymuchindeed!

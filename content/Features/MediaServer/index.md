@@ -37,6 +37,6 @@ When building a large modular media server, at some point you'll want it to supp
 ### User Interfaces
 
 - [Dear ImGui](https://github.com/ocornut/imgui) for building custom bi-directional UIs
-- [Various other solutions](http://vvvv.org/packs/?c=UI)
+- [Various other solutions](https://vvvv.org/packs/?c=UI)
 
 ![Custom UI for the m-control Media Server](mbox_mediaserver3.png "m box")

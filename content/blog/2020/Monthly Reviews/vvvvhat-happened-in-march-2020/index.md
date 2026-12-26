@@ -21,7 +21,7 @@ Despite corona, meetups are still happening, but online! This means that now eve
 
 * {{< contribution "camera-aimed-at-window" "Camera aimed at window" >}} by {{< user "SkillGacha" >}}
 * [Advanced graphics tutorials for vvvv beta](https://www.youtube.com/playlist?list=PLK3HDkvkLePS9UKCVw1o_eb09Ocws6Wcr) by {{< user "takuma" >}}
-* Call for testers for the [Demolition Media Hap Player](https://discourse.vvvv.org/t/demolition-media-hap-new-version-is-coming-testers-needed/17852/17)] by {{< user "lev" >}}
+* Call for testers for the [Demolition Media Hap Player](https://forum.vvvv.org/t/demolition-media-hap-new-version-is-coming-testers-needed/17852/17)] by {{< user "lev" >}}
 
 ## Gallery
 
@@ -31,7 +31,7 @@ And one more not to miss: [Festung Dresden](/blog/festung-dresden) as posted by 
 
 ## Jobs
 
-* Always keep an eye on [the vvvv job board](https://discourse.vvvv.org/c/jobs)
+* Always keep an eye on [the vvvv job board](https://forum.vvvv.org/c/jobs)
 * And there are some more on [dasauge.de](https://dasauge.de/sta/Vvvv/)
 
 ---

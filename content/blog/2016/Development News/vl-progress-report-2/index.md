@@ -45,7 +45,7 @@ If you want to get started right now, here is what you do:
 * download: [vvvv alpha downloads](https://legacy.vvvv.org/downloads/previews) 
 * demos: see \packs\vlpack_..\girlpower 
 * learn: [VL quick reference](https://betadocs.vvvv.org/devvvveloping/dynamic-vl-plugin-reference.html)
-* discuss: [alpha forum](https://discourse.vvvv.org)
+* discuss: [alpha forum](https://forum.vvvv.org)
 {{< /box >}}
 
 If you want to let us know that you like anything you just read...we're always up for a comment or even a flattr:

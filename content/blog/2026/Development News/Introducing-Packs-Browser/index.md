@@ -11,7 +11,7 @@ Hello World!
 
 Since ya'll've been wondering what you can do with vvvv, what libraries, protocols, devices,.. it supports, we wanted to provide you with a little tool to browse all the beautiful packages that are being maintained by the vvvv community.
 
-Introducing: **http://vvvv.org/packs**
+Introducing: **https://vvvv.org/packs/**
 
 <video width=100% controls autoplay>
     <source src="packs.mp4" type="video/mp4">

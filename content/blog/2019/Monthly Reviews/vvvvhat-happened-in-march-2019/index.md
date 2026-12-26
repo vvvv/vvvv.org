@@ -11,7 +11,7 @@ imported: "true"
 
 it is out!
 
-as promised, we [released vvvv gamma](/blog/2019/vvvv-gamma-2019.1-preview) into the wild. not exactly the full 1.0 release we had hoped for, but at least as a preview that you can download and testdrive. we're eagerly awaiting your feedback and bugreports in [the dedicated gamma forum](https://discourse.vvvv.org/c/gamma) and are regularly updating the download link in the announcement post with the latest preview release.
+as promised, we [released vvvv gamma](/blog/2019/vvvv-gamma-2019.1-preview) into the wild. not exactly the full 1.0 release we had hoped for, but at least as a preview that you can download and testdrive. we're eagerly awaiting your feedback and bugreports in [the dedicated gamma forum](https://forum.vvvv.org/c/gamma) and are regularly updating the download link in the announcement post with the latest preview release.
 
 one of the freaky new features recently introduced in vl are [input and output pin-groups](/blog/2019/vl-input-and-output-pin-groups). when previously the usage of dynamic pin-groups required writing c# code, it is now a breeze to add them to your own nodes with just a few clicks.
 
@@ -50,7 +50,7 @@ the vl/xenko powered installation <http://oceanofair.com> got extended once more
 
 ## Jobs
 
-a vvvv handler is [needed in Milan in April](https://discourse.vvvv.org/t/designweek-milan-looking-for-somebody-who-could-keep-an-eye-on-our-installation/17408).
+a vvvv handler is [needed in Milan in April](https://forum.vvvv.org/t/designweek-milan-looking-for-somebody-who-could-keep-an-eye-on-our-installation/17408).
 
 plus mentions of vvvv in job postings on:
 * [InteractiveJobs](https://interactivejobs.io/?category=all&search=vvvv)

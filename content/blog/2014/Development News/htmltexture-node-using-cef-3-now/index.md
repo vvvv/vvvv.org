@@ -21,4 +21,4 @@ But there're also some new limitations we came across in our first tests:
 * Mouse flickers in flash files - see http://www.magpcss.org/ceforum/viewtopic.php?f=6&t=10688 - will probably never be fixed because of deprecation of NPAPI.
 * Our transparent flash example doesn't work anymore - and didn't find a way yet to get it working again. This is probably related to the mouse flickering mentioned above.
 
-We encourage everyone to test the node and report issues as usual in the [alpha forum](https://discourse.vvvv.org/).
+We encourage everyone to test the node and report issues as usual in the [alpha forum](https://forum.vvvv.org/).

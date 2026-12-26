@@ -43,9 +43,9 @@ And updates to these:
 - [VL.IO.MQTTnet](https://www.nuget.org/packages/VL.IO.MQTTnet)
 
 Plus some updates in the forum’s work-in-progress section:
-- [Schéma - Streamlined visual programming for physical devices](https://discourse.vvvv.org/t/schema-streamlined-visual-programming-for-physical-devices/17545/29)
-- [VL.PythonNET and AI worflows like StreamDiffusion in vvvv gamma](https://discourse.vvvv.org/t/vl-pythonnet-and-ai-worflows-like-streamdiffusion-in-vvvv-gamma/22596)
-- [Texture FX+ (VL.Addons)](https://discourse.vvvv.org/t/texture-fx-vl-addons/21631)
+- [Schéma - Streamlined visual programming for physical devices](https://forum.vvvv.org/t/schema-streamlined-visual-programming-for-physical-devices/17545/29)
+- [VL.PythonNET and AI worflows like StreamDiffusion in vvvv gamma](https://forum.vvvv.org/t/vl-pythonnet-and-ai-worflows-like-streamdiffusion-in-vvvv-gamma/22596)
+- [Texture FX+ (VL.Addons)](https://forum.vvvv.org/t/texture-fx-vl-addons/21631)
 
 And if you havea moment, you may want to read what a certain [Ameen Insan posts about the power of vvvv and Fuse](https://www.dataisbeautiful.club/post/what-is-vvvv-fuse-and-why-it-s-a-powerful-combo-for-new-media).
 
@@ -56,7 +56,7 @@ And if you havea moment, you may want to read what a certain [Ameen Insan posts 
 Credits: Philipp Parteder, Dominik Artner, Katharina Fisch and Isaac Gartmayer 
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There maybe some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

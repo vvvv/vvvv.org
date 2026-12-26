@@ -3,7 +3,7 @@ user: "bjoern"
 created: "1553684406"
 ---
 
-One more thing that just came to mind because I was reading [this](https://discourse.vvvv.org/t/vvvv-is-not-opening-throwing-up-some-error/17342/2) and [the topic](https://discourse.vvvv.org/search?q=7zip) comes up so frequently. Not to forget the never ending posts about missing dependencies.
+One more thing that just came to mind because I was reading [this](https://forum.vvvv.org/t/vvvv-is-not-opening-throwing-up-some-error/17342/2) and [the topic](https://forum.vvvv.org/search?q=7zip) comes up so frequently. Not to forget the never ending posts about missing dependencies.
 
 To quote u7angel
 {{< box >}}quote:who:
@@ -17,11 +17,11 @@ imagine what a beginner has to do and to know of, just to get vvvv up and runnin
 
 it is actually surprising people start learning vvvv after this.
 {{< /box >}}
-[source](https://discourse.vvvv.org/t/still-vvvv-vl-taking-ages-to-open/17004/3)
+[source](https://forum.vvvv.org/t/still-vvvv-vl-taking-ages-to-open/17004/3)
 
 
 Is gamma going to be susceptible to the same *errors*? 
-Are you considering an [installer](https://discourse.vvvv.org/t/still-vvvv-vl-taking-ages-to-open/17004/5)? 
+Are you considering an [installer](https://forum.vvvv.org/t/still-vvvv-vl-taking-ages-to-open/17004/5)? 
 
 
 

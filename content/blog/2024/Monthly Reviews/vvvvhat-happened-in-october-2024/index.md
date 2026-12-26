@@ -62,7 +62,7 @@ And updates to the following:
 
 Plus an update in the forum’s work-in-progress section:
 
-[VL.Deepface](https://discourse.vvvv.org/t/vl-deepface/23656)
+[VL.Deepface](https://forum.vvvv.org/t/vl-deepface/23656)
 
 Plus two more things you shouldn't have missed:
 - wmc gave a rhino user webinar over at McNeel's, titled [Rhino meets Realtime with VVVV](https://www.youtube.com/watch?v=MdvTa58uxB0&t=4410s)
@@ -74,7 +74,7 @@ Plus two more things you shouldn't have missed:
 [Creative Robotics](https://creativerobotics.at/) and [amir](https://amirbastan.com/) brought an industrial robot to participat with the [Stuttgarter Kammerorchester](https://stuttgarter-kammerorchester.com/index-en) to play Terry Riley's "In C"
 
 ## Jobs
-- Always keep an eye on the [vvvv job board](https://discourse.vvvv.org/c/jobs)
+- Always keep an eye on the [vvvv job board](https://forum.vvvv.org/c/jobs)
 - There maybe some more on [The Interactive & Immersive Job Board](https://jobs.interactiveimmersive.io/?s=vvvv&post_type=job_listing&orderby=date) and [dasauge.de](https://dasauge.de/sta/Vvvv/)
 - If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

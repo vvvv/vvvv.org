@@ -28,10 +28,10 @@ Also we finally have a page that beautifully lists all [foreign language pages](
 ## Smaller Fixes
 
 * When [buying a license](https://store.vvvv.org/) you often seemed to be confused about how to enter your VAT ID. This should be much clearer now.
-* Contributions can now offer 32 and 64 bit downloads, as wished by {{< user "vux" >}}. More details [here](https://discourse.vvvv.org/t/contribution-section-download/15082/3) 
-* Problems with editing existing contributions as mentioned [here](https://discourse.vvvv.org/t/editing-contributions-doesnt-work-without-new-upload/15360) were fixed.
-* Vimeo embeds were partly broken as mentioned [here](https://discourse.vvvv.org/t/vimeo-embed-in-gallery)
-* Search still included results from the old forum. Those have been removed and a banner is in place to point you to the [new forum search](https://discourse.vvvv.org/search).
+* Contributions can now offer 32 and 64 bit downloads, as wished by {{< user "vux" >}}. More details [here](https://forum.vvvv.org/t/contribution-section-download/15082/3) 
+* Problems with editing existing contributions as mentioned [here](https://forum.vvvv.org/t/editing-contributions-doesnt-work-without-new-upload/15360) were fixed.
+* Vimeo embeds were partly broken as mentioned [here](https://forum.vvvv.org/t/vimeo-embed-in-gallery)
+* Search still included results from the old forum. Those have been removed and a banner is in place to point you to the [new forum search](https://forum.vvvv.org/search).
 
 ---
 

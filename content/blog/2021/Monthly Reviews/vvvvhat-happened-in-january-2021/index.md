@@ -27,7 +27,7 @@ There've been a lot of updates in the last meetup. Here is the gist:
 * [FUSE](https://youtu.be/6QogLkSX5GE?t=3528) update by {{< user "dottore" >}} and {{< user "texone" >}}
 * [VL.Elementa](https://youtu.be/6QogLkSX5GE?t=4622) update by {{< user "sebescudie" >}} and {{< user "dottore" >}}
 * [Universal Skeleton Bible](https://youtu.be/6QogLkSX5GE?t=4109) update by {{< user "ravazquez" >}} and {{< user "dottore" >}}
-* [Transforming Brains](https://discourse.vvvv.org/t/transforming-brains/19136) announcement by {{< user "ravazquez" >}}
+* [Transforming Brains](https://forum.vvvv.org/t/transforming-brains/19136) announcement by {{< user "ravazquez" >}}
 
 Or just lean back and [watch the whole 7th meetup](https://youtu.be/6QogLkSX5GE) in one go.
 
@@ -62,7 +62,7 @@ And more:
 
 ## Jobs
 
-* Always keep an eye on [the vvvv job board](https://discourse.vvvv.org/c/jobs)
+* Always keep an eye on [the vvvv job board](https://forum.vvvv.org/c/jobs)
 * There are often some more on [dasauge.de](https://dasauge.de/sta/Vvvv/)
 * If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 

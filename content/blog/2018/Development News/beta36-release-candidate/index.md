@@ -14,7 +14,7 @@ thumb: "gw3IWyGkC0rsazT_r.gif"
 
 helo evvvveryone,
 
-it is happening: beta36 is scheduled for a release in early february. we're quite confident with the state of the new features we've added and would like to ask you to give it a final spin with the release-candidates as listed below. please open the projects you're currently working on and see if they run as expected. if not, please let us know in the [forum](https://discourse.vvvv.org/) using the *alpha* tag. 
+it is happening: beta36 is scheduled for a release in early february. we're quite confident with the state of the new features we've added and would like to ask you to give it a final spin with the release-candidates as listed below. please open the projects you're currently working on and see if they run as expected. if not, please let us know in the [forum](https://forum.vvvv.org/) using the *alpha* tag. 
 
 ## Release Highlights
 since the dawn of vl, vvvv has become increasingly more powerful. we see initial proof in the works of [schnellebuntebilder](/blog/zuse) and [intolight](http://www.intolight.de/projekte/skyguide-im-verkehrshaus-luzern) who are using the combination already to their advantage. it allows them to create projects of a complexity that would have been very hard if not impossible to realize with vvvv alone.

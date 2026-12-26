@@ -42,9 +42,9 @@ and two nice teases from upcoming work by {{< user "microdee" >}} as part of his
 ## Wips
 
 happy to see three works in progress shared in april. keep them coming:
-* [UI with VL research](https://discourse.vvvv.org/t/ui-with-vl-research/16239) by {{< user "yar" >}}
-* [GameController](https://discourse.vvvv.org/t/gamecontroller/16243) by {{< user "velcrome" >}}
-* [Creating a Camera (Transform Touch)](https://discourse.vvvv.org/t/creating-a-camera-transform-touch/16183) by {{< user "sebescudie" >}}
+* [UI with VL research](https://forum.vvvv.org/t/ui-with-vl-research/16239) by {{< user "yar" >}}
+* [GameController](https://forum.vvvv.org/t/gamecontroller/16243) by {{< user "velcrome" >}}
+* [Creating a Camera (Transform Touch)](https://forum.vvvv.org/t/creating-a-camera-transform-touch/16183) by {{< user "sebescudie" >}}
 
 ## Gallery
 

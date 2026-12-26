@@ -32,4 +32,4 @@ this needs to go out to the world, so i prepared a little press-statment:
 
 see, i made this <140 characters for your tweeting pleasure. people interested herein were also interested in [unc's videos on vimeo](http://vimeo.com/unc/videos)
 
-now go ahead download, test and report your findings on the [forum](https://discourse.vvvv.org/).
+now go ahead download, test and report your findings on the [forum](https://forum.vvvv.org/).

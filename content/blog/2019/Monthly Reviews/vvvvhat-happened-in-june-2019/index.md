@@ -18,15 +18,15 @@ in the middle of the summer hole and bad news first, we still haven't come to te
 *big deal: .vl files compiled to .dlls*
 
 besides, our work on the node-library is doing well. currently in the works and already available for testing are: 
-* [VL.Devices.Realsense](https://discourse.vvvv.org/t/vl-devices-realsense/17685/)
-* [VL.Devices.Kinect2](https://discourse.vvvv.org/t/vl-devices-kinect2/17516)
-* [VL.Devices.Nuitrack](https://discourse.vvvv.org/t/vl-devices-nuitrack/17625/)
+* [VL.Devices.Realsense](https://forum.vvvv.org/t/vl-devices-realsense/17685/)
+* [VL.Devices.Kinect2](https://forum.vvvv.org/t/vl-devices-kinect2/17516)
+* [VL.Devices.Nuitrack](https://forum.vvvv.org/t/vl-devices-nuitrack/17625/)
 
-so grab the [latest preview](/blog/2019/vvvv-gamma-2019.1-preview) and give those and everything else a spin. this is really a good time to get into vvvv gamma and report your findings. mentioned already last month, but this deserves a recall: be sure to watch the latest [design pattern video tutorials](https://discourse.vvvv.org/t/model-runtime-editor-design-pattern-intro-0-6/17597) by {{< user "dottore" >}}, they'll get you going builing proper apps with vvvv as has not been possible before!
+so grab the [latest preview](/blog/2019/vvvv-gamma-2019.1-preview) and give those and everything else a spin. this is really a good time to get into vvvv gamma and report your findings. mentioned already last month, but this deserves a recall: be sure to watch the latest [design pattern video tutorials](https://forum.vvvv.org/t/model-runtime-editor-design-pattern-intro-0-6/17597) by {{< user "dottore" >}}, they'll get you going builing proper apps with vvvv as has not been possible before!
 
 ## Contributions
 
-first up a huge drop in the [wip section](https://discourse.vvvv.org/c/wip) by {{< user "eno" >}} [VL.Tilda](https://discourse.vvvv.org/t/vl-tilda/17644), a timeliner for vl!
+first up a huge drop in the [wip section](https://forum.vvvv.org/c/wip) by {{< user "eno" >}} [VL.Tilda](https://forum.vvvv.org/t/vl-tilda/17644), a timeliner for vl!
 
 <!--{SPLIT()}-->
 all the new stuff:
@@ -54,7 +54,7 @@ and more:
 ## Jobs
 
 and as always if you're looking for a vvvv job or even have one to announce, remember these:
-* Worldwide jobs via [our forum](https://discourse.vvvv.org/c/jobs)
+* Worldwide jobs via [our forum](https://forum.vvvv.org/c/jobs)
 * Worldwide jobs via [Interactivejobs.io](https://interactivejobs.io/?category=all&search=vvvv)
 * Jobs in Germany via [Das Auge](https://dasauge.de/sta/Vvvv/)
 

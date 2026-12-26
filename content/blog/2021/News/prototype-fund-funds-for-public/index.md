@@ -35,6 +35,6 @@ And here are some reasons to use vvvv for your Prototype Fund project:
 * The visual live-programming nature of vvvv means that it is especially good for quickly iterating on prototypes
 * You can now [create standalone applications](https://youtu.be/Pj1QVqM0QJA) to distribute results as Windows apps
 * FOSS development with vvvv does not require a commercial license and thus is entirely free without any limitations
-* The friendly community will most likely be able to [help you out in case you get stuck](https://discourse.vvvv.org/)
+* The friendly community will most likely be able to [help you out in case you get stuck](https://forum.vvvv.org/)
 
 Let us know what you're working on. We'd love to hear from your projects!

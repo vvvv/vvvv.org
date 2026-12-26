@@ -14,7 +14,7 @@ Releases:
 * There was a [vvvv gamma 2021.3.2](https://thegraybook.vvvv.org/changelog/2021.3.html) release and you can now [update your vvvv gamma licenses](/blog/2021/updating-vvvv-gamma-licenses) with a 20% discount
 * And for [vvvv beta latest previews](https://legacy.vvvv.org/downloads/previews) now include VL 2021.3 already as well
 
-We're in full swing working [towards vvvv gamma 2021.4](https://thegraybook.vvvv.org/roadmap/planned.html) and latest previews already include the promised [TextureFX](https://discourse.vvvv.org/t/texturefx-3-0-preview/19429) and are shipping with VL.Video.MediaFoundation for super easy VideoIn and VideoPayer nodes! If all goes well, next up we'll merge the improved patching performance branch into the previews...
+We're in full swing working [towards vvvv gamma 2021.4](https://thegraybook.vvvv.org/roadmap/planned.html) and latest previews already include the promised [TextureFX](https://forum.vvvv.org/t/texturefx-3-0-preview/19429) and are shipping with VL.Video.MediaFoundation for super easy VideoIn and VideoPayer nodes! If all goes well, next up we'll merge the improved patching performance branch into the previews...
 
 Meanwhile, we added the following 3 offers to our portfolio:
 * Want a quick intro to vvvv? [Request a demo](/blog/2021/request-a-vvvv-demo)
@@ -50,7 +50,7 @@ Update your nugets for the following:
 * [VL.CEF](https://www.nuget.org/packages/VL.CEF)
 * [VL.2D.DollarQ](https://www.nuget.org/packages/VL.2D.DollarQ)
 
-And as always have a look at [the forums Work-In-Progress section](https://discourse.vvvv.org/c/wip/27) for some more recent goodies...
+And as always have a look at [the forums Work-In-Progress section](https://forum.vvvv.org/c/wip/27) for some more recent goodies...
 
 ## Gallery
 
@@ -59,7 +59,7 @@ And as always have a look at [the forums Work-In-Progress section](https://disco
 
 ## Jobs
 
-* Always keep an eye on [the vvvv job board](https://discourse.vvvv.org/c/jobs)
+* Always keep an eye on [the vvvv job board](https://forum.vvvv.org/c/jobs)
 * There are often some more on [dasauge.de](https://dasauge.de/sta/Vvvv/)
 * If you need a vvvv specialist or are one yourself, check out this listing of [vvvv specialists available for hire](https://legacy.vvvv.org/documentation/vvvv-specialists-available-for-hire)
 
