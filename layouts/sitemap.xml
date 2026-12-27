@@ -9,7 +9,7 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>{{- .Site.BaseURL -}}features</loc>
+    <loc>{{- .Site.BaseURL -}}features/</loc>
     <changefreq>weekly</changefreq>
   </url>
   {{- with .Site.GetPage "features" -}}
@@ -21,58 +21,89 @@
     {{- end -}}
   {{- end -}}
   <url>
-    <loc>{{- .Site.BaseURL -}}blog</loc>
+    <loc>{{- .Site.BaseURL -}}blog/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>{{- .Site.BaseURL -}}showcase</loc>
+    <loc>{{- .Site.BaseURL -}}showcase/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>{{- .Site.BaseURL -}}learn</loc>
+    <loc>{{- .Site.BaseURL -}}learn/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>{{- .Site.BaseURL -}}packs</loc>
+    <loc>{{- .Site.BaseURL -}}packs/</loc>
+    {{- with .Site.GetPage "Packs/_index.md" }}
+      {{- with .Params.createdAt }}
+    <lastmod>{{ div (int .) 1000 | int | time.AsTime | dateFormat "2006-01-02" }}</lastmod>
+      {{- end }}
+    {{- end }}
+    <changefreq>daily</changefreq>
+  </url>
+  {{- with .Site.GetPage "Packs/_index.md" -}}
+    {{- range where .RegularPages ".Params.isCategoryPage" true }}
+  <url>
+    <loc>{{- .Permalink -}}</loc>{{ if not .Lastmod.IsZero }}
+    <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02" ) }}</lastmod>{{ end }}
+    <changefreq>daily</changefreq>
+  </url>
+    {{- end -}}
+  {{- end }}
+  <url>
+    <loc>{{- .Site.BaseURL -}}packs/about/</loc>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>{{- .Site.BaseURL -}}extensions/</loc>
+    {{- with .Site.GetPage "Extensions/_index.md" }}
+      {{- with .Params.createdAt }}
+    <lastmod>{{ div (int .) 1000 | int | time.AsTime | dateFormat "2006-01-02" }}</lastmod>
+      {{- end }}
+    {{- end }}
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>{{- .Site.BaseURL -}}cli/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>{{- .Site.BaseURL -}}community</loc>
+    <loc>{{- .Site.BaseURL -}}community/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>{{- .Site.BaseURL -}}people</loc>
+    <loc>{{- .Site.BaseURL -}}people/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>{{- .Site.BaseURL -}}forhire</loc>
+    <loc>{{- .Site.BaseURL -}}forhire/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>{{- .Site.BaseURL -}}business</loc>
+    <loc>{{- .Site.BaseURL -}}business/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>{{- .Site.BaseURL -}}edu</loc>
+    <loc>{{- .Site.BaseURL -}}edu/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>{{- .Site.BaseURL -}}licensing</loc>
+    <loc>{{- .Site.BaseURL -}}licensing/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>{{- .Site.BaseURL -}}support</loc>
+    <loc>{{- .Site.BaseURL -}}support/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>{{- .Site.BaseURL -}}download</loc>
+    <loc>{{- .Site.BaseURL -}}download/</loc>
     <changefreq>weekly</changefreq>
   </url>     
   
   {{ range $pages }}
   {{- if .Permalink -}}
   <url>
-    <loc>{{- strings.TrimRight "/" .Permalink -}}</loc>{{ if not .Lastmod.IsZero }}
+    <loc>{{- .Permalink -}}</loc>{{ if not .Lastmod.IsZero }}
     <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02" ) }}</lastmod>{{ end }}
     <changefreq>never</changefreq>{{ if ge .Sitemap.Priority 0.0 }}
     <priority>{{ .Sitemap.Priority }}</priority>{{ end }}

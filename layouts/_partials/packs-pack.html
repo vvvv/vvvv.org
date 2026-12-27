@@ -5,8 +5,13 @@
 {{- $link := resources.Get "img/icons/InsertLinkFilled.svg" -}}
 {{- $seen := newScratch -}}
 
+{{- $isWrapper := isset . "pack" -}}
+{{- $p := cond $isWrapper .pack . -}}
+{{- $isExt := cond $isWrapper (.isExtensions | default false) false -}}
+{{- $showDeprecated := cond $isWrapper (.showDeprecated | default false) false -}}
+
 {{- $toSponsor := false -}}
-{{- with .links -}}
+{{- with $p.links -}}
     {{- range . -}}
         {{- if eq .title "Sponsor!" -}}
             {{- $toSponsor = true -}}
@@ -14,38 +19,37 @@
     {{- end -}}
 {{- end -}}
 
-{{- $latestDate := div .lastPublished 1000 | int | dateFormat "2 Jan 2006" -}}
+{{- $latestDate := div (int $p.lastPublished) 1000 | int | dateFormat "2 Jan 2006" -}}
 
-<article class="packItem row ml-1" data-pack="{{.id}}" 
-    data-categories='{{.categories | jsonify | safeHTMLAttr}}' 
-    data-last-published="{{.lastPublished}}" 
-    data-first-published="{{.firstPublished}}"
-    data-downloadcount="{{.totalDownloads}}"
-    {{- if eq .deprecated  true }}data-deprecated="true" hidden="true"{{- end -}}
-    {{- if $toSponsor -}}data-sponsor="true"{{- end -}}
-    data-search="{{printf "%s %s %s %s %s" .id .summary (delimit .authors " ") (delimit .owners " ") (delimit .tags " ") | lower}}"
+<article class="packItem row ml-1" data-pack="{{ $p.id }}"
+    data-categories='{{ $p.categories | jsonify | safeHTMLAttr }}'
+    data-last-published="{{ $p.lastPublished }}"
+    data-first-published="{{ $p.firstPublished }}"
+    data-downloadcount="{{ $p.totalDownloads }}"
+    {{- if eq $p.deprecated true }} data-deprecated="true"{{ if not $showDeprecated }} hidden{{ end }}{{- end -}}
+    {{- if $toSponsor }} data-sponsor="true"{{- end -}}
+    data-search="{{ printf "%s %s %s %s %s" $p.id $p.summary (delimit ($p.authors | default slice) " ") (delimit ($p.owners | default slice) " ") (delimit ($p.tags | default slice) " ") | lower }}"
     >
     <div class="col-1 col-md-1 pl-0 pr-2">
-        <a href="https://www.nuget.org/packages/{{.id}}" target="_blank"><img loading="lazy" src="{{ .icon | default "/img/icons/vlnugeticon.png" }}" class="img-fluid" role="presentation"/></a>
+        <a href="https://www.nuget.org/packages/{{ $p.id }}" target="_blank" rel="noopener"><img loading="lazy" width="48" height="48" src="{{ $p.icon | default "/img/icons/vlnugeticon.png" }}" class="img-fluid" alt="" role="presentation"/></a>
     </div>
     <div class="d-block col-11 pl-0 col-md-11 pl-lg-4">
         <div class="row mb-1">
             <div class="col-12 col-md-9 col-lg-10 d-md-flex flex-row align-items-baseline">
-                <h3 id="{{ .id | anchorize }}"><a href="https://www.nuget.org/packages/{{.id}}" target="_blank" data-pack-info>{{.id}}</a></h3>
+                <h3 id="{{ $p.id | anchorize }}"><a href="https://www.nuget.org/packages/{{ $p.id }}" target="_blank" rel="noopener" data-pack-info>{{ $p.id }}</a></h3>
                 <div class="authors ml-md-3 owners" data-pack-info>
-                    {{- with .owners -}}
+                    {{- with $p.owners -}}
                         {{- range . -}}
-                            <a href="https://www.nuget.org/profiles/{{.}}" target="_blank">{{.}}</a>
-                        {{- end -}} 
+                            <a href="https://www.nuget.org/profiles/{{ . }}" target="_blank" rel="noopener">{{ . }}</a>
+                        {{- end -}}
                     {{- end -}}
                 </div>
             </div>
-
         </div>
 
-        {{- if ne .summary "" -}}
+        {{- if ne ($p.summary | default "") "" -}}
             <div class="description" data-pack-info>
-                {{.summary}}
+                {{ $p.summary }}
             </div>
         {{- end -}}
 
@@ -54,10 +58,10 @@
                 <div class="version">
                     <div class="row">
                         <div class="col-1">
-                            <img src="{{$package.RelPermalink}}" alt="Latest version" role="presentation" aria-hidden="true"/>
+                            <img src="{{ $package.RelPermalink }}" width="16" height="16" alt="" role="presentation" aria-hidden="true"/>
                         </div>
                         <div class="col">
-                            {{- .latestVersion }} • {{$latestDate}}
+                            {{- $p.latestVersion }} • {{ $latestDate }}
                         </div>
                     </div>
                 </div>
@@ -65,33 +69,33 @@
                 <div class="author">
                     <div class="row">
                         <div class="col-1">
-                            <img src="{{$author.RelPermalink}}" alt="Authors" role="presentation" aria-hidden="true"/>
+                            <img src="{{ $author.RelPermalink }}" width="16" height="16" alt="" role="presentation" aria-hidden="true"/>
                         </div>
                         <div class="col">
-                            {{- delimit .authors ", " -}}
+                            {{- delimit ($p.authors | default slice) ", " -}}
                         </div>
                     </div>
                 </div>
             </div>
             <div class="col">
                 <div class="links">
-                    {{- if or (and .projectURL (ne .projectURL "")) (and .links (gt (len .links) 0)) -}}
+                    {{- if or (and $p.projectURL (ne $p.projectURL "")) (and $p.links (gt (len $p.links) 0)) -}}
                         <div class="row">
                             <div class="col-1">
-                                <img src="{{$link.RelPermalink}}" alt="Links" role="presentation" aria-hidden="true"/>
+                                <img src="{{ $link.RelPermalink }}" width="16" height="16" alt="" role="presentation" aria-hidden="true"/>
                             </div>
                             <div class="col">
-                                {{- with .projectURL -}}
+                                {{- with $p.projectURL -}}
                                     {{- if ne . "" -}}
-                                        <a href="{{.}}">Website</a>
+                                        <a href="{{ . }}" rel="noopener">Website</a>
                                     {{- end -}}
                                 {{- end -}}
-                                {{- with .links -}}
+                                {{- with $p.links -}}
                                     {{- range . -}}
                                         {{- if eq .title "Sponsor!" -}}
-                                            <a href="{{.link}}" class="badge badge-sponsor">&#9829; {{.title}}</a>
+                                            <a href="{{ .link }}" class="badge badge-sponsor" rel="noopener">&#9829; {{ .title }}</a>
                                         {{- else -}}
-                                            <a href="{{.link}}">{{.title}}</a>
+                                            <a href="{{ .link }}" rel="noopener">{{ .title }}</a>
                                         {{- end -}}
                                     {{- end -}}
                                 {{- end -}}
@@ -99,24 +103,32 @@
                         </div>
                     {{- end -}}
                 </div>
-        
-                <div class="categories" alt="Categories">
+
+                <div class="categories">
                     <div class="row">
                         <div class="col-1">
-                            <img src="{{$category.RelPermalink}}" role="presentation" aria-hidden="true"/>
+                            <img src="{{ $category.RelPermalink }}" width="16" height="16" alt="" role="presentation" aria-hidden="true"/>
                         </div>
                         <div class="col">
-                            {{- with .categories -}}
+                            {{- with $p.categories -}}
                                 {{- range . -}}
                                     {{- with index . 0 -}}
                                         {{- if not ($seen.Get .) -}}
                                             {{- $seen.Set . true -}}
-                                            <a href="#" data-category-link="{{ . }}">{{- . -}}</a> 
+                                            {{- if $isExt -}}
+                                                <a href="/extensions/?c={{ . | urlquery }}" data-category-link="{{ . }}">{{ . }}</a>
+                                            {{- else -}}
+                                                <a href="/packs/categories/{{ . | urlize }}/" data-category-link="{{ . }}">{{ . }}</a>
+                                            {{- end -}}
                                         {{- end -}}
                                     {{- end -}}
                                 {{- end -}}
                             {{- else -}}
-                                <a href="#" data-category-link="Unsorted">Unsorted</a>
+                                {{- if $isExt -}}
+                                    <a href="/extensions/?c=Unsorted" data-category-link="Unsorted">Unsorted</a>
+                                {{- else -}}
+                                    <a href="/packs/categories/unsorted/" data-category-link="Unsorted">Unsorted</a>
+                                {{- end -}}
                             {{- end -}}
                         </div>
                     </div>
@@ -126,18 +138,17 @@
             <div class="col-6 col-lg-2 links flex-break">
                 <div class="row">
                     <div class="col-1">
-                        <img src="{{$download.RelPermalink}}" role="presentation"/>
+                        <img src="{{ $download.RelPermalink }}" width="16" height="16" alt="" role="presentation" aria-hidden="true"/>
                     </div>
-                    <div class="col"><span class="number">{{- .totalDownloads -}}</span></div>
+                    <div class="col"><span class="number">{{ $p.totalDownloads }}</span></div>
                 </div>
             </div>
         </div>
 
-
         <div class="tags">
-            {{- with .tags -}}
+            {{- with $p.tags -}}
                 {{- range . -}}
-                <span class="badge" data-pack-info>{{- . -}}</span>
+                <span class="badge" data-pack-info>{{ . }}</span>
                 {{- end -}}
             {{- end -}}
         </div>

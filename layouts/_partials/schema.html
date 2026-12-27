@@ -99,63 +99,111 @@
 </script>
 {{- end -}}
 
-{{/* Packs */}}
-{{- $items := slice -}}
-{{- if and (eq .Section "packs") .Params.packs -}}
-  {{- $items = .Params.packs -}}
-{{- else if and (eq .Section "extensions") .Params.extensions -}}
-  {{- $items = .Params.extensions -}}
-{{- end -}}
+{{/* Packs & Extensions */}}
+{{- if and (eq .Section "packs") (not (.Params.isCategoryPage | default false)) .Params.packs -}}
+  {{- $catPages := where .RegularPages ".Params.isCategoryPage" true -}}
+  {{- $catItems := slice -}}
+  {{- range $index, $catPage := $catPages -}}
+    {{- $catItems = $catItems | append (dict
+      "@type" "ListItem"
+      "position" (add $index 1)
+      "name" ($catPage.Params.activeCategory | default $catPage.Title)
+      "url" $catPage.Permalink
+    ) -}}
+  {{- end -}}
+  {{- $hubSchema := dict
+    "@context" "https://schema.org"
+    "@type" "CollectionPage"
+    "name" "VL Packs for vvvv"
+    "description" "Directory of community and official VL packs, plugins, and libraries for vvvv gamma."
+    "url" .Permalink
+    "isRelatedTo" (dict
+      "@type" "DataCatalog"
+      "name" "vvvv Packs & Extensions API"
+      "url" "https://io.vvvv.org/v1/packs"
+    )
+    "mainEntity" (dict
+      "@type" "ItemList"
+      "name" "VL Pack Categories"
+      "numberOfItems" (len $catItems)
+      "itemListElement" $catItems
+    )
+  -}}
+<script type="application/ld+json">
+{{ $hubSchema | jsonify (dict "indent" "  ") | safeJS }}
+</script>
+{{- else -}}
+  {{- $items := slice -}}
+  {{- if and (eq .Section "packs") (.Params.isCategoryPage | default false) .Params.packs -}}
+    {{- $items = .Params.packs -}}
+  {{- else if and (eq .Section "extensions") .Params.extensions -}}
+    {{- $items = .Params.extensions -}}
+  {{- end -}}
 
-{{- if gt (len $items) 0 -}}
-  {{- $listItems := slice -}}
-  {{- range $index, $pack := $items -}}
-    {{- $cat := "All" -}}
-    {{- with $pack.category -}}
-      {{- $cat = . -}}
-    {{- else -}}
-      {{- with $pack.categories -}}
+  {{- if gt (len $items) 0 -}}
+    {{- $listItems := slice -}}
+    {{- $orgPattern := `(?i)vvvv|group|lab|contributors|bildwerk|polynesia|wirmachenbunt` -}}
+    {{- range $index, $pack := $items -}}
+      {{- $app := dict
+        "@type" "SoftwareApplication"
+        "name" ($pack.title | default $pack.id)
+        "description" ($pack.summary | default $pack.description | default "VL package for vvvv gamma")
+        "applicationCategory" "DeveloperApplication"
+        "operatingSystem" "Windows 10, Windows 11"
+        "softwareRequirements" "vvvv gamma"
+        "url" (printf "%s#%s" $.Permalink ($pack.id | anchorize))
+        "sameAs" (printf "https://www.nuget.org/packages/%s" $pack.id)
+      -}}
+      {{- with ($pack.latestVersion | default $pack.version) -}}
+        {{- $app = merge $app (dict "softwareVersion" .) -}}
+      {{- end -}}
+      {{- with $pack.firstPublished -}}
+        {{- $app = merge $app (dict "datePublished" (div (int .) 1000 | int | time.AsTime | dateFormat "2006-01-02T15:04:05Z07:00")) -}}
+      {{- end -}}
+      {{- with $pack.lastPublished -}}
+        {{- $app = merge $app (dict "dateModified" (div (int .) 1000 | int | time.AsTime | dateFormat "2006-01-02T15:04:05Z07:00")) -}}
+      {{- end -}}
+      {{- with $pack.tags -}}
         {{- if gt (len .) 0 -}}
-          {{- $firstCat := index . 0 -}}
-          {{- if reflect.IsSlice $firstCat -}}
-            {{- if gt (len $firstCat) 0 -}}{{- $cat = index $firstCat 0 -}}{{- end -}}
-          {{- else -}}
-            {{- $cat = $firstCat -}}
-          {{- end -}}
+          {{- $app = merge $app (dict "keywords" (delimit . ", ")) -}}
         {{- end -}}
       {{- end -}}
-    {{- end -}}
-    {{- $app := dict
-      "@type" "SoftwareApplication"
-      "name" ($pack.title | default $pack.id)
-      "description" ($pack.summary | default $pack.description | default "VL package for vvvv gamma")
-      "applicationCategory" "DeveloperApplication"
-      "operatingSystem" "Windows 10, Windows 11"
-      "url" (printf "https://vvvv.org/packs/?c=%s#%s" ($cat | urlquery) $pack.id)
-    -}}
-    {{- with ($pack.latestVersion | default $pack.version) -}}
-      {{- $app = merge $app (dict "softwareVersion" .) -}}
-    {{- end -}}
-    {{- with $pack.authors -}}
-      {{- $authorName := . -}}
-      {{- if reflect.IsSlice . -}}
-        {{- $authorName = delimit . ", " -}}
+      {{- with $pack.totalDownloads -}}
+        {{- if gt (int .) 0 -}}
+          {{- $app = merge $app (dict "interactionStatistic" (dict
+            "@type" "InteractionCounter"
+            "interactionType" "https://schema.org/DownloadAction"
+            "userInteractionCount" (int .)
+          )) -}}
+        {{- end -}}
       {{- end -}}
-      {{- $app = merge $app (dict "author" (dict "@type" "Person" "name" $authorName)) -}}
+      {{- with $pack.authors -}}
+        {{- $authorName := . -}}
+        {{- if reflect.IsSlice . -}}
+          {{- $authorName = delimit . ", " -}}
+        {{- end -}}
+        {{- $authorType := cond (gt (len (findRE $orgPattern $authorName)) 0) "Organization" "Person" -}}
+        {{- $app = merge $app (dict "author" (dict "@type" $authorType "name" $authorName)) -}}
+      {{- end -}}
+      {{- $listItems = $listItems | append (dict "@type" "ListItem" "position" (add $index 1) "item" $app) -}}
     {{- end -}}
-    {{- $listItems = $listItems | append (dict "@type" "ListItem" "position" (add $index 1) "item" $app) -}}
-  {{- end -}}
-  {{- $packsSchema := dict
-    "@context" "https://schema.org"
-    "@type" "ItemList"
-    "name" (cond (eq .Section "extensions") "VL Extensions for vvvv" "VL Packages for vvvv")
-    "description" "Directory of community and official packages, plugins, and libraries for vvvv gamma."
-    "numberOfItems" (len $items)
-    "itemListElement" $listItems
-  -}}
+    {{- $packsSchema := dict
+      "@context" "https://schema.org"
+      "@type" "CollectionPage"
+      "name" .Title
+      "description" (.Params.description | default "Directory of community and official packages, plugins, and libraries for vvvv gamma.")
+      "url" .Permalink
+      "mainEntity" (dict
+        "@type" "ItemList"
+        "name" (cond (eq .Section "extensions") "VL Extensions for vvvv" (printf "%s Packs for vvvv" (.Params.activeCategory | default "VL")))
+        "numberOfItems" (len $items)
+        "itemListElement" $listItems
+      )
+    -}}
 <script type="application/ld+json">
 {{ $packsSchema | jsonify (dict "indent" "  ") | safeJS }}
 </script>
+  {{- end -}}
 {{- end -}}
 
 {{/* Blog */}}

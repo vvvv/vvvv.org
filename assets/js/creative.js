@@ -8,42 +8,35 @@
 
     "use strict"; // Start of use strict
 
-    // Closes the Responsive Menu on Menu Item Click
-    $('#navbar-links ul li a').click(function() {
-      $('#navbar-links').collapse('hide')
-    });
-
-    $('.docsearchBottom').click(function() {
-      $('#navbar-links').collapse('hide')
-    });
-
     //Swiper slider
-    const swiper = new Swiper('.swiper', {
-      loop: true,
-      slidesPerView: 1,
-      centeredSlides: false,
-      // Disable preloading of all images
-      preloadImages: false,
-      // Enable lazy loading
-      lazy: true,
+    if (typeof Swiper !== 'undefined' && document.querySelector('.swiper')) {
+      const swiper = new Swiper('.swiper', {
+        loop: true,
+        slidesPerView: 1,
+        centeredSlides: false,
+        // Disable preloading of all images
+        preloadImages: false,
+        // Enable lazy loading
+        lazy: true,
 
-      pagination: {
-        el: '.swiper-pagination',
-        clickable: true
-      },
-
-      breakpoints: {
-        768: {
-          slidesPerView: 2,
-          spaceBetween: 20,
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true
         },
-      },
-    
-      navigation: {
-        nextEl: '.swiper-button-next',
-        prevEl: '.swiper-button-prev',
-      },
-    });
+
+        breakpoints: {
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+          },
+        },
+      
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+      });
+    }
 
     // On the Home, Feature section: scroll to the top of the tab-content
     // everytime tab switches.

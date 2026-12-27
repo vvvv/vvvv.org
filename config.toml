@@ -53,6 +53,17 @@ blog = '/blog/:sections[1]/:slug'
   [outputFormats.json]
     mediatype = "application/json"
     baseName = "index"
+  [outputFormats.llms]
+    mediaType = "text/plain"
+    baseName = "llms"
+    isPlainText = true
+    notAlternative = false
+
+[[cascade]]
+  outputs = ["HTML", "llms"]
+  [cascade.target]
+    kind = "section"
+    path = "/packs"
 
 [params]
 

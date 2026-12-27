@@ -84,7 +84,7 @@
 
         function playVideo(video_frame)
         {
-            index = video_frame.dataset.index;
+            const index = video_frame.dataset.index;
             if (!!video_iframes[index].dataset.src) {
                 video_iframes[index].src = video_iframes[index].dataset.src;
                 video_iframes[index].removeAttribute('data-src');

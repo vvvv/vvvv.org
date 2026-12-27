@@ -1,83 +1,107 @@
-{{- $createdAt := div .Params.createdAt 1000 | int | dateFormat "2 Jan 2006, 15:04:05" -}}
+{{- $createdAt := div (int .Params.createdAt) 1000 | int | dateFormat "2 Jan 2006, 15:04:05" -}}
+{{- $extensions := .Params.extensions | default slice -}}
+{{- $activeExtensions := where $extensions "deprecated" "ne" true -}}
+{{- $totalActive := len $activeExtensions -}}
 
-<div id="packsContent">
+<div id="packsContent"
+     data-packs-mode="extensions"
+     data-catalog-scope="all"
+     data-initial-category="All"
+     data-packs-url="/extensions/">
+    <script>document.getElementById('packsContent').dataset.loading='loading';</script>
     <div class="row">
         <div class="col-12 d-md-none mb-3 pb-0">
-            <button id="menuToggle" class="btn btn-secondary">
+            <button id="menuToggle" type="button" class="btn btn-secondary" aria-expanded="false" aria-controls="sidebar">
                 ☰ Menu
             </button>
         </div>
         <div class="col-12 col-md-4 col-lg-3 mt-md-2 align-self-baseline">
-            <form>
-                <div id="form" class="input-group mt-0">
-                    <input id="filter" type="text" class="form-control my-3" placeholder="Filter...">
-                    <div class="input-group-append">
-                        <button id="clearBtn" class="btn btn-outline-secondary" type="button">&times;</button>
+            <search>
+                <form role="search">
+                    <div id="form" class="input-group mt-0">
+                        <input id="filter" type="search" class="form-control my-3" placeholder="Filter..." aria-label="Filter extensions" autocomplete="off">
+                        <div class="input-group-append">
+                            <button id="clearBtn" class="btn btn-outline-secondary" type="button" aria-label="Clear filter">&times;</button>
+                        </div>
                     </div>
-                </div>
-            </form>
+                </form>
+            </search>
         </div>
     </div>
     <div class="row">
-        <div id="sidebar" class="col-8 col-md-4 col-lg-3">
+        <aside id="sidebar" class="col-8 col-md-4 col-lg-3" aria-label="Extension filters and categories">
             <div class="header mb-2">
                 <button id="menuClose" type="button" class="btn btn-dark d-md-none">Close</button>
             </div>
             <div class="content">
-                <div id="packsProcessing">Processing...</div>
-                <div class="d-flex mb-2 pb-2 counts">
-                    <div id="totalCount" hidden="true">Extensions: <span></span></div>
-                    <div id="filterCount" class="ml-4" hidden="true">Found: <span></span></div>
+                <div id="packsProcessing" class="packs-status" role="status" aria-live="polite" hidden>
+                    <span class="packs-spinner" aria-hidden="true"></span>
+                    <span data-status-text>Loading...</span>
                 </div>
-                 <div class="nav nav-pills flex-column sidebar" id="toc" role="tablist" aria-orientation="vertical" hidden="false">
-
+                <div class="d-flex mb-2 pb-2 counts">
+                    <div id="totalCount">Extensions: <span>{{ $totalActive }}</span></div>
+                    <div id="filterCount" class="ml-4" aria-live="polite" hidden>Found: <span></span></div>
+                </div>
+                <nav class="nav nav-pills flex-column sidebar" id="toc" aria-label="Extension categories">
                     {{- with .Params.categories -}}
                         {{- range $i, $item := . -}}
-                            {{- $title := replace $item.title " " "" -}}
-                            <button href="#v-pills-content" 
-                                class="nav-link{{if eq $i 0}} active {{end}}" 
-                                data-category-menu="{{.title}}" 
-                                data-toggle="pill" role="tab" 
-                                aria-controls="v-pills-content" 
-                                aria-selected="false">
-                                {{.title}}
-                                <span data-badge class="badge badge-secondary ml-2" hidden="true"></span>
-                                <span data-count hidden="true"></span>
-                            </button>
-                        {{- end -}}   
+                            {{- $catTitle := .title -}}
+                            {{- $href := cond (eq $catTitle "All") "/extensions/" (printf "/extensions/?c=%s" ($catTitle | urlquery)) -}}
+                            <a href="{{ $href }}"
+                                class="nav-link{{ if eq $i 0 }} active{{ end }}"
+                                data-category-menu="{{ $catTitle }}"
+                                {{- if eq $i 0 }} aria-current="page"{{- end }}>
+                                {{ $catTitle }}
+                                <span data-badge class="badge badge-secondary ml-2" hidden></span>
+                                <span data-count hidden></span>
+                            </a>
+                        {{- end -}}
                     {{- end -}}
-
-                </div>
+                </nav>
                 <div class="ml-auto lastUpdated">
-                    Updated: {{$createdAt}}
+                    <div>Updated: {{ $createdAt }}</div>
+                    <div class="mt-1">
+                        <a href="/packs/llms.txt">llms.txt</a> ·
+                        <a href="https://io.vvvv.org/v1/packs" target="_blank" rel="noopener">JSON</a>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="col-12 col-md-8 col-lg-9">
+        </aside>
+        <main class="col-12 col-md-8 col-lg-9">
             <div class="tab-content" id="v-pills-tabContent">
-                {{- with .Params.extensions -}}
-                    <div class="tab-pane fade show active" data-category-content="content" id="v-pills-content" role="tabpanel" aria-labelledby="v-pills-All-tab">
-                        <div class="d-flex">
-                            <h1><span id="categoryTitle">All</span> <span id="categoryCount">(...)</span></h1>
-                            <div class="ml-auto" id="sortDiv">
-                                Sort by: 
-                                <select name="Sort" id="sort" class="ml-1">
-                                    <option value="title">Title</option>
-                                    <option value="newest" selected>Date Added</option>
-                                    <option value="updated">Last Updated</option>
-                                    <option value="download">Download</option>
-                                </select>
-                            </div>
+                <div class="tab-pane fade show active" data-category-content="content" id="v-pills-content">
+                    <div class="d-flex">
+                        <h1><span id="categoryTitle">All</span> <span id="categoryCount" aria-live="polite">({{ $totalActive }})</span></h1>
+                        <div class="ml-auto" id="sortDiv">
+                            <label for="sort" class="mb-0">Sort by:</label>
+                            <select name="Sort" id="sort" class="ml-1">
+                                <option value="title">Title</option>
+                                <option value="newest" selected>Date Added</option>
+                                <option value="updated">Last Updated</option>
+                                <option value="download">Download</option>
+                            </select>
+                            <span id="sortStatus" class="packs-status-inline ml-2" role="status" aria-live="polite" hidden>
+                                <span class="packs-spinner" aria-hidden="true"></span>
+                                <span>Sorting...</span>
+                            </span>
                         </div>
-                        <div data-content>      
-                            {{- range . -}}
-                                {{- partial "packs-pack" . -}}
-                            {{- end -}}
-                        </div>
-                        <div data-info></div>
                     </div>
-                {{- end -}}
+                    <div data-content>
+                        {{- range (sort $extensions "firstPublished" "desc") -}}
+                            {{- partial "packs-pack" (dict "pack" . "isExtensions" true "showDeprecated" false) -}}
+                        {{- end -}}
+                    </div>
+                    <div data-info aria-live="polite"></div>
+                </div>
             </div>
-        </div>
+        </main>
     </div>
+</div>
+<div id="sidebar-backdrop"></div>
+<div id="staticContent" hidden>
+    <a href="/extensions/" class="nav-link" data-owner-template data-category-menu="">
+        <span class="name"></span>
+        <span data-badge class="badge badge-secondary ml-2" hidden></span>
+        <span data-count hidden></span>
+    </a>
 </div>

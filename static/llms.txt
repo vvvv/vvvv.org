@@ -23,9 +23,9 @@
 ## Packs, Extensions & Feeds
 
 - [Packs Browser](https://vvvv.org/packs/): Browse official and community VL packages, libraries, and hardware integrations.
-- [Packs JSON Feed](https://vvvv.org/packs/index.json): Machine-readable catalog of VL packs for vvvv gamma.
+- [Packs & Extensions API (JSON)](https://io.vvvv.org/v1/packs): Live, canonical machine-readable JSON catalog of all VL packs and editor extensions (`Extensions` is a category in this feed).
+- [Packs Compact Index (Markdown)](https://vvvv.org/packs/llms.txt): Token-efficient Markdown catalog of active VL packs grouped by category.
 - [Editor Extensions](https://vvvv.org/extensions/): Browse HDE extensions for the vvvv gamma patch editor.
-- [Extensions JSON Feed](https://vvvv.org/extensions/index.json): Machine-readable catalog of vvvv gamma editor extensions.
 - [Community Directory JSON](https://vvvv.org/community/index.json): Machine-readable community directory data.
 
 ## Documentation, Download & Community

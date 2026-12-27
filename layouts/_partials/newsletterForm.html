@@ -75,11 +75,52 @@
     var form = document.getElementById('sib-form');
     var email = document.getElementById('EMAIL');
     if (!container || !form || !email) return;
+
+    var scriptsRequested = false;
+    var sibMainReady = false;
+
+    function loadNewsletterScripts() {
+      if (scriptsRequested) return;
+      scriptsRequested = true;
+
+      window.REQUIRED_CODE_ERROR_MESSAGE = 'Please choose a country code';
+      window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = "The information provided is invalid. Please review the field format and try again.";
+      window.REQUIRED_ERROR_MESSAGE = "This field cannot be left blank. ";
+      window.GENERIC_INVALID_MESSAGE = "The information provided is invalid. Please review the field format and try again.";
+      window.translation = {
+        common: {
+          selectedList: '{quantity} list selected',
+          selectedLists: '{quantity} lists selected'
+        }
+      };
+      window.AUTOHIDE = Boolean(0);
+
+      var sibScript = document.createElement('script');
+      sibScript.src = 'https://sibforms.com/forms/end-form/build/main.js';
+      sibScript.async = true;
+      sibScript.onload = function () {
+        sibMainReady = true;
+      };
+      document.body.appendChild(sibScript);
+
+      var recaptchaScript = document.createElement('script');
+      recaptchaScript.src = 'https://www.google.com/recaptcha/api.js?hl=en';
+      recaptchaScript.async = true;
+      document.body.appendChild(recaptchaScript);
+    }
+
     function revealCaptcha() {
       container.classList.add('sib-form-container--open');
+      loadNewsletterScripts();
     }
+
     email.addEventListener('focus', revealCaptcha, { once: true });
     email.addEventListener('input', revealCaptcha, { once: true });
-    form.addEventListener('submit', revealCaptcha);
+    form.addEventListener('submit', function (e) {
+      revealCaptcha();
+      if (!sibMainReady) {
+        e.preventDefault();
+      }
+    });
   })();
 </script>

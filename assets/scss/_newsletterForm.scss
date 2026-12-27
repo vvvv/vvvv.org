@@ -76,6 +76,11 @@
     pointer-events: auto;
   }
 
+  .form__entry {
+    margin: 0;
+    padding: 0;
+  }
+
   .entry__field {
     border: none !important;
     background: transparent !important;
@@ -154,14 +159,25 @@
       outline-offset: 2px;
     }
 
+    &-disabled {
+      opacity: 0.65;
+      pointer-events: none;
+    }
+
     .progress-indicator__icon {
       width: 14px;
       height: 14px;
       fill: currentColor;
+      animation: sib-spin 1s linear infinite;
     }
   }
 
+  .sib-hide-loader-icon {
+    display: none !important;
+  }
+
   .sib-form-message-panel {
+    display: none;
     font-size: 0.8125rem !important;
     line-height: 1.45 !important;
     text-align: left;
@@ -171,6 +187,10 @@
     margin-bottom: 0.75rem !important;
     border-width: 1px;
     border-style: solid;
+
+    &--active {
+      display: block;
+    }
   }
 
   .sib-form-message-panel__text {
@@ -227,5 +247,14 @@
     .sib-visible-recaptcha {
       transform: scale(0.92);
     }
+  }
+}
+
+@keyframes sib-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
   }
 }

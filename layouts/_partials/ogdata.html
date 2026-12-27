@@ -2,6 +2,10 @@
 {{- $ogDesc := .Site.Params.ogDescription -}}
 {{- if isset .Params "description" -}}
   {{- $ogDesc = .Params.description -}}
+{{- else if eq .Section "packs" -}}
+  {{- $ogDesc = "Browse official and community VL packs, libraries, shaders, audio, computer vision, and hardware integrations for vvvv gamma." -}}
+{{- else if eq .Section "extensions" -}}
+  {{- $ogDesc = "Browse HDE editor extensions and workflow plugins for the vvvv gamma visual programming environment." -}}
 {{- end -}}
 {{- $ogImage := partial "ogimage" . -}}
 {{- $hasCustomOg := or .Params.ogImage (and (not .Params.thumb) .CurrentSection .CurrentSection.Params.ogImage) -}}

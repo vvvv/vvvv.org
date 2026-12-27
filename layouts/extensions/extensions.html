@@ -14,8 +14,8 @@
 
     {{ partial "js" . }}
 
-    {{- $packsjs := resources.Get "js/packs.js" -}}
-    <script type="text/javascript" src="{{ $packsjs.RelPermalink | relURL }}" defer></script>
+    {{- $packsjs := resources.Get "js/packs.js" | js.Build (dict "target" "es2020") | minify | fingerprint -}}
+    <script src="{{ $packsjs.RelPermalink }}" defer></script>
 
 </body>
 </html>

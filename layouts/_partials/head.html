@@ -12,7 +12,15 @@
 {{- end -}}
 <title>{{ $pageTitle }}</title>
 
-<meta name="description" content="{{if isset .Params "description"}}{{.Params.description}}{{else}}{{.Site.Params.description}}{{end}}">
+{{- $metaDesc := .Site.Params.description -}}
+{{- if isset .Params "description" -}}
+  {{- $metaDesc = .Params.description -}}
+{{- else if eq .Section "packs" -}}
+  {{- $metaDesc = "Browse official and community VL packs, libraries, shaders, audio, computer vision, and hardware integrations for vvvv gamma." -}}
+{{- else if eq .Section "extensions" -}}
+  {{- $metaDesc = "Browse HDE editor extensions and workflow plugins for the vvvv gamma visual programming environment." -}}
+{{- end -}}
+<meta name="description" content="{{ $metaDesc }}">
 
 <link rel="canonical" href="{{ .Permalink }}" />
 
@@ -22,6 +30,11 @@
 
 <link rel="shortlink" href="{{ .Permalink }}" />
 
+{{- if or (eq .Section "packs") (eq .Section "extensions") }}
+<link rel="alternate" type="application/json" href="https://io.vvvv.org/v1/packs" title="VL Packs &amp; Extensions API (JSON)" />
+<link rel="alternate" type="text/plain" href="{{ "packs/llms.txt" | absURL }}" title="VL Packs Compact Catalog (llms.txt)" />
+{{- end }}
+
 {{ partial "schema.html" . }}
 
 <meta itemprop="name" content="{{ .Site.Params.title }}" />
@@ -30,39 +43,36 @@
     {{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
 {{ end -}}
 
+{{- $hasSwiper := .IsHome -}}
+{{- $hasDocSearch := or .IsHome (eq .Section "blog") (eq .Kind "taxonomy") (eq .Kind "term") -}}
+
 {{ "<!-- Favicon -->" | safeHTML }}
 <link rel="shortcut icon" href="{{ .Site.Params.favicon | relURL }}">
 
-<link rel="stylesheet" href="{{ "css/bootstrap.min.css" | relURL }}" type="text/css">
+{{ "<!-- Vendor & Base CSS (long-term cached) -->" | safeHTML }}
+{{- $fonts := resources.Get "css/fonts.css" | minify -}}
+{{- $bootstrap := resources.Get "css/bootstrap.min.css" -}}
+{{- $creative := resources.Get "css/creative.css" | minify -}}
+{{- $vendorCSS := slice $fonts $bootstrap $creative | resources.Concat "css/vendor.min.css" | fingerprint -}}
+<link rel="stylesheet" href="{{ $vendorCSS.RelPermalink }}" type="text/css">
+
+{{- if $hasSwiper }}
 <link rel="stylesheet" href="{{ "css/swiper-bundle.min.css" | relURL }}" type="text/css">
+{{- end }}
 
-{{ "<!-- Newsletter CSS -->" | safeHTML }}
-<link rel="stylesheet" href="https://assets.sendinblue.com/component/form/2ef8d8058c0694a305b0.css">
-<link rel="stylesheet" href="https://assets.sendinblue.com/component/clickable/b056d6397f4ba3108595.css">
-<link rel="stylesheet" href="https://assets.sendinblue.com/component/progress-indicator/f86d65a4a9331c5e2851.css">
-<link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
-
+{{- if $hasDocSearch }}
 {{ "<!-- DocSearch CSS -->" | safeHTML }}
+<link rel="preconnect" href="https://DT87X97V9D-dsn.algolia.net" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3"/>
-{{ $style := resources.Get "css/customDocSearch.css" | minify | fingerprint }}
-<link rel="stylesheet" href="{{ $style.Permalink | relURL }}" type="text/css">
+{{- $docsearchStyle := resources.Get "css/customDocSearch.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $docsearchStyle.RelPermalink }}" type="text/css">
+{{- end }}
 
 {{ "<!-- Plausible -->" | safeHTML }}
 <script async defer data-domain="vvvv.org" src="https://plausible.io/js/script.js"></script>
 <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
 
-{{ "<!-- Custom CSS -->" | safeHTML }}
-{{ $style := resources.Get "css/creative.css" | minify | fingerprint }}
-<link rel="stylesheet" href="{{ $style.Permalink | relURL }}" type="text/css">
 {{ "<!-- Custom SASS -->" | safeHTML }}
-
-{{ $opts := dict "outputStyle" "compressed" "transpiler" "dartsass"}}
-{{ $style := resources.Get "scss/main.scss" | css.Sass $opts | minify | fingerprint }}
-<link rel="stylesheet" href="{{ $style.Permalink | relURL }}" type="text/css">
-
-{{ "<!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->" | safeHTML }}
-{{ "<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->" | safeHTML }}
-{{ "<!--[if lt IE 9]>" | safeHTML }}
-        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-{{ "<![endif]-->" | safeHTML }}
+{{- $opts := dict "outputStyle" "compressed" "transpiler" "dartsass" -}}
+{{- $mainCSS := resources.Get "scss/main.scss" | css.Sass $opts | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $mainCSS.RelPermalink }}" type="text/css">

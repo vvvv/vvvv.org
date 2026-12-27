@@ -3,12 +3,12 @@
 <!DOCTYPE html>
 <html class="scroll-padding">
     <head>
-        {{- $opts := dict "outputStyle" "compressed" "transpiler" "dartsass" -}}
-        {{- $CSS := resources.Get "scss/_header.scss" | css.Sass $opts -}}
+        {{- $opts := dict "outputStyle" "compressed" "transpiler" "dartsass" "targetPath" "scss/_header.css" -}}
+        {{- $CSS := resources.Get "scss/header-standalone.scss" | css.Sass $opts -}}
         <link rel="stylesheet" href="{{- $CSS.RelPermalink | absLangURL -}}" type="text/css">
 
         {{- $opts = dict "outputStyle" "compressed" "transpiler" "dartsass" "targetPath" "scss/_header.min.css" -}}
-        {{- $CSS := resources.Get "scss/_header.scss" | css.Sass $opts -}}
+        {{- $CSS := resources.Get "scss/header-standalone.scss" | css.Sass $opts -}}
         <link rel="stylesheet" href="{{- $CSS.RelPermalink | absLangURL -}}" type="text/css">
 
         {{- $JS := resources.Get "js/header.js" | js.Build | minify -}}

@@ -1,0 +1,71 @@
+{{- $packs := where (.Params.packs | default slice) "deprecated" "ne" true -}}
+{{- $createdAt := div (int .Params.createdAt) 1000 | int | dateFormat "2006-01-02" -}}
+{{- $groups := newScratch -}}
+{{- $orderedCats := slice -}}
+{{- range (.Params.categories | default slice) -}}
+  {{- if and (ne .title "All") (ne .title "Deprecated") -}}
+    {{- $orderedCats = $orderedCats | append .title -}}
+  {{- end -}}
+{{- end -}}
+{{- range $packs -}}
+  {{- $pack := . -}}
+  {{- $cats := $pack.categories | default slice -}}
+  {{- if eq (len $cats) 0 -}}
+    {{- $groups.Add "Unsorted" (slice $pack) -}}
+  {{- else -}}
+    {{- $seenTop := newScratch -}}
+    {{- range $cats -}}
+      {{- if gt (len .) 0 -}}
+        {{- $top := index . 0 -}}
+        {{- $sub := "" -}}
+        {{- if gt (len .) 1 -}}{{- $sub = index . 1 -}}{{- end -}}
+        {{- $key := cond (ne $sub "") (printf "%s > %s" $top $sub) $top -}}
+        {{- if not ($seenTop.Get $key) -}}
+          {{- $seenTop.Set $key true -}}
+          {{- $groups.Add $key (slice $pack) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+# VL Packs for vvvv
+
+- Canonical HTML browser: https://vvvv.org/packs/
+- Live JSON API (includes Extensions as a category): https://io.vvvv.org/v1/packs
+- Active packs: {{ len $packs }}
+- Last updated: {{ $createdAt }}
+{{- $allKeys := slice -}}
+{{- range $top := $orderedCats -}}
+  {{- with $groups.Get $top -}}
+    {{- $allKeys = $allKeys | append $top -}}
+  {{- end -}}
+  {{- $prefix := printf "%s > " $top -}}
+  {{- $subKeys := slice -}}
+  {{- range $k, $v := $groups.Values -}}
+    {{- if strings.HasPrefix $k $prefix -}}
+      {{- $subKeys = $subKeys | append $k -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range (sort $subKeys) -}}
+    {{- $allKeys = $allKeys | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- range $k, $v := $groups.Values -}}
+  {{- if not (in $allKeys $k) -}}
+    {{- $allKeys = $allKeys | append $k -}}
+  {{- end -}}
+{{- end -}}
+{{- range $key := $allKeys }}
+
+## {{ $key }}
+{{- range (sort ($groups.Get $key) "id") }}
+{{- $summary := .summary | default "" | replaceRE "\\s+" " " | strings.TrimSpace -}}
+{{- $tags := "" -}}
+{{- with .tags -}}
+  {{- if gt (len .) 0 -}}
+    {{- $tags = printf " [tags: %s]" (delimit . ", ") -}}
+  {{- end -}}
+{{- end }}
+- **{{ .id }}** (v{{ .latestVersion }}, {{ .totalDownloads }} downloads){{ if $summary }} — {{ $summary }}{{ end }}{{ $tags }} https://www.nuget.org/packages/{{ .id }}
+{{- end -}}
+{{- end }}
