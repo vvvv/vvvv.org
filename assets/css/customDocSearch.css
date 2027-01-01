@@ -76,3 +76,16 @@ section#Blog .DocSearch-Button:hover
 .DocSearch-Logo .cls-1, .DocSearch-Logo .cls-2 {
     color: var(--docsearch-logo-color);
 }
+
+.DocSearch-Modal .DocSearch-Hit mark {
+    padding: 0;
+    background-color: rgba(228, 148, 0, 0.25);
+    color: inherit;
+    border-radius: 2px;
+}
+
+.DocSearch-Modal .DocSearch-Hit[aria-selected="true"] mark {
+    background-color: rgba(255, 255, 255, 0.22);
+    color: inherit;
+    text-decoration: none;
+}
