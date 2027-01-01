@@ -79,7 +79,7 @@ section#Blog .DocSearch-Button:hover
 
 .DocSearch-Modal .DocSearch-Hit mark {
     padding: 0;
-    background-color: rgba(228, 148, 0, 0.25);
+    background-color: rgba(0, 0, 0, 0.1);
     color: inherit;
     border-radius: 2px;
 }
